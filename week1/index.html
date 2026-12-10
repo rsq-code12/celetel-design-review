@@ -540,7 +540,7 @@ const LOGO = 'assets/brand/celetel-logo-full-colour.svg';
 const MARK = 'assets/brand/celetel-orbit-mark-full-colour.svg';
 const BRAND_URL = '../brand/';
 const SHEET_URL = 'https://docs.google.com/spreadsheets/d/1BZPeZsX28RNQaa0AekrIgN8eKF3ZDaQ914KuiGPEj8I/edit';
-let WEB_APP_URL = "";   // Apps Script web app (.../exec). Set with tools/set_webapp_url.py. Empty = shared reviews off.
+let WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwFbeD8yT_l76oGpNtHm42P1Po2P273cnlGOIXYwAlhB7fUr2dBhiuU-xl0AdNDZrVcxQ/exec";   // Apps Script web app (.../exec). Set with tools/set_webapp_url.py. Empty = shared reviews off.
 try { const q = new URLSearchParams(location.search).get('webapp'); if (q) WEB_APP_URL = q; } catch (e) {}
 const WEEK = D.week.replace(/, IST$/, '');
 const $ = (s, r = document) => r.querySelector(s);
