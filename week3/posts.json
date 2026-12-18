@@ -152,7 +152,12 @@
         }
       ],
       "note": "Both messages are labelled Example on screen. The product, name and code NY50 are made up. · Add the link sticker in the Instagram app, centred on the empty light-green stage in frame 3 (about 72% down, well above the bottom 350 px caption and reply zone). No poll, quiz or question sticker. · Save all three frames to the existing \"Rewrites\" highlight. · Not a repeat: IG-S1 rewrote an order update (name first, one fact, one next step); this rewrites a cart reminder with its own three rules. Week 2 IG-9 covered how to collect opt-in; frame 3 only says who a cart reminder may go to. · Instagram account: the metrics log shows @celetel.official. Confirm before posting.",
-      "link_sticker": "https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w3&utm_content=igs6"
+      "link_sticker": "https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w3&utm_content=igs6",
+      "frames": [
+        "Before. \"HURRY!!! Your cart is waiting!!! Complete your purchase NOW before it’s GONE!!! Use code NY50\" (Example) Notes: 1 shouting, 2 no item named, 3 a deadline that isn’t real.",
+        "After. \"Hi Priya, the cotton kurta (size M) is still in your cart. It’s here if you want it: [link]\" (Example) Notes: 1 the item, by name, 2 no fake deadline, 3 one link.",
+        "Three rules for a cart reminder: name the item, not the cart; no deadline you don’t mean; send it only to people who opted in to offers. WhatsApp, RCS and SMS on one platform."
+      ]
     },
     {
       "id": "LI-10",

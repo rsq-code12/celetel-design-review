@@ -150,7 +150,11 @@
         }
       ],
       "note": "Zero-audience rule (as Week 1 round 2, IG-S1): the week2-drafts version was a poll sticker ('Had an order come back to you this month?' Yes / Not yet) plus a teaser for Wednesday. Both are removed. The new frames stand alone with no question or teaser. If Ranjeet prefers the poll, it is the drafts version. · The claim note from the drafts no longer applies: 'Most returns start with one missed doorstep' is gone. · Courier reasons are typical status wording, labelled Example, not quoted from any one courier. A business-started WhatsApp message here needs an approved utility template; an SMS needs a DLT-registered template. · Link sticker: place it in the empty green stage at the bottom of frame 2 (y about 1356–1494 px, 71–78%), above the bottom 350 px caption and buttons zone. Save both frames to a new 'Deliveries' highlight. · Replaces IG-S3 (poll: WhatsApp only or with SMS backup), which led with the same backup idea as IG-4 and LI-6.",
-      "link_sticker": "https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=igs5"
+      "link_sticker": "https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=igs5",
+      "frames": [
+        "\"Delivery failed\" is three different problems. Customer not available. Address incomplete. Refused at the door. Same word on the report. Three different fixes. (Example)",
+        "Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform."
+      ]
     },
     {
       "id": "LI-5",
