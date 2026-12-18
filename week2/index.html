@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="theme-color" content="#FAFAF7">
+<title>Celetel · Week 2 posts for approval</title>
+<link rel="icon" type="image/png" sizes="16x16" href="assets/brand/celetel-favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/celetel-favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/celetel-favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/celetel-touch-icon-180.png">
+<link rel="preload" href="assets/fonts/Inter.subset.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/Inter.subset.woff) format("woff")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:100 800;font-display:swap;src:url(assets/fonts/JetBrainsMono.subset.woff) format("woff")}
+:root{
+  --ink:#111; --air:#FAFAF7; --paper:#EFEEE7; --paper-2:#F5F4EF;
+  --green:#79A429; --forest:#5E831F; --forest-d:#46651A; --blue:#2088D2; --lime:#C4D800;
+  --amber:#8A5300; --amber-bg:#FCEBD2; --amber-2:#E0A040;
+  --hair:rgba(14,17,20,.1); --mut:rgba(17,17,17,.64); --mut2:rgba(17,17,17,.5);
+  --f-sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --e-expo:cubic-bezier(.16,1,.3,1); --e-quint:cubic-bezier(.22,1,.36,1);
+  --sh-print:0 0 0 1px rgba(14,17,20,.07),0 1px 2px rgba(14,17,20,.05),0 12px 28px -14px rgba(14,17,20,.16),0 48px 90px -50px rgba(14,17,20,.32);
+  --sh-soft:0 0 0 1px rgba(14,17,20,.08),0 1px 2px rgba(14,17,20,.04),0 10px 24px -16px rgba(14,17,20,.22);
+  --top-h:58px; --ft-h:78px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-sans);font-optical-sizing:auto;color:var(--ink);background:var(--air);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.5;min-height:100vh;min-height:100dvh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 42% at 100% 0%,rgba(150,196,62,.13),rgba(150,196,62,0) 70%),radial-gradient(44% 34% at 0% 100%,rgba(32,136,210,.05),rgba(32,136,210,0) 70%)}
+body.locked{overflow:hidden}
+button{font:inherit;color:inherit}
+a{color:inherit}
+::selection{background:rgba(121,164,41,.32)}
+[hidden]{display:none!important}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--forest);outline-offset:2px;border-radius:8px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sp{flex:1}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#111;color:#fff;padding:8px 14px;border-radius:10px;font-weight:600;text-decoration:none}
+.skip:focus{top:8px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(17,17,17,.6)}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:70;height:var(--top-h);background:rgba(250,250,247,.97);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 1px 0 rgba(14,17,20,.08),0 8px 24px -18px rgba(14,17,20,.25)}
+.top-row{height:100%;display:flex;align-items:center;gap:8px;padding:0 max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left));max-width:1680px;margin:0 auto}
+.home-link{display:flex;align-items:center;gap:12px;text-decoration:none;border-radius:10px;padding:6px;margin-left:-6px;min-width:0}
+.home-link img{height:30px;width:auto;display:block;flex:none}
+.home-link .tt{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(17,17,17,.6);white-space:nowrap;padding-left:12px;border-left:1px solid rgba(14,17,20,.14)}
+.hlink{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px 0 11px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13.5px;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);white-space:nowrap;flex:none}
+.hlink:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.32)}
+.hlink svg{width:18px;height:18px;color:var(--forest)}
+.chip{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 5px;border-radius:999px;border:0;cursor:pointer;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);font-weight:600;font-size:13.5px;white-space:nowrap;flex:none}
+.chip:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.32)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:800;background:linear-gradient(180deg,#8DBA34,#79A429);color:var(--ink);flex:none}
+.av.second{background:linear-gradient(180deg,#EAF2D6,#D7E7B0)}
+.av.none{background:rgba(14,17,20,.08)}
+
+/* ---------- buttons ---------- */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border:0;border-radius:14px;font-weight:700;font-size:15.5px;cursor:pointer;padding:0 16px;transition:transform .15s var(--e-quint),box-shadow .25s,background .25s;text-decoration:none;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;stroke-width:2.2}
+.btn.solid{background:linear-gradient(180deg,#8DBA34,#79A429 55%,#6F9825);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 1px rgba(94,131,31,.45),0 8px 18px -10px rgba(94,131,31,.8)}
+.btn.solid:hover{background:linear-gradient(180deg,#95C23A,#80AC2D 55%,#74A027)}
+.btn.ghost{background:#fff;box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.18),0 4px 12px -8px rgba(14,17,20,.3)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.4)}
+.btn[aria-pressed="true"].solid{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 2px var(--forest-d),0 0 0 5px rgba(121,164,41,.25)}
+.btn[aria-pressed="true"].ghost{background:var(--amber-bg);box-shadow:inset 0 0 0 2px #C27A00;color:#5d3800}
+.btn.wa{background:#1FAF55;color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 8px 18px -10px rgba(18,140,60,.9)}
+.btn.wa:hover{background:#1a9e4c}
+.btn.sm{min-height:44px;font-size:14.5px;border-radius:12px}
+.linkbtn{border:0;background:none;padding:0;color:var(--forest-d);font-weight:600;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- status ---------- */
+.state{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:3px 9px 3px 7px;border-radius:999px;white-space:nowrap;line-height:1.35}
+.state svg{width:13px;height:13px;stroke-width:2.6}
+.state.ok{background:rgba(121,164,41,.18);color:var(--forest-d)}
+.state.ch{background:var(--amber-bg);color:var(--amber)}
+.state.no{background:none;box-shadow:inset 0 0 0 1px rgba(14,17,20,.18);color:var(--mut)}
+.oth{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:700;color:var(--mut);white-space:nowrap}
+.oth i{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:9.5px;background:rgba(14,17,20,.08);color:var(--ink)}
+.oth.ok i{background:var(--green)}
+.oth.ch i{background:var(--amber-2)}
+
+/* ---------- home ---------- */
+.home{max-width:1680px;margin:0 auto;padding:18px 16px 48px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:18px}
+.intro > *{min-width:0}
+.intro h1{font-size:clamp(30px,8vw,40px);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:6px 0 0}
+.intro h1 em{font-style:normal;color:var(--forest)}
+.lede{font-size:15px;line-height:1.55;color:rgba(17,17,17,.74);margin:0}
+.pcard{background:#fff;border-radius:18px;box-shadow:var(--sh-print);padding:14px 16px 16px;display:grid;gap:12px}
+.pc-hd{display:flex;align-items:center;gap:10px;font-size:14px}
+.pc-hd b{font-weight:700}
+.bar{display:flex;gap:3px;height:8px}
+.bar i{flex:1;border-radius:3px;background:rgba(14,17,20,.1)}
+.bar i.ok{background:var(--green)}.bar i.ch{background:var(--amber-2)}
+.counts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;color:var(--mut)}
+.counts b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.counts .ok b{color:var(--forest)}.counts .ch b{color:#A86400}
+.pc-btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.pc-btns .btn{padding:0 12px;font-size:15px;gap:8px}
+.bcard{display:flex;align-items:center;gap:12px;text-decoration:none;background:#fff;border-radius:16px;box-shadow:var(--sh-soft);padding:12px 14px;transition:box-shadow .2s,transform .2s var(--e-quint)}
+.bcard:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(14,17,20,.2),0 10px 24px -14px rgba(14,17,20,.35)}
+.bcard img{width:34px;height:auto;flex:none}
+.bcard b{display:block;font-size:15px}
+.bcard small{display:block;font-size:12.5px;color:var(--mut);line-height:1.35}
+.bcard .go{margin-left:auto;color:var(--mut)}
+.facts{font-size:13px;color:var(--mut);line-height:1.6}
+.facts b{color:var(--ink)}
+.note{font-size:12.5px;color:var(--mut);line-height:1.5;border-left:2px solid var(--green);padding-left:10px;margin:0}
+
+.filters{position:sticky;top:var(--top-h);z-index:20;display:flex;gap:6px;align-items:center;padding:10px 16px;margin:0 -16px 6px;background:rgba(250,250,247,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);overflow-x:auto;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters .lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin-right:2px;white-space:nowrap}
+.fbtn{border:0;cursor:pointer;height:36px;padding:0 13px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);font-size:13.5px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.fbtn b{font-variant-numeric:tabular-nums;font-weight:800}
+.fbtn[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:none}
+.fbtn .dot{width:8px;height:8px;border-radius:50%;background:rgba(14,17,20,.25)}
+.fbtn .dot.ok{background:var(--green)}.fbtn .dot.ch{background:var(--amber-2)}
+
+.board{display:grid;gap:18px}
+.day h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(17,17,17,.62);display:flex;align-items:baseline;gap:8px}
+.day h2 b{color:var(--ink);font-weight:800}
+.day h2 span{font-weight:600;letter-spacing:0;text-transform:none;color:var(--mut2);margin-left:auto}
+.cards{display:grid;gap:8px}
+.pc{position:relative;display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:start;width:100%;border:0;text-align:left;cursor:pointer;background:#fff;border-radius:14px;padding:8px 12px 8px 8px;box-shadow:var(--sh-soft);transition:transform .2s var(--e-quint),box-shadow .2s,opacity .25s}
+.pc:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(14,17,20,.18),0 12px 26px -14px rgba(14,17,20,.35)}
+.pc.ok{background:#F3F8E9;box-shadow:inset 0 0 0 1.5px rgba(121,164,41,.55),0 1px 2px rgba(14,17,20,.04)}
+.pc.ch{background:#FEF6EA;box-shadow:inset 0 0 0 1.5px rgba(224,160,64,.7),0 1px 2px rgba(14,17,20,.04)}
+.pc.dim{opacity:.28}
+.pc.dim:hover{opacity:.7}
+.th{position:relative;display:block;width:100%;aspect-ratio:4/5;border-radius:9px;overflow:hidden;background:var(--paper-2);box-shadow:inset 0 0 0 1px rgba(14,17,20,.06)}
+.th img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.th img.tall{object-position:center 28%}
+.th img.wide{object-fit:cover;object-position:center}
+.th .tx{display:block;padding:7px;font-size:9.5px;line-height:1.35;color:rgba(17,17,17,.78);height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(#000 40%,transparent 72%);mask-image:linear-gradient(#000 40%,transparent 72%)}
+.th .cl{position:absolute;left:5px;bottom:5px;width:18px;height:18px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+.th .bd{position:absolute;top:5px;right:5px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 2px #fff}
+.th .bd svg{width:13px;height:13px;stroke-width:2.8}
+.bd.ok{background:var(--green)}
+.bd.ch{background:var(--amber-2);color:#3d2600}
+.th .nv{position:absolute;left:5px;top:5px;font-size:9.5px;font-weight:700;background:rgba(17,17,17,.75);color:#fff;border-radius:999px;padding:1px 6px}
+.pc-b{display:grid;gap:4px;min-width:0;padding-top:2px}
+.pc-ch{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;line-height:1.3;min-width:0;white-space:nowrap}
+.pc-ch .cl{width:16px;height:16px;flex:none}
+.pc-ch .cn{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pc-ch .t{flex:none}
+.pc-ch .t{color:var(--mut);font-weight:600;font-variant-numeric:tabular-nums}
+.pc-st .id{font-family:var(--f-mono);font-size:10.5px;font-weight:500;color:var(--forest-d);background:rgba(121,164,41,.12);padding:1px 5px;border-radius:5px;margin-left:auto;white-space:nowrap}
+.pc-hook{font-size:13.5px;line-height:1.38;color:rgba(17,17,17,.84);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-st{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.empty{font-size:13px;color:var(--mut2);padding:8px 2px}
+.board-end{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;font-size:13px;color:var(--mut)}
+
+/* ---------- panel ---------- */
+.scrim{position:fixed;left:0;right:0;bottom:0;top:var(--top-h);z-index:45;background:rgba(17,17,17,.3);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.panel{position:fixed;z-index:50;top:var(--top-h);right:0;bottom:0;width:100%;background:var(--air);display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .42s var(--e-expo),visibility 0s linear .42s;outline:0}
+.panel.on{transform:none;visibility:visible;transition:transform .42s var(--e-expo),visibility 0s}
+.pn-hd{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--hair);flex:none}
+.back{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 16px 0 10px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-weight:700;font-size:14.5px;cursor:pointer;white-space:nowrap;flex:none}
+.back:hover{background:#2a2a2a}
+.back svg{width:18px;height:18px;stroke-width:2.4}
+.pn-title{margin:0 0 0 6px;font-size:13.5px;font-weight:600;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-variant-numeric:tabular-nums}
+.pn-title b{color:var(--ink);font-weight:800}
+.nav{width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);display:grid;place-items:center;cursor:pointer;color:var(--ink);flex:none}
+.nav:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.35)}
+.nav[disabled]{opacity:.3;cursor:default}
+.strip{flex:none;overflow-x:auto;scrollbar-width:none;background:#fff;border-bottom:1px solid var(--hair);overscroll-behavior-x:contain}
+.strip::-webkit-scrollbar{display:none}
+.st-in{display:flex;gap:12px;padding:6px 12px 8px;width:max-content;margin:0 auto}
+.sg{display:grid;gap:3px}
+.sg .sd{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut2);white-space:nowrap}
+.sg .sr{display:flex;gap:5px}
+.sb{position:relative;width:38px;height:38px;border-radius:9px;border:0;padding:0;cursor:pointer;background:var(--paper-2);overflow:visible;box-shadow:inset 0 0 0 1px rgba(14,17,20,.1);flex:none}
+.sb .in{position:absolute;inset:0;border-radius:9px;overflow:hidden;display:grid;place-items:center}
+.sb img.p{width:100%;height:100%;object-fit:cover;object-position:top}
+.sb .cl{width:18px;height:18px}
+.sb.ok{box-shadow:0 0 0 2px var(--green)}
+.sb.ch{box-shadow:0 0 0 2px var(--amber-2)}
+.sb.cur{box-shadow:0 0 0 2px var(--air),0 0 0 4px var(--ink)}
+.sb .dt{position:absolute;right:-4px;top:-4px;width:15px;height:15px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 1.5px #fff;z-index:1}
+.sb .dt svg{width:9px;height:9px;stroke-width:3.4}
+.sb.dim .in{opacity:.5}
+.pn-bd{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.pn-ft{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + var(--safe-b));background:rgba(250,250,247,.96);border-top:1px solid var(--hair)}
+.pn-ft .kbd{display:none}
+.enter-l{animation:inL .38s var(--e-expo)}
+.enter-r{animation:inR .38s var(--e-expo)}
+@keyframes inL{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- post view ---------- */
+.post{display:grid;gap:18px;padding:16px 16px 28px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ch-badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.ch-badge .cl{width:24px;height:24px;flex:none}
+.when{font-size:14px;color:var(--mut);font-weight:500}
+.when b{color:var(--ink);font-weight:700}
+.pid{font-family:var(--f-mono);font-size:11.5px;font-weight:500;color:var(--forest-d);background:rgba(121,164,41,.12);padding:2px 7px;border-radius:6px}
+.fmt{font-size:13.5px;color:var(--mut);margin-top:4px;line-height:1.45}
+.stage{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}
+.vers{display:inline-flex;padding:3px;border-radius:999px;background:rgba(14,17,20,.05);box-shadow:inset 0 0 0 1px rgba(14,17,20,.07);max-width:100%}
+.vers button{border:0;background:none;border-radius:999px;padding:8px 14px;font-weight:600;font-size:13px;color:rgba(17,17,17,.7);cursor:pointer;white-space:nowrap}
+.vers button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgba(14,17,20,.06),0 2px 6px -2px rgba(14,17,20,.18)}
+.vers-lbl{font-size:12px;color:var(--mut);margin-top:-4px}
+.mock{width:100%;max-width:480px;background:#fff;border-radius:14px;box-shadow:var(--sh-print);overflow:hidden;color:#0f1419;font-size:14.5px;line-height:1.45}
+.mh{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.mh .mav{width:40px;height:40px;border-radius:50%;flex:none;object-fit:cover;box-shadow:0 0 0 1px rgba(14,17,20,.1)}
+.mh .nm{font-weight:700;font-size:14.5px;line-height:1.25}
+.mh .sub{font-size:12.5px;color:#65676b;line-height:1.3;display:flex;align-items:center;gap:4px}
+.mh .sub svg{width:12px;height:12px}
+.mh .more{margin-left:auto;color:#65676b}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal}
+.lnk{color:#0a66c2;overflow-wrap:anywhere}
+.tag{color:#0a66c2}
+.acts{display:flex;align-items:center;justify-content:space-around;padding:6px 8px 8px;color:#5f6368;font-size:13px;font-weight:600;border-top:1px solid rgba(0,0,0,.08)}
+.acts span{display:inline-flex;align-items:center;gap:6px;padding:8px 6px}
+.cap-note{font-size:12px;color:var(--mut);text-align:center;max-width:460px;line-height:1.45}
+.m-li .mh .mav{border-radius:6px}
+.m-li .txt{padding:0 16px 12px}
+.m-li .follow{margin-left:auto;color:#0a66c2;font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:2px}
+.m-li .react{display:flex;align-items:center;gap:6px;padding:8px 16px;font-size:12.5px;color:#666}
+.m-li .react i{width:16px;height:16px;border-radius:50%;background:#378fe9;display:inline-block;box-shadow:0 0 0 1.5px #fff}
+.m-x{border-radius:16px;padding:12px 14px 4px}
+.xrow{display:grid;grid-template-columns:40px 1fr;gap:10px}
+.xrow .mav{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 1px rgba(14,17,20,.1)}
+.xhd{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap;font-size:14.5px;line-height:1.3}
+.xhd b{font-weight:700}
+.xhd span{color:#536471}
+.m-x .txt{font-size:15px;line-height:1.4;margin-top:2px}
+.m-x .lnk{color:#1d9bf0}
+.m-x .gal{margin-top:10px;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px #cfd9de}
+.xacts{display:flex;justify-content:space-between;color:#536471;font-size:13px;padding:10px 0 8px;max-width:420px}
+.xacts span{display:inline-flex;align-items:center;gap:5px}
+.xacts svg{width:18px;height:18px}
+.thread .av-col{position:relative}
+.thread .av-col::after{content:"";position:absolute;left:19px;top:44px;bottom:-8px;width:2px;background:#cfd9de}
+.xreply{border-top:1px solid #eff3f4;margin:0 -14px;padding:12px 14px 4px}
+.xcount{font-size:12px;color:var(--mut)}
+.m-fb .txt{padding:0 16px 12px;font-size:15px}
+.m-fb .lnk{color:#385898}
+.m-fb .acts{color:#65676b}
+.fb-react{display:flex;justify-content:space-between;padding:8px 16px;font-size:13px;color:#65676b}
+.lp{background:#f0f2f5;border-top:1px solid rgba(0,0,0,.06)}
+.lp-img{aspect-ratio:1.91/1;display:grid;place-items:center;background:linear-gradient(135deg,#FAFAF7 0%,#EFEEE7 60%,#E3EDCB 100%)}
+.lp-img img{width:46%;height:auto}
+.lp-meta{padding:10px 14px 12px}
+.lp-meta .d{font-size:12px;text-transform:uppercase;color:#65676b;letter-spacing:.02em}
+.lp-meta .t{font-weight:700;font-size:15.5px;color:#050505}
+.m-ig{border-radius:10px}
+.m-ig .mh .mav{width:34px;height:34px;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #d62976}
+.m-ig .nm{font-size:13.5px}
+.igacts{display:flex;align-items:center;gap:14px;padding:10px 14px 4px;color:#111}
+.igacts svg{width:24px;height:24px}
+.igacts .sv{margin-left:auto}
+.m-ig .cap{padding:4px 14px 14px;font-size:14px}
+.m-ig .cap b{font-weight:700;margin-right:6px}
+.m-ig .tag,.m-ig .lnk{color:#00376b}
+.m-ig .dt{font-size:11.5px;color:#737373;text-transform:uppercase;letter-spacing:.03em;margin-top:8px}
+.gal{position:relative;background:#f4f4f2;touch-action:pan-y pinch-zoom}
+.snap{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y pinch-zoom}
+.snap::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;margin:0;position:relative;container-type:inline-size}
+.sl img{display:block;width:100%;height:auto}
+.gal .cnt{position:absolute;top:10px;right:10px;background:rgba(17,17,17,.72);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;pointer-events:none}
+.dots{display:flex;justify-content:center;gap:5px;padding:10px 0 2px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c7c7c7;transition:background .2s,transform .2s}
+.dots i.on{background:#0095f6;transform:scale(1.1)}
+.gbtn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 10px -2px rgba(0,0,0,.35);display:grid;place-items:center;cursor:pointer;color:#111;z-index:3}
+.gbtn.p{left:10px}.gbtn.n{right:10px}
+.gbtn svg{width:18px;height:18px;stroke-width:2.4}
+.phone{position:relative;width:min(100%,360px,calc((100dvh - 390px) * 9 / 16));min-width:250px;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#111;box-shadow:var(--sh-print),0 0 0 6px #fff,0 0 0 7px rgba(14,17,20,.08);margin:6px 0}
+.phone .gal,.phone .snap,.phone .sl{height:100%}
+.phone .sl img{height:100%;object-fit:cover}
+.st-top{position:absolute;left:0;right:0;top:0;z-index:2;padding:10px 10px 30px;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0));pointer-events:none;color:#fff}
+.st-segs{display:flex;gap:3px}
+.st-segs i{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.45)}
+.st-segs i.on,.st-segs i.done{background:#fff}
+.st-who{display:flex;align-items:center;gap:8px;margin-top:9px;font-size:13px;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.st-who img{width:28px;height:28px;border-radius:50%;background:#fff}
+.st-who span{opacity:.85;font-weight:500}
+.tapz{position:absolute;top:70px;bottom:70px;width:34%;z-index:2;border:0;background:none;cursor:pointer;padding:0}
+.tapz.p{left:0}.tapz.n{right:0}
+.st-bot{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 12px 14px;pointer-events:none}
+.st-bot .reply{flex:1;height:38px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(17,17,17,.35);font-size:13px;color:rgba(17,17,17,.6);display:flex;align-items:center;padding:0 14px;background:rgba(255,255,255,.4)}
+.st-bot svg{color:#111}
+.stk{position:absolute;left:50%;transform:translate(-50%,-50%);z-index:1;pointer-events:none;font-family:var(--f-sans)}
+.lstk{display:inline-flex;align-items:center;gap:1.8cqw;background:#fff;border-radius:2.6cqw;padding:2.6cqw 4.2cqw;box-shadow:0 2cqw 6cqw -2cqw rgba(0,0,0,.35);font-weight:700;font-size:4.4cqw;letter-spacing:.01em;text-transform:uppercase;color:#2e7fd9;white-space:nowrap}
+.lstk svg{width:4.8cqw;height:4.8cqw;stroke-width:2.4}
+.rl-side{position:absolute;right:8px;bottom:96px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:16px;color:#111;pointer-events:none}
+.rl-side svg{width:26px;height:26px;filter:drop-shadow(0 1px 1px rgba(255,255,255,.6))}
+.rl-cap{position:absolute;left:12px;right:56px;bottom:14px;z-index:2;color:#111;font-size:12.5px;line-height:1.35;pointer-events:none}
+.rl-cap .rw{display:flex;align-items:center;gap:7px;font-weight:700;margin-bottom:4px}
+.rl-cap img{width:26px;height:26px;border-radius:50%;background:#fff}
+.rl-cap .one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.85}
+.rl-tag{position:absolute;top:12px;left:12px;z-index:3;font-size:12px;font-weight:700;color:#111;background:rgba(255,255,255,.85);padding:4px 10px;border-radius:999px}
+.play{position:absolute;top:10px;right:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 9px;border:0;border-radius:999px;background:rgba(17,17,17,.78);color:#fff;font-size:12.5px;font-weight:600;cursor:pointer}
+.play svg{width:14px;height:14px;fill:currentColor;stroke:none}
+.rl-prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(17,17,17,.12);z-index:3}
+.rl-prog i{display:block;height:100%;width:0;background:#111}
+.kf{font-size:13px;color:var(--mut);font-weight:600;min-width:118px;text-align:center;font-variant-numeric:tabular-nums}
+.fctl{display:flex;align-items:center;gap:6px}
+.fctl .nav{box-shadow:var(--sh-soft)}
+
+.info{display:grid;gap:14px;align-content:start;min-width:0}
+.card{background:#fff;border-radius:16px;box-shadow:var(--sh-soft);padding:15px 17px}
+.card h3{margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(17,17,17,.6)}
+.card p{margin:0}
+.why p{font-size:15px;line-height:1.55}
+.paper{background:var(--paper-2);box-shadow:inset 0 0 0 1px rgba(14,17,20,.07)}
+.frames{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:f}
+.frames li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:14.5px;counter-increment:f}
+.frames li::before{content:counter(f);font-family:var(--f-mono);font-size:11px;font-weight:500;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:rgba(121,164,41,.14);color:var(--forest-d);margin-top:1px}
+.kv{font-size:13px;color:var(--mut);margin-top:10px;overflow-wrap:anywhere}
+.kv b{color:var(--ink);font-weight:600}
+details.alt summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--mut);list-style:none;display:flex;align-items:center;gap:6px;padding:4px 0}
+details.alt summary::-webkit-details-marker{display:none}
+details.alt summary::before{content:"";width:7px;height:7px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-right:2px}
+details.alt[open] summary::before{transform:rotate(45deg)}
+details.alt ol{margin:10px 0 0;padding-left:20px;font-size:13.5px;color:var(--mut);display:grid;gap:6px}
+.other{border-left:3px solid var(--green)}
+.other.ch{border-left-color:var(--amber-2)}
+.other .who{font-weight:700;font-size:13.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.other p{font-size:14.5px;margin-top:6px;white-space:pre-wrap}
+.cmt label{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.cmt .saved{font-size:12px;color:var(--forest-d);opacity:0;transition:opacity .3s;font-weight:600}
+.cmt .saved.on{opacity:1}
+textarea{width:100%;min-height:92px;resize:vertical;border:0;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;line-height:1.45;color:var(--ink);background:var(--air);box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);transition:box-shadow .2s;margin-top:8px}
+textarea:focus{outline:0;box-shadow:inset 0 0 0 1.5px var(--forest),0 0 0 4px rgba(121,164,41,.18)}
+textarea.need{box-shadow:inset 0 0 0 1.5px #C27A00,0 0 0 4px rgba(224,160,64,.22);animation:nudge .4s}
+@keyframes nudge{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.hint{font-size:13px;color:var(--amber);margin-top:8px;font-weight:600;display:none}
+.hint.on{display:block}
+.decided{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}
+
+/* ---------- send view ---------- */
+.sendv{padding:18px 16px 32px;display:grid;gap:16px;max-width:760px;margin:0 auto}
+.sendv h2{margin:4px 0 0;font-size:clamp(26px,6vw,34px);line-height:1.05;letter-spacing:-.025em;font-weight:800}
+.sendv h2 em{font-style:normal;color:var(--forest)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:#fff;border-radius:14px;box-shadow:var(--sh-soft);padding:12px 14px}
+.stat .v{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat .l{font-size:12px;color:var(--mut);font-weight:600}
+.stat.ok .v{color:var(--forest)}.stat.ch .v{color:#A86400}
+.notice{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;background:var(--amber-bg);color:#5d3800;border-radius:14px;padding:12px 14px;font-size:14px;font-weight:600}
+.send{display:grid;gap:10px}
+.send .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.copied{font-size:13px;color:var(--forest-d);font-weight:600;min-height:20px;text-align:center}
+pre.msg{white-space:pre-wrap;font-family:var(--f-mono);font-size:12.5px;line-height:1.55;background:#fff;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(14,17,20,.1);padding:14px 16px;margin:10px 0 0;max-height:420px;overflow:auto}
+.list{display:grid;gap:8px}
+.li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:start;background:#fff;border:0;text-align:left;border-radius:14px;box-shadow:var(--sh-soft);padding:12px 14px;cursor:pointer;width:100%}
+.li .cl{width:22px;height:22px;margin-top:1px}
+.li .h{font-weight:700;font-size:14.5px}
+.li .h span{font-weight:500;color:var(--mut)}
+.li .s{display:block;font-size:13px;color:var(--mut)}
+.li .c{grid-column:2/-1;font-size:14px;margin-top:4px;white-space:pre-wrap;color:rgba(17,17,17,.84);border-left:2px solid rgba(14,17,20,.12);padding-left:10px}
+.foot{font-size:12.5px;color:var(--mut2);text-align:center}
+
+/* ---------- picker ---------- */
+.modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:16px;background:rgba(17,17,17,.42);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.mcard{width:min(560px,100%);background:var(--air);border-radius:22px;box-shadow:0 30px 80px -20px rgba(0,0,0,.45);padding:22px 20px 18px;outline:0}
+.mcard h2{margin:8px 0 6px;font-size:26px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.mp{margin:0;font-size:14.5px;color:var(--mut)}
+.who-grid{display:grid;gap:10px;margin-top:18px}
+.pick{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:14px;border:0;text-align:left;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:var(--sh-soft);cursor:pointer;transition:transform .2s var(--e-quint),box-shadow .2s}
+.pick:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(14,17,20,.2),0 10px 24px -14px rgba(14,17,20,.35)}
+.pick[aria-current="true"]{box-shadow:0 0 0 2px var(--forest),var(--sh-soft)}
+.pick .av{width:48px;height:48px;font-size:19px}
+.pick .n{font-size:18px;font-weight:800;letter-spacing:-.01em;display:block}
+.pick .r{font-size:13px;color:var(--mut);display:block}
+.pick .pg{font-size:12.5px;color:var(--forest-d);font-weight:600;display:block}
+.pick .go{color:var(--mut)}
+.pk-close{display:block;margin:14px auto 0;font-size:14px}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:calc(24px + var(--safe-b));transform:translate(-50%,16px);opacity:0;z-index:95;background:#111;color:#fff;font-size:14px;font-weight:600;padding:10px 12px 10px 16px;border-radius:999px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);transition:opacity .25s,transform .35s var(--e-expo);pointer-events:none;white-space:nowrap;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast.up{bottom:calc(var(--ft-h) + var(--safe-b) + 12px)}
+.toast button{border:0;background:rgba(255,255,255,.16);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px;cursor:pointer}
+
+/* ---------- phone tweaks ---------- */
+@media (max-width:599px){
+  .home-link .tt{display:none}
+  .home-link img{height:26px}
+  .hlink span:not(.vh){display:none}
+  .hlink{padding:0;width:40px;justify-content:center}
+  .chip .nm{display:none}
+  .chip{padding:0 5px}
+  .pn-ft .btn{font-size:15px;gap:7px;padding:0 10px}
+  .pc-btns .btn{font-size:14.5px;gap:6px;padding:0 8px}
+  .filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible}
+  .filters .lbl{display:none}
+  .fbtn{height:auto;min-height:50px;flex-direction:column;justify-content:center;gap:0;padding:5px 4px;border-radius:12px;font-size:12px;line-height:1.2}
+  .fbtn b{font-size:17px;order:-1}
+  .fbtn .dot{position:absolute;top:7px;right:7px}
+  .fbtn{position:relative}
+  .pc.dim{display:none}
+  .day:not(:has(.pc:not(.dim))){display:none}
+}
+@media (max-width:400px){ .pc-btns .btn svg{display:none} }
+@media (max-width:370px){
+  .hlink span:not(.vh){display:none}
+  .hlink{padding:0;width:40px;justify-content:center}
+  .pn-ft .btn svg{display:none}
+}
+
+/* ---------- tablet: days wrap into 4 columns ---------- */
+@media (min-width:760px){
+  .home{padding:22px 24px 48px}
+  .intro{grid-template-columns:minmax(0,1.15fr) minmax(300px,1fr);column-gap:28px;align-items:start}
+  .intro > .lead-col{grid-column:1}
+  .intro > .act-col{grid-column:2;grid-row:1/span 2}
+  .filters{margin:0 -24px 8px;padding:10px 24px}
+  .board{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 12px;align-items:start}
+  .day{background:rgba(14,17,20,.028);border-radius:14px;padding:10px 8px 8px}
+  .day h2{flex-wrap:wrap;gap:2px 6px;padding:0 2px}
+  .day h2 span{flex-basis:100%;margin-left:0}
+  .pc{grid-template-columns:1fr;gap:8px;padding:6px 6px 9px}
+  .th{aspect-ratio:auto;height:96px}
+  .pc-b{padding:0 3px}
+  .pc-hook{display:none}
+}
+/* ---------- laptop: side column + full week in 7 columns ---------- */
+@media (min-width:1200px){
+  :root{--top-h:64px}
+  .top-row{padding:0 28px}
+  .home{display:grid;grid-template-columns:292px minmax(0,1fr);gap:24px;padding:24px 28px 40px}
+  .day{padding:9px 5px 6px}
+  .pc{padding:5px 5px 8px}
+  .pc-st{gap:4px}
+  .pc-btns{grid-template-columns:minmax(0,1fr)}
+  .intro .lede{font-size:14.5px}
+  .intro{display:flex;flex-direction:column;gap:14px;margin:0;position:sticky;top:calc(var(--top-h) + 20px);align-self:start}
+  .intro h1{font-size:36px}
+  .filters{margin:0 0 8px;padding:0 0 10px;top:var(--top-h);padding-top:10px}
+  .board{grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+  .th{height:78px}
+  .pc-ch{font-size:12px;gap:5px}
+}
+/* ---------- panel on wider screens ---------- */
+@media (min-width:900px){
+  .panel{width:min(940px,calc(100vw - 180px));box-shadow:-30px 0 80px -40px rgba(0,0,0,.4);border-left:1px solid var(--hair)}
+  .pn-hd{padding:10px 20px}
+  .st-in{padding:8px 20px 10px}
+  .post{grid-template-columns:minmax(0,1fr) 330px;gap:18px 28px;padding:22px 26px 28px;align-items:start}
+  .post .meta-wrap{grid-column:1/-1}
+  .info{position:sticky;top:0}
+  .pn-ft{grid-template-columns:1fr auto auto;align-items:center;padding:12px 26px}
+  .pn-ft .btn{min-width:210px}
+  .pn-ft .kbd{display:block;font-size:12px;color:var(--mut2)}
+  .pn-ft .kbd kbd{font-family:var(--f-mono);font-size:11px;background:#fff;border-radius:5px;padding:1px 6px;box-shadow:inset 0 0 0 1px rgba(14,17,20,.15),0 1px 0 rgba(14,17,20,.12)}
+  .sendv{padding:26px 28px 40px}
+  .who-grid{grid-template-columns:1fr 1fr}
+  .mcard{padding:28px 28px 20px}
+}
+
+
+.syncbar{display:flex;justify-content:center;font-size:12px;font-weight:600;color:var(--mut);padding:0 16px}
+.syncbar span{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;margin-top:6px;border-radius:999px;background:rgba(14,17,20,.045)}
+.syncbar span:before{content:"";width:7px;height:7px;border-radius:50%;background:#b8bec4}
+.syncbar.ok span:before{background:var(--green)}
+.syncbar.busy span:before{background:var(--amber-2)}
+.syncbar.bad span:before{background:#c4553c}
+.syncnote{font-size:12.5px;color:var(--mut);margin:2px 0 0}
+.rbs{display:inline-flex;gap:3px;align-items:center}
+.rb{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:10.5px;font-weight:800;font-style:normal;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.2);color:var(--mut)}
+.rb.ok{background:var(--green);box-shadow:none;color:#16210a}
+.rb.ch{background:var(--amber-2);box-shadow:none;color:#3a2200}
+.btn.sm2{white-space:normal;min-height:40px;height:auto;padding:8px 12px;font-size:13px;line-height:1.25;width:100%;text-align:center}
+.resend{margin-top:2px}
+.when2{font-weight:500;color:var(--mut);font-size:12px;margin-left:4px}
+.resend-msg{font-size:12.5px;color:var(--mut);margin:6px 0 0}
+
+.wk-nav{display:inline-flex;align-items:center;gap:2px;background:var(--bg2,#f2f4ef);border:1px solid var(--line,#e2e7dc);border-radius:999px;padding:2px;margin-left:6px}
+.wk-nav a{font-size:12px;font-weight:600;color:var(--ink2,#4b5548);text-decoration:none;padding:4px 10px;border-radius:999px;line-height:1.2;white-space:nowrap}
+.wk-nav a:hover{color:var(--ink,#141a12)}
+.wk-nav a.on{background:#fff;color:var(--ink,#141a12);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+@media(max-width:640px){.wk-nav{margin-left:0}.wk-nav a{padding:3px 8px;font-size:11px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the week</a>
+<header class="top">
+  <div class="top-row">
+    <a class="home-link" href="./" data-act="home" aria-label="Celetel, back to all posts">
+      <img src="assets/brand/celetel-logo-full-colour.svg" width="2260" height="820" alt="Celetel">
+      <span class="tt">Week 2 approvals</span>
+    </a>
+    <nav class="wk-nav" aria-label="Switch week"><a href="../week1/">W1</a><a href="../week2/" class="on" aria-current="page">W2</a><a href="../week3/">W3</a></nav>
+    <span class="sp"></span>
+    <a class="hlink" href="../brand/" title="Brand guidelines" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8.5 7.5h7"/></svg><span>Brand guidelines</span><span class="vh"> (opens in a new tab)</span></a>
+    <a class="hlink" id="sheetLink" title="Review log (Google Sheet)" href="https://docs.google.com/spreadsheets/d/1BZPeZsX28RNQaa0AekrIgN8eKF3ZDaQ914KuiGPEj8I/edit" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg><span>Review log (Google Sheet)</span><span class="vh"> (opens in a new tab)</span></a>
+    <button class="chip" id="whoBtn" type="button" data-act="who"><span class="av" id="whoAv"></span><span class="nm" id="whoName"></span></button>
+  </div>
+</header>
+<div class="syncbar" id="syncBar" role="status" aria-live="polite"></div>
+
+<main class="home" id="home"></main>
+
+<div class="scrim" id="scrim" data-act="home"></div>
+<section class="panel" id="panel" aria-labelledby="pnTitle" tabindex="-1">
+  <div class="pn-hd">
+    <button class="back" type="button" data-act="home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All posts</button>
+    <h2 class="pn-title" id="pnTitle"></h2>
+    <span class="sp"></span>
+    <button class="nav" type="button" data-act="prev" aria-label="Previous post"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="nav" type="button" data-act="next" aria-label="Next post"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <nav class="strip" id="strip" aria-label="All 15 posts"></nav>
+  <div class="pn-bd" id="pnBody"></div>
+  <div class="pn-ft" id="pnFoot"></div>
+</section>
+
+<div class="modal" id="picker" role="dialog" aria-modal="true" aria-labelledby="pkTitle" hidden>
+  <div class="mcard" tabindex="-1">
+    <div class="eyebrow">Celetel social · Week 2</div>
+    <h2 id="pkTitle">Choose your name to start</h2>
+    <p class="mp">Your answers are saved on this device, separately for each reviewer. Nothing is sent until you send the feedback.</p>
+    <div class="who-grid" id="pkGrid"></div>
+    <button class="linkbtn pk-close" type="button" data-act="closePicker" id="pkClose">Close</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button type="button" id="toastUndo">Undo</button></div>
+
+<script id="data" type="application/json">{"title":"Celetel social, Week 2","week":"Sat 19 Dec – Fri 25 Dec 2026, IST","posts":[{"id":"X-8","channel":"X (@celetelhq)","format":"Image post","date":"2026-12-19","day":"Sat 19 Dec","time":"10:30 IST","copy":"Same platform, different first message:\n\nBFSI: OTPs and fraud alerts\nHealthcare: appointment reminders\nLogistics: delivery slots and ETAs\nReal estate: site-visit confirmations\n\nNone of them sells anything. Each decides whether the customer opens the next one from that number.","why":"Four industries, four first messages, and the point that none of them is a sales message. Enterprise buyers in BFSI, healthcare, logistics and real estate see their own first message named, without any claim from us. The closing line gives a stranger something to take away: the first message is what earns the next open. The image adds one labelled example per industry, so the post is worth keeping even from a zero-follower account.","hashtags":[],"assets":[{"src":"assets/X-8_1600x900.webp","thumb":"assets/thumbs/X-8_1600x900.webp","w":1600,"h":900,"alt":"Same platform, different first message. None of them sells anything. Each decides whether the customer opens the next one from that number. Four example first messages: BFSI, OTPs and fraud alerts: Card ending 4417 used for ₹2,350 at Example Mart. Not you: reply BLOCK. Healthcare, appointment reminders: Dr Mehta, Tue 22 Dec, 4:30 PM. Reply 1 to confirm. Logistics, delivery slots and ETAs: Arriving tomorrow, 10 AM to 1 PM. Reply 2 to change the slot. Real estate, site-visit confirmations: Site visit confirmed: Sat 26 Dec, 11 AM, Tower B.","sticker":null}],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · If X-1 hasn't gone out by Fri 18 Dec: post X-1 at 10:00 IST today and pin it, then this post at 10:30 IST (week2-drafts, 'The X gap'). Don't catch up the other unposted Week 1 X posts. · Changed from week2-drafts: the closing line 'The channel depends on the moment, not the industry' is replaced, because it restates IG-4's Week 1 line 'Pick the channel by the message, not by habit'. · Image added (1600x900). Every message on it is labelled Example. ₹2,350 is an example amount inside a fraud alert, not a price. · Industry list comes from the use cases on celetel.com (master plan X-8)."},{"id":"IG-9","channel":"Instagram","format":"Carousel, 5 slides (feed post 1 of 2)","date":"2026-12-19","day":"Sat 19 Dec","time":"18:30 IST","copy":"Year-end sale week is when every brand messages the same customers. The ones who asked to hear from you are the ones worth messaging.\n\nThree habits that cost nothing:\n1. Ask at checkout, with two separate boxes: order updates, and offers. Don't tick them for the customer.\n2. Write the yes down: number, date and time, and where they said it.\n3. When someone says stop, stop the offers that day.\n\nThe checkbox wording on slide 2 is an example. Use your own words, and keep it that plain.\n\nCeletel puts WhatsApp, RCS and SMS on one platform. 14-day trial, no card: link in bio.","why":"Sale season plus Meta's per-user marketing limits mean the list matters more than the copy. This is a how-to any store can use today, with no product claim, and every slide carries something to copy: a list with opt-in status, the two checkboxes, an opt-in record, and a STOP handled properly. The opt-in idea has never run as a post (it sat as one line in bench B-3).","hashtags":["#D2CIndia","#WhatsAppAPI","#ecommerceIndia"],"assets":[{"src":"assets/IG-9_slide-1_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-1_1080x1350.webp","w":1080,"h":1350,"alt":"Before the sale message, check they actually said yes. An example sale list: +91 98xxx xx210, said yes at checkout on 12 Dec, opted in. +91 99xxx xx457, said yes on a form on 3 Nov, opted in. +91 97xxx xx082, no record of a yes, don't send. The sale message goes to the first two. Not the third.","sticker":null},{"src":"assets/IG-9_slide-2_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-2_1080x1350.webp","w":1080,"h":1350,"alt":"Habit 1, ask: Ask at checkout, in plain words. Two boxes. Neither ticked for them. An example checkout for Example Store: a mobile number field and two unticked checkboxes, Send my order updates on WhatsApp, and Send me offers on WhatsApp, then a Place order button. Labels: two separate boxes, neither ticked for them.","sticker":null},{"src":"assets/IG-9_slide-3_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-3_1080x1350.webp","w":1080,"h":1350,"alt":"Habit 2, record: Write the yes down. Phone number, date and time, and where they said it. An example opt-in record: phone +91 98xxx xx210, 19 Dec 2026 at 6:42 PM, at checkout, said yes to order updates and offers, kept in your own records. Two earlier entries: one from a form on 3 Nov, one from a chat on 14 Dec.","sticker":null},{"src":"assets/IG-9_slide-4_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-4_1080x1350.webp","w":1080,"h":1350,"alt":"Habit 3, stop: Make stop easy. Someone replies STOP to an offer: take them off offers that day. Keep order updates going if they still want them. Example WhatsApp chat: the store sends a year-end sale offer with 'Reply STOP to stop offers'. The customer replies STOP. The store confirms: Done. No more offers from us. You'll still get updates on your orders. Status, same day: offers off, order updates on.","sticker":null},{"src":"assets/IG-9_slide-5_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-5_1080x1350.webp","w":1080,"h":1350,"alt":"The rule: A smaller list of people who said yes beats a big list of people who didn't. Recap: 1, ask at checkout, two boxes, neither ticked. 2, write the yes down: number, date and time, where. 3, make stop easy: offers off the same day. WhatsApp, RCS and SMS on one platform. celetel.com, 14-day trial, no card. Official WhatsApp Business API provider.","sticker":null}],"note":"Zero-audience rule (as Week 1 round 2): slide 1 in week2-drafts was a question ('did they actually say yes?'). It is now a statement: 'Before the sale message, check they actually said yes.' · Every store, phone number, chat and offer on the slides is labelled Example. Phone numbers are masked (98xxx xx210). '20% off till Sunday' on slide 4 is an example store offer, not a Celetel price. · Replaces IG-3 (plan prices, held until Ayesha clears pricing). IG-2 (COD flow) would repeat IG-1. · Instagram account is @celetel.official per the 12 Dec metrics pull; Ranjeet to confirm the bio and link-in-bio URL before posting (link: https://www.celetel.com/pricing?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig9)."},{"id":"X-33","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-20","day":"Sun 20 Dec","time":"10:30 IST","copy":"A messaging setup isn't tested on a sale day. Everyone is watching then.\n\nIt's tested on a quiet Sunday, when failures pile up in the delivery reports and nobody is looking.\n\nDecide now who gets that alert, and on which phone.","why":"Replaces the X-14 poll. A zero-follower account can't run a poll, so the slot gets a standalone statement instead. It posts on a quiet Sunday, so the reader is living the point as they read it. The lever is loss aversion plus a little reverse psychology: a messaging vendor saying the real test isn't the busy day everyone prepares for. It ends on one action an ops, CX or product lead can take on Monday. It makes no claim about Celetel's alerting.","hashtags":[],"assets":[],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-14 (native poll 'Who owns customer messaging at your company?'): standing rule, no questions, polls or reply-bait on X at the zero-audience stage. · Doesn't repeat Week 1 (X-3 is about what 'delivered' means, X-4 about pre-approved bad-day templates). It also doesn't pre-empt Week 3: LI-8 covers who owns the conversation and X-20 who owns replies after 7 PM. This post is about failure alerts. · LI-8 (Week 3) no longer gets poll answers. Its copy doesn't depend on them."},{"id":"LI-15","channel":"LinkedIn company page","format":"Text only","date":"2026-12-21","day":"Mon 21 Dec","time":"09:30 IST","copy":"Last Monday, 14 December, Meta removed general-purpose AI assistants from the WhatsApp Business API in most countries, India included. The best-known one, Instinct, now stays on WhatsApp only in Europe, Brazil and Turkey.\n\nMeta's explanation was one sentence: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"\n\nMeta's rule is aimed at general-purpose assistants. A business answering its own customers about their orders, bookings or accounts is the job the API was built for.\n\nStill, it's a good week for one piece of advice we'd give any client, ourselves included:\n\nDon't build anything that only works if one platform never changes its rules.\n\nThree things worth keeping in your own hands:\n1. Your opt-in records: who said yes, when, and where.\n2. Your customer and order data, in your own systems. The chat should be a window onto that data, not the only copy.\n3. A written copy of your approved templates and their categories, so you could rebuild them quickly if you ever had to.\n\nThat isn't a case against WhatsApp. We're an official WhatsApp Business API provider, and it's the first channel we'd suggest to most Indian businesses. It's a case for knowing which parts of your setup are yours.\n\nReported by Engadget and TechCrunch, 10 December 2026.","why":"The biggest WhatsApp Business API story of the week, while it's still fresh. The reverse psychology is a WhatsApp provider saying 'don't depend on one platform', which builds trust with ops and product leaders without a pitch. Competitors are all launching AI agents, so they can't say this. The three things to keep are practical and stand alone.","hashtags":[],"assets":[],"note":"Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Needs Ayesha's OK on a WhatsApp provider commenting on a Meta policy, especially the line 'Meta's rule is aimed at general-purpose assistants'. · Re-open both sources on Mon 21 Dec before posting. 'Last Monday, 14 December' is only right if it posts on Mon 21 Dec; if it moves, change that line. · Safe partner line used exactly: 'official WhatsApp Business API provider'. · NEW. Replaces LI-4 (coupon teardown): its core is the ₹ price gap, which is on hold until pricing is cleared."},{"id":"X-11","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-21","day":"Mon 21 Dec","time":"10:30 IST","copy":"Don't use WhatsApp for:\n– \"Good morning\" broadcasts\n– 10 promos a week\n– people who never opted in\n– anything you wouldn't want screenshotted\n\nThat's how numbers get reported.","why":"Year-end sale week starts today, and 'send more' is everyone's default. A WhatsApp provider telling people what not to send is the reverse-psychology line, and the timing makes it sharper. A short list that stands alone and gets screenshotted.","hashtags":[],"assets":[],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · Kept word for word from master Week 2 (moved from Thu 17 Dec). · Knock-on for Week 4: X-23 ('Every block and every report counts against it') makes a related point. Reword X-23 so it doesn't repeat this one."},{"id":"IG-S5","channel":"Instagram Stories","format":"Story set, 2 frames (link sticker on frame 2), saved to a highlight","date":"2026-12-21","day":"Mon 21 Dec","time":"18:30 IST","copy":"Frame 1: \"Delivery failed\" is three different problems. Courier updates today (Example): Customer not available (nobody home when the courier came). Address incomplete (no landmark or flat number). Refused at the door (changed their mind, or cash not ready). Same word on the report. Three different fixes.\nFrame 2: Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform.  [Link sticker on the green stage]","why":"Stories are seen mostly by followers, and we have almost none. So, like IG-S1 in Week 1, this set is built for the highlight shelf, where a store owner who visits the profile can read it any day. It splits 'delivery failed' into the three reasons a courier gives, each with its own same-day message. There's nothing to vote on or reply to; the only sticker is the link. It leads into IG-10 on Wednesday without teasing it.","hashtags":[],"assets":[{"src":"assets/IG-S5_frame-1_1080x1920.webp","thumb":"assets/thumbs/IG-S5_frame-1_1080x1920.webp","w":1080,"h":1920,"alt":"Delivery failed is three different problems. Example courier updates today, each marked failed: customer not available, nobody home when the courier came. Address incomplete, no landmark or flat number. Refused at the door, changed their mind, or cash not ready. Same word on the report. Three different fixes.","sticker":null},{"src":"assets/IG-S5_frame-2_1080x1920.webp","thumb":"assets/thumbs/IG-S5_frame-2_1080x1920.webp","w":1080,"h":1920,"alt":"Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider.","sticker":"celetel.com"}],"note":"Zero-audience rule (as Week 1 round 2, IG-S1): the week2-drafts version was a poll sticker ('Had an order come back to you this month?' Yes / Not yet) plus a teaser for Wednesday. Both are removed. The new frames stand alone with no question or teaser. If Ranjeet prefers the poll, it is the drafts version. · The claim note from the drafts no longer applies: 'Most returns start with one missed doorstep' is gone. · Courier reasons are typical status wording, labelled Example, not quoted from any one courier. A business-started WhatsApp message here needs an approved utility template; an SMS needs a DLT-registered template. · Link sticker: place it in the empty green stage at the bottom of frame 2 (y about 1356–1494 px, 71–78%), above the bottom 350 px caption and buttons zone. Save both frames to a new 'Deliveries' highlight. · Replaces IG-S3 (poll: WhatsApp only or with SMS backup), which led with the same backup idea as IG-4 and LI-6.","link_sticker":"https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=igs5"},{"id":"LI-5","channel":"LinkedIn company page","format":"Single image 1200x1500 (myth card)","date":"2026-12-22","day":"Tue 22 Dec","time":"09:30 IST","copy":"Myth we hear a lot: \"Nobody reads SMS any more. WhatsApp killed it.\"\n\nThree things that are true at the same time:\n\n1. WhatsApp is the right first channel for most Indian businesses. We sell it. We mean it.\n2. WhatsApp only works when the number is on WhatsApp, the app is installed, and the message actually reaches the phone. That's most of the time, not all of the time.\n3. SMS is still how most of India gets OTPs. It's boring, regulated (DLT), and it lands.\n\nSo the real choice isn't WhatsApp or SMS. It's what happens to the important message when WhatsApp doesn't deliver.\n\nFor a marketing push, maybe nothing. Let it go.\nFor an OTP, a bank alert or a delivery update, something should happen next: RCS where the handset supports it, then SMS.\n\nThat's why WhatsApp, RCS and SMS sit on one Celetel platform. Not because more channels are better. Because one failed OTP is one customer who can't log in.\n\nYou'll notice we haven't quoted any open rates. Be careful with anyone who does without telling you where the number came from.","why":"Lever: a contrarian myth-bust, with a last line that makes the reader distrust inflated stats (inoculation). It justifies the multi-channel product without naming rivals, and counters the WhatsApp-only pitch and unsourced open-rate claims common on vendor homepages. It's useful to any enterprise team that sends OTPs and alerts, whether or not they buy from us. The card carries the three truths so the post works when saved or shared.","hashtags":[],"assets":[{"src":"assets/LI-5_1200x1500.webp","thumb":"assets/thumbs/LI-5_1200x1500.webp","w":1200,"h":1500,"alt":"A myth we hear a lot: WhatsApp killed SMS, with the word killed struck through. It didn't. Three things are true at the same time. 1, WhatsApp is the right first channel for most Indian businesses. We sell it. We mean it. 2, it only works when the message reaches the phone: on WhatsApp, app installed, phone reachable. Most of the time, not all of it. Marked not always. 3, SMS is still how most of India gets OTPs. Boring, regulated (DLT), and it lands. When WhatsApp doesn't deliver an OTP or an alert: WhatsApp, then RCS, then SMS. Something should happen next. Official WhatsApp Business API provider.","sticker":null}],"note":"Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · NEW in this slot. Replaces LI-16 (Meta INR billing deadline), pulled because Ayesha asked to skip all payment-related posts (payments, billing, fees, GST, pricing) for now. LI-5 comes from the master plan (Tue 15 Dec slot), reworded as below. · No payment, billing or pricing wording: master 'an OTP, a payment alert or a confirmation' is now 'an OTP, a bank alert or a delivery update', master 'every Celetel plan has all three channels' is now 'WhatsApp, RCS and SMS sit on one Celetel platform', and master 'one backup is cheaper than one failed OTP' is now 'one failed OTP is one customer who can't log in'. · Zero-audience rule: the master line 'isn't \"WhatsApp or SMS?\". It's \"what happens … doesn't deliver?\"' is now a statement with no question marks. · Overlap note: week2-drafts benched LI-5 because IG-4 (Week 1 Reel: 'SMS for OTPs') and LI-6 (Thu 24 Dec, OTP route) make a related point. LI-5 is the channel myth; LI-6 is the OTP route. Ranjeet to OK running both in the same week, or swap LI-6 to its company-page fallback in Week 3. · Ayesha to confirm the 'RCS where the handset supports it, then SMS' line. It says what should happen, not that Celetel switches channels automatically. · Text-only in the master plan; this week it gets a 1200x1500 card (LI-5/LI-5_1200x1500.png) in the v4 light design system."},{"id":"X-29","channel":"X (@celetelhq)","format":"Text only + self-reply (source)","date":"2026-12-22","day":"Tue 22 Dec","time":"10:30 IST","copy":"Sale week on WhatsApp: Meta may hold back a marketing template from someone who's had too many lately, from any business (error 131049).\n\nIt depends on how that person reads and how full their inbox is, not on your brand.\n\nSend to people who open. Wait 24h before retrying.","why":"Most marketers only meet this mechanism as an error code in the middle of a sale. Explaining it during sale week is teaching, not selling, and it's specific enough (error 131049, wait 24 hours) to be saved and passed to a developer.","hashtags":[],"assets":[],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-9 (price post, on hold). · Source quotes (Meta): 'WhatsApp may limit the number of marketing template messages a WhatsApp user receives from any business…', based on 'recent marketing message read rate and how many messages they currently have in their inbox'; 'wait at least 24 hours before resending'. · Knock-on for Week 3: master X-15 ('Peak-season restraint') makes a similar 'send fewer' point. Retire X-15 or swap in a bench post.","self_reply":"Source, Meta's 'Per-user marketing template message limits': https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits"},{"id":"LI-7","channel":"LinkedIn company page","format":"Document (PDF carousel), 9 pages, 1080x1350 (A08)","date":"2026-12-23","day":"Wed 23 Dec","time":"09:30 IST","copy":"Seven things to check in any WhatsApp API vendor before you sign. Including us.\n\n1. Whether they're an official WhatsApp Business API provider, or an unofficial wrapper around the WhatsApp app.\n2. Whether their delivery reports separate sent, delivered and read. \"Sent\" only means the message left.\n3. How template approvals and rejections are handled: who submits them, where you see the status, and whether you see the reason.\n4. What happens to a message WhatsApp doesn't deliver, and whether the backup channel is on the same plan or with another vendor.\n5. Who you talk to when a template is rejected.\n6. Whether you can export your contacts and chat history if you leave.\n7. What the trial includes, and whether it needs a card.\n\nOur short answers to two of them: WhatsApp, RCS and SMS are on every Celetel plan (check 4). The trial is 14 days, with no card (check 7). For the other five, check us the way you'd check anyone else, and hold us to the answer.\n\nChecks 5 and 6 are the ones vendors are slowest to answer. Get them in writing anyway.\n\nhttps://www.celetel.com/?utm_source=linkedin&utm_medium=social&utm_campaign=launch_w2&utm_content=li7","why":"The month's main saveable asset for buyers comparing vendors. With competitors all shipping AI agents this week, the API route, delivery reports, template handling, exports and support are still what decide a purchase. Each page is a fill-in card a buyer can use on any vendor, us included. That's authority through transparency, and the comparison happens on our terms.","hashtags":[],"assets":[{"src":"assets/LI-7_slide-1_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-1_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 1 of 9: 7 things to check in any WhatsApp API vendor. Including us. A checklist: 01 official API, not a wrapper. 02 sent, delivered and read. 03 how templates get approved. 04 if WhatsApp doesn't deliver. 05 help with rejected templates. 06 export if you leave. 07 what the trial includes.","sticker":null},{"src":"assets/LI-7_slide-2_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-2_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 2 of 9, check 1 of 7: Whether they're an official WhatsApp Business API provider. Or an unofficial wrapper around the WhatsApp app. Example: how they connect to WhatsApp, tick one. Official WhatsApp Business API: templates go to Meta for approval, and the number runs under WhatsApp's business rules; built for business messaging. Unofficial wrapper: automates the WhatsApp app or WhatsApp Web from outside; against WhatsApp's terms. Tick one, in writing. With a wrapper, the number is what's at risk.","sticker":null},{"src":"assets/LI-7_slide-3_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-3_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 3 of 9, check 2 of 7: Delivery reports that separate sent, delivered and read. Sent only means it left. The other two tell you it arrived. Example delivery report for one campaign, with a blank count for each status: sent, left the vendor's platform. Delivered, reached the customer's phone. Read, opened by the customer. Failed, not delivered, with a reason. One sent number for everything hides the failures.","sticker":null},{"src":"assets/LI-7_slide-4_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-4_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 4 of 9, check 3 of 7: How template approvals and rejections are handled. Who submits them, where the status shows, and why. Example template delivery_slot_v1, category utility, moving from submitted to in review, then approved or rejected. Who submits it to Meta: you or vendor. Where you see the status: blank. Rejection reason shown: yes or no. A rejection without a reason is a guess.","sticker":null},{"src":"assets/LI-7_slide-5_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-5_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 5 of 9, check 4 of 7: What happens when WhatsApp doesn't deliver. And whether the backup channel is on the same plan, or with another vendor. Example: one WhatsApp message, not delivered. Backup channel: two checkboxes, on the same plan, with another vendor. Get the answer in writing.","sticker":null},{"src":"assets/LI-7_slide-6_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-6_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 6 of 9, check 5 of 7: Who helps when a template is rejected. Get a named process, not just a ticket number. Example template order_delayed_v2, category utility, rejected. Blank lines: who you contact, how you reach them, how long a fix takes. A named person or a written process.","sticker":null},{"src":"assets/LI-7_slide-7_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-7_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 7 of 9, check 6 of 7: Whether you can export your contacts and chats if you leave. Check before you sign, not after. Example checklist: contacts, chat history, opt-in records, templates and categories, each with a file type. If the answer is no for any of these, you know before you sign.","sticker":null},{"src":"assets/LI-7_slide-8_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-8_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 8 of 9, check 7 of 7: What the trial includes, and whether it needs a card. Read the trial terms before you plan a test. Example trial terms form: length in days, channels included, messages you can send, card needed yes or no. Plan the test around one real message flow.","sticker":null},{"src":"assets/LI-7_slide-9_1080x1350.webp","thumb":"assets/thumbs/LI-7_slide-9_1080x1350.webp","w":1080,"h":1350,"alt":"Slide 9 of 9: Check us too. Hold us to the same seven. Our answers to two of them: check 4, WhatsApp, RCS and SMS are on every Celetel plan. Check 7, the trial is 14 days, with no card. For the other five, check us the way you'd check anyone else. See the platform: celetel.com. Official WhatsApp Business API provider.","sticker":null}],"note":"Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Upload the PDF (LI-7_document_9pages_1080x1350.pdf) as a LinkedIn document post, with the title above. The 9 PNGs are the same pages, in order 1 to 9. · Zero-audience rule (copy-strategy round 2: no question marks in copy or images): '7 questions to ask' is now '7 things to check', the seven checks are statements, 'Swipe' is gone from page 1 (no teaser), and page 9 reads 'Check us too' (master: 'Ask us too'). · Payment-related content removed (Ayesha: skip payments, billing, fees, GST and pricing for now). Master checks 1–3 (platform and per-message fees, rates against Meta's list, GST) are replaced by three operational checks: official API provider or unofficial wrapper, delivery reports that separate sent, delivered and read, and how template approvals and rejections are handled. Checks 4–7 are unchanged. Page 9 now says 'See the platform: celetel.com' (was 'Rates and plans: celetel.com/pricing'), and the link goes to the homepage, not /pricing. · We answer only check 4 and check 7, both verified on Celetel's pricing page on 12 Dec (internal check only; nothing public points there). Ayesha to say whether she's happy to answer checks 1, 2, 3, 5 and 6 in comments or DMs. Check 1 is the one we can answer with the approved line ('Official WhatsApp Business API provider'), which is on page 9. · Checks 3 and 5 both touch templates: check 3 is the approval process (who submits, where the status shows, whether the reason is shown); check 5 is who helps after a rejection. Different template on each page (delivery_slot_v1, order_delayed_v2). · Check 1, 'against WhatsApp's terms', refers to automating the consumer WhatsApp app or WhatsApp Web, which WhatsApp's terms prohibit. It names no vendor. · Check 4 says 'backup channel', not 'fallback', so we don't imply an automatic WhatsApp-to-SMS switch until Ayesha confirms that wording. · Kept from master Week 2 (moved from Fri 18 Dec)."},{"id":"X-30","channel":"X (@celetelhq)","format":"Image post + self-reply (source)","date":"2026-12-23","day":"Wed 23 Dec","time":"10:30 IST","copy":"SMS senders in India: register every DLT template in the right category.\n\nUnder TRAI's 2026 Third Amendment, a template registered in the wrong category is blacklisted after a complaint. Five blacklisted in 90 days, and the sender is suspended for at least a month.","why":"An India-only rule with a real penalty, useful to anyone sending OTPs or alerts. It's specific and checkable, and nobody else in the category is saying it. The image turns the rule into four steps, with five boxes for the five strikes, so it can be screenshotted and shared on its own.","hashtags":[],"assets":[{"src":"assets/X-30_1600x900.webp","thumb":"assets/thumbs/X-30_1600x900.webp","w":1600,"h":900,"alt":"Wrong category, five times in 90 days. Then the SMS sender is suspended for at least a month. Register every template in the right category. How it works, TRAI DLT content templates: 1, a complaint comes in showing a template was registered in the wrong category. 2, that template is blacklisted. 3, five blacklisted for this within 90 days. 4, the sender is suspended for one month, or until every template is re-verified, whichever is later. Source: TRAI, TCCCPR (Third Amendment) Regulations, 2026 (05 of 2026), dated 18 Sep 2026.","sticker":null}],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · Needs Ayesha's OK on the wording ('suspended for at least a month'; the regulation says one month or until all templates are re-verified, whichever is later) and on Celetel talking about DLT enforcement in public. · No start date is given, because the Gazette date isn't confirmed. · Image added (1600x900): the TRAI rule as four steps, with the source line on the image. · NEW. Replaces X-10 (SMS myth, Lalit). That idea is on the bench because IG-4 and LI-6 cover it.","self_reply":"Source, TRAI, Telecom Commercial Communications Customer Preference (Third Amendment) Regulations, 2026 (05 of 2026), dated 18 Sep 2026: https://www.trai.gov.in/sites/default/files/2026-09/Regulation_18092026.pdf"},{"id":"IG-10","channel":"Instagram","format":"Carousel, 5 slides (feed post 2 of 2)","date":"2026-12-23","day":"Wed 23 Dec","time":"18:30 IST","copy":"In gifting and sale weeks, couriers are busy and customers are out. A first delivery attempt gets missed, and the order quietly starts its way back to you.\n\nThe fix is one message, sent the same day, with three simple choices: tomorrow, another time, or a new address. Then the answer has to reach the courier before they try again.\n\nOn WhatsApp this needs an approved utility template. Keep it to the delivery, with no offer in it. The message on slide 3 is an example: the name and wording are made up.\n\n14-day trial, no card: link in bio.","why":"This week's COD and RTO talk on X is about the gap after the first failed attempt. IG-1 (Week 1) covered the messages at order time and out for delivery; this covers the moment after. It's practical and visual, and slide 2 makes the gap obvious. Competitors sell AI calling for this; we give away the one message.","hashtags":["#D2CIndia","#ecommerceIndia","#RTO","#WhatsAppAPI"],"assets":[{"src":"assets/IG-10_slide-1_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-1_1080x1350.webp","w":1080,"h":1350,"alt":"After attempt one: The parcel didn't come back on the last day. It started coming back after attempt one. An example COD parcel timeline: shipped, done. Out for delivery, done. Attempt 1, customer not reached, highlighted with 'Start here': the courier knows today. Attempt 2, not yet. Back to you (RTO), where the store usually finds out.","sticker":null},{"src":"assets/IG-10_slide-2_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-2_1080x1350.webp","w":1080,"h":1350,"alt":"The gap: The courier misses the customer. Often the store only hears about it when the parcel is already on its way back. Example: the courier logs 'Attempt 1: customer not available' on Monday at 2:14 PM. Then no message to the customer and no word to the store. The store sees 'Return started (RTO)' on Thursday at 11:30 AM. Three days in between. That's the window.","sticker":null},{"src":"assets/IG-10_slide-3_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-3_1080x1350.webp","w":1080,"h":1350,"alt":"The message: Message the customer the same day. On WhatsApp, this is an approved utility template. Example chat from Example Store: Hi Priya, the courier couldn't deliver your order today. Reply 1 to try tomorrow, 2 to pick a time, 3 to change the address. Priya replies 1. The store answers: Thanks, Priya. The courier will try again tomorrow. Notes: when, the same day. What, three simple choices. Keep out, any offer.","sticker":null},{"src":"assets/IG-10_slide-4_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-4_1080x1350.webp","w":1080,"h":1350,"alt":"Close the loop: Pass the answer to the courier before the next attempt. A reply nobody reads is the same as no reply. Example flow: customer replies, Priya: 1, try tomorrow. Your team reads it the same day, in one shared inbox. Courier: reattempt tomorrow, updated before the next run.","sticker":null},{"src":"assets/IG-10_slide-5_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-5_1080x1350.webp","w":1080,"h":1350,"alt":"Keep this: One message after attempt one. Before attempt two. 1, the courier misses a delivery: attempt one fails. 2, message the customer that day: tomorrow, another time, or a new address. 3, pass the answer to the courier, before attempt two. WhatsApp, RCS and SMS on one platform. 14-day trial, no card. Link in bio. Official WhatsApp Business API provider.","sticker":null}],"note":"Every store, name, chat and timing on the slides is labelled Example ('Three days in between' is the example's timing, not a statistic). No third-party RTO figures are quoted. · Slide 4 names the shared inbox (a Celetel feature listed on celetel.com and used in Week 1 LI-1). The point stands with any inbox. · Link in bio: https://www.celetel.com/pricing?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig10 · NEW. Replaces IG-2 (COD confirmation flow), which would repeat IG-1."},{"id":"LI-6","channel":"LinkedIn (Lalit personal)","format":"Text only, posted by Lalit Upadhyay from his personal LinkedIn profile","date":"2026-12-24","day":"Thu 24 Dec","time":"09:30 IST","copy":"An OTP is the smallest message a company sends and one of the most expensive to lose. If it doesn't arrive, the login fails, the sign-in stalls, and the customer calls support.\n\nAfter years around telecom, I think of an OTP as a route, not a message:\n\n1. First path: the channel the customer already uses, often WhatsApp.\n2. Second path: DLT-compliant SMS, if the first doesn't get through.\n3. Third path, where it makes sense: a voice call that reads the code aloud.\n4. Delivery reports for every send, so you can see what happened.\n\nNone of this is exotic. It just has to be built in before the incident, not after.\n\nIf you run authentication or alerts for a bank, a lender, a hospital group, a logistics network or a SaaS product, draw your OTP route on one page this week. The gaps show up fast.","why":"The founder's point of view for enterprise buyers in BFSI, healthcare, logistics and SaaS. It's the only post this week that explains why Celetel bundles channels, and it does it without a scale claim. Founder posts are the strongest pattern in the category (Gallabox's co-founder posts drew several times the page's reactions), and Lalit agreed on 15 Dec to post from his own profile. It ends on a one-page exercise, not a question.","hashtags":[],"assets":[],"note":"Goes on LALIT'S PERSONAL LINKEDIN, not the company page. Lalit agreed on 15 Dec to post from his personal profile, but this text still needs his OK, and he posts it himself. Then Ayesha's approval in Celetel X Social, as usual. · Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Lalit to confirm or remove 'After years around telecom'. Only he can confirm biographical lines. · Ayesha to confirm the voice-call OTP (path 3) is live today. The wording 'if the first doesn't get through' doesn't promise an automatic WhatsApp-to-SMS switch. · Zero-audience rule: the closing question ('which path would you add first?') is now a statement with an action. The sign-off 'Lalit Upadhyay, Founder, Celetel' is dropped, because the post sits under his name on his own profile. · If Lalit posts it, the company page has 3 posts this week (LI-15, LI-5, LI-7). If the fallback runs on the company page instead, it's 4, as the master plan sets for Week 2. · Kept from master Week 2 (moved from Thu 17 Dec)."},{"id":"X-31","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-24","day":"Thu 24 Dec","time":"10:30 IST","copy":"Gift orders this week: the person who paid isn't the person at the door.\n\nPut the receiver's number on the shipping label for the courier.\n\nKeep your WhatsApp updates going to the buyer. They opted in. The receiver didn't.","why":"A seasonal, practical note for Christmas Eve. It also teaches opt-in (you can't message someone on WhatsApp who never opted in) without lecturing. It stands alone and suits gifting stores.","hashtags":[],"assets":[],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-12 (COD rule), which repeated IG-1."},{"id":"FB-7","channel":"Facebook","format":"Text with link preview","date":"2026-12-24","day":"Thu 24 Dec","time":"18:30 IST","copy":"A parcel that comes back costs you twice: once to send it, and once to get it back. It often starts with one missed doorstep.\n\nIf you run a small online store, try one habit through the gifting and sale weeks. When the courier reports a failed attempt, message the customer the same day. Give three choices: tomorrow, another time, or a new address. Then pass the answer to the courier before they try again.\n\nIt's a small habit, and it doesn't need a chatbot.\n\nIf you'd like to send that message on WhatsApp, with SMS on the same platform, Celetel has a 14-day trial with no card:\nhttps://www.celetel.com/?utm_source=facebook&utm_medium=social&utm_campaign=launch_w2&utm_content=fb7","why":"Facebook's audience is owner-operators, and the cost of a return suits a plain-text Page post. It's the same moment as IG-10, but a different angle (the cost, and one habit) in different words. The master plan allows that for a second channel. With 1 view on FB-1, this is upkeep, not a growth bet.","hashtags":[],"assets":[],"note":"Zero-audience rule: 'Ask one question: tomorrow, another time, or a new address?' is now 'Give three choices: tomorrow, another time, or a new address.' (no question mark in our copy). · Facebook's only post this week. NEW. Replaces FB-2 (a repeat of IG-1) and FB-3 (pricing, held)."},{"id":"X-32","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-25","day":"Fri 25 Dec","time":"10:30 IST","copy":"Lalit Upadhyay, founder of Celetel:\n\n\"Merry Christmas to every support team on shift today.\n\nCustomers won't remember the template. They'll remember that someone replied on a holiday.\"","why":"A human festive post about the reader's job, not a generic greeting. It's the only post on Christmas Day: no LinkedIn, Instagram or Facebook.","hashtags":[],"assets":[],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · FOUNDER VOICE: needs Lalit's OK before it goes anywhere, then Ayesha's approval. Fallback: the same lines, unattributed (fallback_copy). · NEW. Replaces X-13 (GST question, pricing-adjacent and on hold). Master X-19 (Christmas, 'every COD customer pick up on the first try') is retired: its date now falls in Week 2 and its idea overlaps IG-10."}]}<\/script>
+</body>
+</html>

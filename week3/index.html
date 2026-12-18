@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="theme-color" content="#FAFAF7">
+<title>Celetel · Week 3 posts for approval</title>
+<link rel="icon" type="image/png" sizes="16x16" href="assets/brand/celetel-favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/celetel-favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/celetel-favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/celetel-touch-icon-180.png">
+<link rel="preload" href="assets/fonts/Inter.subset.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/Inter.subset.woff) format("woff")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:100 800;font-display:swap;src:url(assets/fonts/JetBrainsMono.subset.woff) format("woff")}
+:root{
+  --ink:#111; --air:#FAFAF7; --paper:#EFEEE7; --paper-2:#F5F4EF;
+  --green:#79A429; --forest:#5E831F; --forest-d:#46651A; --blue:#2088D2; --lime:#C4D800;
+  --amber:#8A5300; --amber-bg:#FCEBD2; --amber-2:#E0A040;
+  --hair:rgba(14,17,20,.1); --mut:rgba(17,17,17,.64); --mut2:rgba(17,17,17,.5);
+  --f-sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --e-expo:cubic-bezier(.16,1,.3,1); --e-quint:cubic-bezier(.22,1,.36,1);
+  --sh-print:0 0 0 1px rgba(14,17,20,.07),0 1px 2px rgba(14,17,20,.05),0 12px 28px -14px rgba(14,17,20,.16),0 48px 90px -50px rgba(14,17,20,.32);
+  --sh-soft:0 0 0 1px rgba(14,17,20,.08),0 1px 2px rgba(14,17,20,.04),0 10px 24px -16px rgba(14,17,20,.22);
+  --top-h:58px; --ft-h:78px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-sans);font-optical-sizing:auto;color:var(--ink);background:var(--air);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.5;min-height:100vh;min-height:100dvh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 42% at 100% 0%,rgba(150,196,62,.13),rgba(150,196,62,0) 70%),radial-gradient(44% 34% at 0% 100%,rgba(32,136,210,.05),rgba(32,136,210,0) 70%)}
+body.locked{overflow:hidden}
+button{font:inherit;color:inherit}
+a{color:inherit}
+::selection{background:rgba(121,164,41,.32)}
+[hidden]{display:none!important}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--forest);outline-offset:2px;border-radius:8px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sp{flex:1}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#111;color:#fff;padding:8px 14px;border-radius:10px;font-weight:600;text-decoration:none}
+.skip:focus{top:8px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(17,17,17,.6)}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:70;height:var(--top-h);background:rgba(250,250,247,.97);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 1px 0 rgba(14,17,20,.08),0 8px 24px -18px rgba(14,17,20,.25)}
+.top-row{height:100%;display:flex;align-items:center;gap:8px;padding:0 max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left));max-width:1680px;margin:0 auto}
+.home-link{display:flex;align-items:center;gap:12px;text-decoration:none;border-radius:10px;padding:6px;margin-left:-6px;min-width:0}
+.home-link img{height:30px;width:auto;display:block;flex:none}
+.home-link .tt{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(17,17,17,.6);white-space:nowrap;padding-left:12px;border-left:1px solid rgba(14,17,20,.14)}
+.hlink{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px 0 11px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13.5px;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);white-space:nowrap;flex:none}
+.hlink:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.32)}
+.hlink svg{width:18px;height:18px;color:var(--forest)}
+.chip{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 5px;border-radius:999px;border:0;cursor:pointer;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);font-weight:600;font-size:13.5px;white-space:nowrap;flex:none}
+.chip:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.32)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:800;background:linear-gradient(180deg,#8DBA34,#79A429);color:var(--ink);flex:none}
+.av.second{background:linear-gradient(180deg,#EAF2D6,#D7E7B0)}
+.av.none{background:rgba(14,17,20,.08)}
+
+/* ---------- buttons ---------- */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border:0;border-radius:14px;font-weight:700;font-size:15.5px;cursor:pointer;padding:0 16px;transition:transform .15s var(--e-quint),box-shadow .25s,background .25s;text-decoration:none;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;stroke-width:2.2}
+.btn.solid{background:linear-gradient(180deg,#8DBA34,#79A429 55%,#6F9825);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 1px rgba(94,131,31,.45),0 8px 18px -10px rgba(94,131,31,.8)}
+.btn.solid:hover{background:linear-gradient(180deg,#95C23A,#80AC2D 55%,#74A027)}
+.btn.ghost{background:#fff;box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.18),0 4px 12px -8px rgba(14,17,20,.3)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.4)}
+.btn[aria-pressed="true"].solid{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 2px var(--forest-d),0 0 0 5px rgba(121,164,41,.25)}
+.btn[aria-pressed="true"].ghost{background:var(--amber-bg);box-shadow:inset 0 0 0 2px #C27A00;color:#5d3800}
+.btn.wa{background:#1FAF55;color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 8px 18px -10px rgba(18,140,60,.9)}
+.btn.wa:hover{background:#1a9e4c}
+.btn.sm{min-height:44px;font-size:14.5px;border-radius:12px}
+.linkbtn{border:0;background:none;padding:0;color:var(--forest-d);font-weight:600;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- status ---------- */
+.state{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:3px 9px 3px 7px;border-radius:999px;white-space:nowrap;line-height:1.35}
+.state svg{width:13px;height:13px;stroke-width:2.6}
+.state.ok{background:rgba(121,164,41,.18);color:var(--forest-d)}
+.state.ch{background:var(--amber-bg);color:var(--amber)}
+.state.no{background:none;box-shadow:inset 0 0 0 1px rgba(14,17,20,.18);color:var(--mut)}
+.oth{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:700;color:var(--mut);white-space:nowrap}
+.oth i{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:9.5px;background:rgba(14,17,20,.08);color:var(--ink)}
+.oth.ok i{background:var(--green)}
+.oth.ch i{background:var(--amber-2)}
+
+/* ---------- home ---------- */
+.home{max-width:1680px;margin:0 auto;padding:18px 16px 48px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:18px}
+.intro > *{min-width:0}
+.intro h1{font-size:clamp(30px,8vw,40px);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:6px 0 0}
+.intro h1 em{font-style:normal;color:var(--forest)}
+.lede{font-size:15px;line-height:1.55;color:rgba(17,17,17,.74);margin:0}
+.pcard{background:#fff;border-radius:18px;box-shadow:var(--sh-print);padding:14px 16px 16px;display:grid;gap:12px}
+.pc-hd{display:flex;align-items:center;gap:10px;font-size:14px}
+.pc-hd b{font-weight:700}
+.bar{display:flex;gap:3px;height:8px}
+.bar i{flex:1;border-radius:3px;background:rgba(14,17,20,.1)}
+.bar i.ok{background:var(--green)}.bar i.ch{background:var(--amber-2)}
+.counts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;color:var(--mut)}
+.counts b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.counts .ok b{color:var(--forest)}.counts .ch b{color:#A86400}
+.pc-btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.pc-btns .btn{padding:0 12px;font-size:15px;gap:8px}
+.bcard{display:flex;align-items:center;gap:12px;text-decoration:none;background:#fff;border-radius:16px;box-shadow:var(--sh-soft);padding:12px 14px;transition:box-shadow .2s,transform .2s var(--e-quint)}
+.bcard:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(14,17,20,.2),0 10px 24px -14px rgba(14,17,20,.35)}
+.bcard img{width:34px;height:auto;flex:none}
+.bcard b{display:block;font-size:15px}
+.bcard small{display:block;font-size:12.5px;color:var(--mut);line-height:1.35}
+.bcard .go{margin-left:auto;color:var(--mut)}
+.facts{font-size:13px;color:var(--mut);line-height:1.6}
+.facts b{color:var(--ink)}
+.note{font-size:12.5px;color:var(--mut);line-height:1.5;border-left:2px solid var(--green);padding-left:10px;margin:0}
+
+.filters{position:sticky;top:var(--top-h);z-index:20;display:flex;gap:6px;align-items:center;padding:10px 16px;margin:0 -16px 6px;background:rgba(250,250,247,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);overflow-x:auto;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters .lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin-right:2px;white-space:nowrap}
+.fbtn{border:0;cursor:pointer;height:36px;padding:0 13px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);font-size:13.5px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.fbtn b{font-variant-numeric:tabular-nums;font-weight:800}
+.fbtn[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:none}
+.fbtn .dot{width:8px;height:8px;border-radius:50%;background:rgba(14,17,20,.25)}
+.fbtn .dot.ok{background:var(--green)}.fbtn .dot.ch{background:var(--amber-2)}
+
+.board{display:grid;gap:18px}
+.day h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(17,17,17,.62);display:flex;align-items:baseline;gap:8px}
+.day h2 b{color:var(--ink);font-weight:800}
+.day h2 span{font-weight:600;letter-spacing:0;text-transform:none;color:var(--mut2);margin-left:auto}
+.cards{display:grid;gap:8px}
+.pc{position:relative;display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:start;width:100%;border:0;text-align:left;cursor:pointer;background:#fff;border-radius:14px;padding:8px 12px 8px 8px;box-shadow:var(--sh-soft);transition:transform .2s var(--e-quint),box-shadow .2s,opacity .25s}
+.pc:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(14,17,20,.18),0 12px 26px -14px rgba(14,17,20,.35)}
+.pc.ok{background:#F3F8E9;box-shadow:inset 0 0 0 1.5px rgba(121,164,41,.55),0 1px 2px rgba(14,17,20,.04)}
+.pc.ch{background:#FEF6EA;box-shadow:inset 0 0 0 1.5px rgba(224,160,64,.7),0 1px 2px rgba(14,17,20,.04)}
+.pc.dim{opacity:.28}
+.pc.dim:hover{opacity:.7}
+.th{position:relative;display:block;width:100%;aspect-ratio:4/5;border-radius:9px;overflow:hidden;background:var(--paper-2);box-shadow:inset 0 0 0 1px rgba(14,17,20,.06)}
+.th img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.th img.tall{object-position:center 28%}
+.th img.wide{object-fit:cover;object-position:center}
+.th .tx{display:block;padding:7px;font-size:9.5px;line-height:1.35;color:rgba(17,17,17,.78);height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(#000 40%,transparent 72%);mask-image:linear-gradient(#000 40%,transparent 72%)}
+.th .cl{position:absolute;left:5px;bottom:5px;width:18px;height:18px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+.th .bd{position:absolute;top:5px;right:5px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 2px #fff}
+.th .bd svg{width:13px;height:13px;stroke-width:2.8}
+.bd.ok{background:var(--green)}
+.bd.ch{background:var(--amber-2);color:#3d2600}
+.th .nv{position:absolute;left:5px;top:5px;font-size:9.5px;font-weight:700;background:rgba(17,17,17,.75);color:#fff;border-radius:999px;padding:1px 6px}
+.pc-b{display:grid;gap:4px;min-width:0;padding-top:2px}
+.pc-ch{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;line-height:1.3;min-width:0;white-space:nowrap}
+.pc-ch .cl{width:16px;height:16px;flex:none}
+.pc-ch .cn{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pc-ch .t{flex:none}
+.pc-ch .t{color:var(--mut);font-weight:600;font-variant-numeric:tabular-nums}
+.pc-st .id{font-family:var(--f-mono);font-size:10.5px;font-weight:500;color:var(--forest-d);background:rgba(121,164,41,.12);padding:1px 5px;border-radius:5px;margin-left:auto;white-space:nowrap}
+.pc-hook{font-size:13.5px;line-height:1.38;color:rgba(17,17,17,.84);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-st{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.empty{font-size:13px;color:var(--mut2);padding:8px 2px}
+.board-end{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;font-size:13px;color:var(--mut)}
+
+/* ---------- panel ---------- */
+.scrim{position:fixed;left:0;right:0;bottom:0;top:var(--top-h);z-index:45;background:rgba(17,17,17,.3);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.panel{position:fixed;z-index:50;top:var(--top-h);right:0;bottom:0;width:100%;background:var(--air);display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .42s var(--e-expo),visibility 0s linear .42s;outline:0}
+.panel.on{transform:none;visibility:visible;transition:transform .42s var(--e-expo),visibility 0s}
+.pn-hd{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--hair);flex:none}
+.back{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 16px 0 10px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-weight:700;font-size:14.5px;cursor:pointer;white-space:nowrap;flex:none}
+.back:hover{background:#2a2a2a}
+.back svg{width:18px;height:18px;stroke-width:2.4}
+.pn-title{margin:0 0 0 6px;font-size:13.5px;font-weight:600;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-variant-numeric:tabular-nums}
+.pn-title b{color:var(--ink);font-weight:800}
+.nav{width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);display:grid;place-items:center;cursor:pointer;color:var(--ink);flex:none}
+.nav:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.35)}
+.nav[disabled]{opacity:.3;cursor:default}
+.strip{flex:none;overflow-x:auto;scrollbar-width:none;background:#fff;border-bottom:1px solid var(--hair);overscroll-behavior-x:contain}
+.strip::-webkit-scrollbar{display:none}
+.st-in{display:flex;gap:12px;padding:6px 12px 8px;width:max-content;margin:0 auto}
+.sg{display:grid;gap:3px}
+.sg .sd{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut2);white-space:nowrap}
+.sg .sr{display:flex;gap:5px}
+.sb{position:relative;width:38px;height:38px;border-radius:9px;border:0;padding:0;cursor:pointer;background:var(--paper-2);overflow:visible;box-shadow:inset 0 0 0 1px rgba(14,17,20,.1);flex:none}
+.sb .in{position:absolute;inset:0;border-radius:9px;overflow:hidden;display:grid;place-items:center}
+.sb img.p{width:100%;height:100%;object-fit:cover;object-position:top}
+.sb .cl{width:18px;height:18px}
+.sb.ok{box-shadow:0 0 0 2px var(--green)}
+.sb.ch{box-shadow:0 0 0 2px var(--amber-2)}
+.sb.cur{box-shadow:0 0 0 2px var(--air),0 0 0 4px var(--ink)}
+.sb .dt{position:absolute;right:-4px;top:-4px;width:15px;height:15px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 1.5px #fff;z-index:1}
+.sb .dt svg{width:9px;height:9px;stroke-width:3.4}
+.sb.dim .in{opacity:.5}
+.pn-bd{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.pn-ft{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + var(--safe-b));background:rgba(250,250,247,.96);border-top:1px solid var(--hair)}
+.pn-ft .kbd{display:none}
+.enter-l{animation:inL .38s var(--e-expo)}
+.enter-r{animation:inR .38s var(--e-expo)}
+@keyframes inL{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- post view ---------- */
+.post{display:grid;gap:18px;padding:16px 16px 28px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ch-badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.ch-badge .cl{width:24px;height:24px;flex:none}
+.when{font-size:14px;color:var(--mut);font-weight:500}
+.when b{color:var(--ink);font-weight:700}
+.pid{font-family:var(--f-mono);font-size:11.5px;font-weight:500;color:var(--forest-d);background:rgba(121,164,41,.12);padding:2px 7px;border-radius:6px}
+.fmt{font-size:13.5px;color:var(--mut);margin-top:4px;line-height:1.45}
+.stage{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}
+.vers{display:inline-flex;padding:3px;border-radius:999px;background:rgba(14,17,20,.05);box-shadow:inset 0 0 0 1px rgba(14,17,20,.07);max-width:100%}
+.vers button{border:0;background:none;border-radius:999px;padding:8px 14px;font-weight:600;font-size:13px;color:rgba(17,17,17,.7);cursor:pointer;white-space:nowrap}
+.vers button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgba(14,17,20,.06),0 2px 6px -2px rgba(14,17,20,.18)}
+.vers-lbl{font-size:12px;color:var(--mut);margin-top:-4px}
+.mock{width:100%;max-width:480px;background:#fff;border-radius:14px;box-shadow:var(--sh-print);overflow:hidden;color:#0f1419;font-size:14.5px;line-height:1.45}
+.mh{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.mh .mav{width:40px;height:40px;border-radius:50%;flex:none;object-fit:cover;box-shadow:0 0 0 1px rgba(14,17,20,.1)}
+.mh .nm{font-weight:700;font-size:14.5px;line-height:1.25}
+.mh .sub{font-size:12.5px;color:#65676b;line-height:1.3;display:flex;align-items:center;gap:4px}
+.mh .sub svg{width:12px;height:12px}
+.mh .more{margin-left:auto;color:#65676b}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal}
+.lnk{color:#0a66c2;overflow-wrap:anywhere}
+.tag{color:#0a66c2}
+.acts{display:flex;align-items:center;justify-content:space-around;padding:6px 8px 8px;color:#5f6368;font-size:13px;font-weight:600;border-top:1px solid rgba(0,0,0,.08)}
+.acts span{display:inline-flex;align-items:center;gap:6px;padding:8px 6px}
+.cap-note{font-size:12px;color:var(--mut);text-align:center;max-width:460px;line-height:1.45}
+.m-li .mh .mav{border-radius:6px}
+.m-li .txt{padding:0 16px 12px}
+.m-li .follow{margin-left:auto;color:#0a66c2;font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:2px}
+.m-li .react{display:flex;align-items:center;gap:6px;padding:8px 16px;font-size:12.5px;color:#666}
+.m-li .react i{width:16px;height:16px;border-radius:50%;background:#378fe9;display:inline-block;box-shadow:0 0 0 1.5px #fff}
+.m-x{border-radius:16px;padding:12px 14px 4px}
+.xrow{display:grid;grid-template-columns:40px 1fr;gap:10px}
+.xrow .mav{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 1px rgba(14,17,20,.1)}
+.xhd{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap;font-size:14.5px;line-height:1.3}
+.xhd b{font-weight:700}
+.xhd span{color:#536471}
+.m-x .txt{font-size:15px;line-height:1.4;margin-top:2px}
+.m-x .lnk{color:#1d9bf0}
+.m-x .gal{margin-top:10px;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px #cfd9de}
+.xacts{display:flex;justify-content:space-between;color:#536471;font-size:13px;padding:10px 0 8px;max-width:420px}
+.xacts span{display:inline-flex;align-items:center;gap:5px}
+.xacts svg{width:18px;height:18px}
+.thread .av-col{position:relative}
+.thread .av-col::after{content:"";position:absolute;left:19px;top:44px;bottom:-8px;width:2px;background:#cfd9de}
+.xreply{border-top:1px solid #eff3f4;margin:0 -14px;padding:12px 14px 4px}
+.xcount{font-size:12px;color:var(--mut)}
+.m-fb .txt{padding:0 16px 12px;font-size:15px}
+.m-fb .lnk{color:#385898}
+.m-fb .acts{color:#65676b}
+.fb-react{display:flex;justify-content:space-between;padding:8px 16px;font-size:13px;color:#65676b}
+.lp{background:#f0f2f5;border-top:1px solid rgba(0,0,0,.06)}
+.lp-img{aspect-ratio:1.91/1;display:grid;place-items:center;background:linear-gradient(135deg,#FAFAF7 0%,#EFEEE7 60%,#E3EDCB 100%)}
+.lp-img img{width:46%;height:auto}
+.lp-meta{padding:10px 14px 12px}
+.lp-meta .d{font-size:12px;text-transform:uppercase;color:#65676b;letter-spacing:.02em}
+.lp-meta .t{font-weight:700;font-size:15.5px;color:#050505}
+.m-ig{border-radius:10px}
+.m-ig .mh .mav{width:34px;height:34px;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #d62976}
+.m-ig .nm{font-size:13.5px}
+.igacts{display:flex;align-items:center;gap:14px;padding:10px 14px 4px;color:#111}
+.igacts svg{width:24px;height:24px}
+.igacts .sv{margin-left:auto}
+.m-ig .cap{padding:4px 14px 14px;font-size:14px}
+.m-ig .cap b{font-weight:700;margin-right:6px}
+.m-ig .tag,.m-ig .lnk{color:#00376b}
+.m-ig .dt{font-size:11.5px;color:#737373;text-transform:uppercase;letter-spacing:.03em;margin-top:8px}
+.gal{position:relative;background:#f4f4f2;touch-action:pan-y pinch-zoom}
+.snap{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y pinch-zoom}
+.snap::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;margin:0;position:relative;container-type:inline-size}
+.sl img{display:block;width:100%;height:auto}
+.gal .cnt{position:absolute;top:10px;right:10px;background:rgba(17,17,17,.72);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;pointer-events:none}
+.dots{display:flex;justify-content:center;gap:5px;padding:10px 0 2px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c7c7c7;transition:background .2s,transform .2s}
+.dots i.on{background:#0095f6;transform:scale(1.1)}
+.gbtn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 10px -2px rgba(0,0,0,.35);display:grid;place-items:center;cursor:pointer;color:#111;z-index:3}
+.gbtn.p{left:10px}.gbtn.n{right:10px}
+.gbtn svg{width:18px;height:18px;stroke-width:2.4}
+.phone{position:relative;width:min(100%,360px,calc((100dvh - 390px) * 9 / 16));min-width:250px;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#111;box-shadow:var(--sh-print),0 0 0 6px #fff,0 0 0 7px rgba(14,17,20,.08);margin:6px 0}
+.phone .gal,.phone .snap,.phone .sl{height:100%}
+.phone .sl img{height:100%;object-fit:cover}
+.st-top{position:absolute;left:0;right:0;top:0;z-index:2;padding:10px 10px 30px;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0));pointer-events:none;color:#fff}
+.st-segs{display:flex;gap:3px}
+.st-segs i{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.45)}
+.st-segs i.on,.st-segs i.done{background:#fff}
+.st-who{display:flex;align-items:center;gap:8px;margin-top:9px;font-size:13px;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.st-who img{width:28px;height:28px;border-radius:50%;background:#fff}
+.st-who span{opacity:.85;font-weight:500}
+.tapz{position:absolute;top:70px;bottom:70px;width:34%;z-index:2;border:0;background:none;cursor:pointer;padding:0}
+.tapz.p{left:0}.tapz.n{right:0}
+.st-bot{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 12px 14px;pointer-events:none}
+.st-bot .reply{flex:1;height:38px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(17,17,17,.35);font-size:13px;color:rgba(17,17,17,.6);display:flex;align-items:center;padding:0 14px;background:rgba(255,255,255,.4)}
+.st-bot svg{color:#111}
+.stk{position:absolute;left:50%;transform:translate(-50%,-50%);z-index:1;pointer-events:none;font-family:var(--f-sans)}
+.lstk{display:inline-flex;align-items:center;gap:1.8cqw;background:#fff;border-radius:2.6cqw;padding:2.6cqw 4.2cqw;box-shadow:0 2cqw 6cqw -2cqw rgba(0,0,0,.35);font-weight:700;font-size:4.4cqw;letter-spacing:.01em;text-transform:uppercase;color:#2e7fd9;white-space:nowrap}
+.lstk svg{width:4.8cqw;height:4.8cqw;stroke-width:2.4}
+.rl-side{position:absolute;right:8px;bottom:96px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:16px;color:#111;pointer-events:none}
+.rl-side svg{width:26px;height:26px;filter:drop-shadow(0 1px 1px rgba(255,255,255,.6))}
+.rl-cap{position:absolute;left:12px;right:56px;bottom:14px;z-index:2;color:#111;font-size:12.5px;line-height:1.35;pointer-events:none}
+.rl-cap .rw{display:flex;align-items:center;gap:7px;font-weight:700;margin-bottom:4px}
+.rl-cap img{width:26px;height:26px;border-radius:50%;background:#fff}
+.rl-cap .one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.85}
+.rl-tag{position:absolute;top:12px;left:12px;z-index:3;font-size:12px;font-weight:700;color:#111;background:rgba(255,255,255,.85);padding:4px 10px;border-radius:999px}
+.play{position:absolute;top:10px;right:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 9px;border:0;border-radius:999px;background:rgba(17,17,17,.78);color:#fff;font-size:12.5px;font-weight:600;cursor:pointer}
+.play svg{width:14px;height:14px;fill:currentColor;stroke:none}
+.rl-prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(17,17,17,.12);z-index:3}
+.rl-prog i{display:block;height:100%;width:0;background:#111}
+.kf{font-size:13px;color:var(--mut);font-weight:600;min-width:118px;text-align:center;font-variant-numeric:tabular-nums}
+.fctl{display:flex;align-items:center;gap:6px}
+.fctl .nav{box-shadow:var(--sh-soft)}
+
+.info{display:grid;gap:14px;align-content:start;min-width:0}
+.card{background:#fff;border-radius:16px;box-shadow:var(--sh-soft);padding:15px 17px}
+.card h3{margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(17,17,17,.6)}
+.card p{margin:0}
+.why p{font-size:15px;line-height:1.55}
+.paper{background:var(--paper-2);box-shadow:inset 0 0 0 1px rgba(14,17,20,.07)}
+.frames{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:f}
+.frames li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:14.5px;counter-increment:f}
+.frames li::before{content:counter(f);font-family:var(--f-mono);font-size:11px;font-weight:500;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:rgba(121,164,41,.14);color:var(--forest-d);margin-top:1px}
+.kv{font-size:13px;color:var(--mut);margin-top:10px;overflow-wrap:anywhere}
+.kv b{color:var(--ink);font-weight:600}
+details.alt summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--mut);list-style:none;display:flex;align-items:center;gap:6px;padding:4px 0}
+details.alt summary::-webkit-details-marker{display:none}
+details.alt summary::before{content:"";width:7px;height:7px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-right:2px}
+details.alt[open] summary::before{transform:rotate(45deg)}
+details.alt ol{margin:10px 0 0;padding-left:20px;font-size:13.5px;color:var(--mut);display:grid;gap:6px}
+.other{border-left:3px solid var(--green)}
+.other.ch{border-left-color:var(--amber-2)}
+.other .who{font-weight:700;font-size:13.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.other p{font-size:14.5px;margin-top:6px;white-space:pre-wrap}
+.cmt label{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.cmt .saved{font-size:12px;color:var(--forest-d);opacity:0;transition:opacity .3s;font-weight:600}
+.cmt .saved.on{opacity:1}
+textarea{width:100%;min-height:92px;resize:vertical;border:0;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;line-height:1.45;color:var(--ink);background:var(--air);box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);transition:box-shadow .2s;margin-top:8px}
+textarea:focus{outline:0;box-shadow:inset 0 0 0 1.5px var(--forest),0 0 0 4px rgba(121,164,41,.18)}
+textarea.need{box-shadow:inset 0 0 0 1.5px #C27A00,0 0 0 4px rgba(224,160,64,.22);animation:nudge .4s}
+@keyframes nudge{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.hint{font-size:13px;color:var(--amber);margin-top:8px;font-weight:600;display:none}
+.hint.on{display:block}
+.decided{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}
+
+/* ---------- send view ---------- */
+.sendv{padding:18px 16px 32px;display:grid;gap:16px;max-width:760px;margin:0 auto}
+.sendv h2{margin:4px 0 0;font-size:clamp(26px,6vw,34px);line-height:1.05;letter-spacing:-.025em;font-weight:800}
+.sendv h2 em{font-style:normal;color:var(--forest)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:#fff;border-radius:14px;box-shadow:var(--sh-soft);padding:12px 14px}
+.stat .v{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat .l{font-size:12px;color:var(--mut);font-weight:600}
+.stat.ok .v{color:var(--forest)}.stat.ch .v{color:#A86400}
+.notice{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;background:var(--amber-bg);color:#5d3800;border-radius:14px;padding:12px 14px;font-size:14px;font-weight:600}
+.send{display:grid;gap:10px}
+.send .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.copied{font-size:13px;color:var(--forest-d);font-weight:600;min-height:20px;text-align:center}
+pre.msg{white-space:pre-wrap;font-family:var(--f-mono);font-size:12.5px;line-height:1.55;background:#fff;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(14,17,20,.1);padding:14px 16px;margin:10px 0 0;max-height:420px;overflow:auto}
+.list{display:grid;gap:8px}
+.li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:start;background:#fff;border:0;text-align:left;border-radius:14px;box-shadow:var(--sh-soft);padding:12px 14px;cursor:pointer;width:100%}
+.li .cl{width:22px;height:22px;margin-top:1px}
+.li .h{font-weight:700;font-size:14.5px}
+.li .h span{font-weight:500;color:var(--mut)}
+.li .s{display:block;font-size:13px;color:var(--mut)}
+.li .c{grid-column:2/-1;font-size:14px;margin-top:4px;white-space:pre-wrap;color:rgba(17,17,17,.84);border-left:2px solid rgba(14,17,20,.12);padding-left:10px}
+.foot{font-size:12.5px;color:var(--mut2);text-align:center}
+
+/* ---------- picker ---------- */
+.modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:16px;background:rgba(17,17,17,.42);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.mcard{width:min(560px,100%);background:var(--air);border-radius:22px;box-shadow:0 30px 80px -20px rgba(0,0,0,.45);padding:22px 20px 18px;outline:0}
+.mcard h2{margin:8px 0 6px;font-size:26px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.mp{margin:0;font-size:14.5px;color:var(--mut)}
+.who-grid{display:grid;gap:10px;margin-top:18px}
+.pick{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:14px;border:0;text-align:left;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:var(--sh-soft);cursor:pointer;transition:transform .2s var(--e-quint),box-shadow .2s}
+.pick:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(14,17,20,.2),0 10px 24px -14px rgba(14,17,20,.35)}
+.pick[aria-current="true"]{box-shadow:0 0 0 2px var(--forest),var(--sh-soft)}
+.pick .av{width:48px;height:48px;font-size:19px}
+.pick .n{font-size:18px;font-weight:800;letter-spacing:-.01em;display:block}
+.pick .r{font-size:13px;color:var(--mut);display:block}
+.pick .pg{font-size:12.5px;color:var(--forest-d);font-weight:600;display:block}
+.pick .go{color:var(--mut)}
+.pk-close{display:block;margin:14px auto 0;font-size:14px}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:calc(24px + var(--safe-b));transform:translate(-50%,16px);opacity:0;z-index:95;background:#111;color:#fff;font-size:14px;font-weight:600;padding:10px 12px 10px 16px;border-radius:999px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);transition:opacity .25s,transform .35s var(--e-expo);pointer-events:none;white-space:nowrap;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast.up{bottom:calc(var(--ft-h) + var(--safe-b) + 12px)}
+.toast button{border:0;background:rgba(255,255,255,.16);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px;cursor:pointer}
+
+/* ---------- phone tweaks ---------- */
+@media (max-width:599px){
+  .home-link .tt{display:none}
+  .home-link img{height:26px}
+  .hlink span:not(.vh){display:none}
+  .hlink{padding:0;width:40px;justify-content:center}
+  .chip .nm{display:none}
+  .chip{padding:0 5px}
+  .pn-ft .btn{font-size:15px;gap:7px;padding:0 10px}
+  .pc-btns .btn{font-size:14.5px;gap:6px;padding:0 8px}
+  .filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible}
+  .filters .lbl{display:none}
+  .fbtn{height:auto;min-height:50px;flex-direction:column;justify-content:center;gap:0;padding:5px 4px;border-radius:12px;font-size:12px;line-height:1.2}
+  .fbtn b{font-size:17px;order:-1}
+  .fbtn .dot{position:absolute;top:7px;right:7px}
+  .fbtn{position:relative}
+  .pc.dim{display:none}
+  .day:not(:has(.pc:not(.dim))){display:none}
+}
+@media (max-width:400px){ .pc-btns .btn svg{display:none} }
+@media (max-width:370px){
+  .hlink span:not(.vh){display:none}
+  .hlink{padding:0;width:40px;justify-content:center}
+  .pn-ft .btn svg{display:none}
+}
+
+/* ---------- tablet: days wrap into 4 columns ---------- */
+@media (min-width:760px){
+  .home{padding:22px 24px 48px}
+  .intro{grid-template-columns:minmax(0,1.15fr) minmax(300px,1fr);column-gap:28px;align-items:start}
+  .intro > .lead-col{grid-column:1}
+  .intro > .act-col{grid-column:2;grid-row:1/span 2}
+  .filters{margin:0 -24px 8px;padding:10px 24px}
+  .board{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 12px;align-items:start}
+  .day{background:rgba(14,17,20,.028);border-radius:14px;padding:10px 8px 8px}
+  .day h2{flex-wrap:wrap;gap:2px 6px;padding:0 2px}
+  .day h2 span{flex-basis:100%;margin-left:0}
+  .pc{grid-template-columns:1fr;gap:8px;padding:6px 6px 9px}
+  .th{aspect-ratio:auto;height:96px}
+  .pc-b{padding:0 3px}
+  .pc-hook{display:none}
+}
+/* ---------- laptop: side column + full week in 7 columns ---------- */
+@media (min-width:1200px){
+  :root{--top-h:64px}
+  .top-row{padding:0 28px}
+  .home{display:grid;grid-template-columns:292px minmax(0,1fr);gap:24px;padding:24px 28px 40px}
+  .day{padding:9px 5px 6px}
+  .pc{padding:5px 5px 8px}
+  .pc-st{gap:4px}
+  .pc-btns{grid-template-columns:minmax(0,1fr)}
+  .intro .lede{font-size:14.5px}
+  .intro{display:flex;flex-direction:column;gap:14px;margin:0;position:sticky;top:calc(var(--top-h) + 20px);align-self:start}
+  .intro h1{font-size:36px}
+  .filters{margin:0 0 8px;padding:0 0 10px;top:var(--top-h);padding-top:10px}
+  .board{grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+  .th{height:78px}
+  .pc-ch{font-size:12px;gap:5px}
+}
+/* ---------- panel on wider screens ---------- */
+@media (min-width:900px){
+  .panel{width:min(940px,calc(100vw - 180px));box-shadow:-30px 0 80px -40px rgba(0,0,0,.4);border-left:1px solid var(--hair)}
+  .pn-hd{padding:10px 20px}
+  .st-in{padding:8px 20px 10px}
+  .post{grid-template-columns:minmax(0,1fr) 330px;gap:18px 28px;padding:22px 26px 28px;align-items:start}
+  .post .meta-wrap{grid-column:1/-1}
+  .info{position:sticky;top:0}
+  .pn-ft{grid-template-columns:1fr auto auto;align-items:center;padding:12px 26px}
+  .pn-ft .btn{min-width:210px}
+  .pn-ft .kbd{display:block;font-size:12px;color:var(--mut2)}
+  .pn-ft .kbd kbd{font-family:var(--f-mono);font-size:11px;background:#fff;border-radius:5px;padding:1px 6px;box-shadow:inset 0 0 0 1px rgba(14,17,20,.15),0 1px 0 rgba(14,17,20,.12)}
+  .sendv{padding:26px 28px 40px}
+  .who-grid{grid-template-columns:1fr 1fr}
+  .mcard{padding:28px 28px 20px}
+}
+
+
+.syncbar{display:flex;justify-content:center;font-size:12px;font-weight:600;color:var(--mut);padding:0 16px}
+.syncbar span{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;margin-top:6px;border-radius:999px;background:rgba(14,17,20,.045)}
+.syncbar span:before{content:"";width:7px;height:7px;border-radius:50%;background:#b8bec4}
+.syncbar.ok span:before{background:var(--green)}
+.syncbar.busy span:before{background:var(--amber-2)}
+.syncbar.bad span:before{background:#c4553c}
+.syncnote{font-size:12.5px;color:var(--mut);margin:2px 0 0}
+.rbs{display:inline-flex;gap:3px;align-items:center}
+.rb{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:10.5px;font-weight:800;font-style:normal;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.2);color:var(--mut)}
+.rb.ok{background:var(--green);box-shadow:none;color:#16210a}
+.rb.ch{background:var(--amber-2);box-shadow:none;color:#3a2200}
+.btn.sm2{white-space:normal;min-height:40px;height:auto;padding:8px 12px;font-size:13px;line-height:1.25;width:100%;text-align:center}
+.resend{margin-top:2px}
+.when2{font-weight:500;color:var(--mut);font-size:12px;margin-left:4px}
+.resend-msg{font-size:12.5px;color:var(--mut);margin:6px 0 0}
+
+.wk-nav{display:inline-flex;align-items:center;gap:2px;background:var(--bg2,#f2f4ef);border:1px solid var(--line,#e2e7dc);border-radius:999px;padding:2px;margin-left:6px}
+.wk-nav a{font-size:12px;font-weight:600;color:var(--ink2,#4b5548);text-decoration:none;padding:4px 10px;border-radius:999px;line-height:1.2;white-space:nowrap}
+.wk-nav a:hover{color:var(--ink,#141a12)}
+.wk-nav a.on{background:#fff;color:var(--ink,#141a12);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+@media(max-width:640px){.wk-nav{margin-left:0}.wk-nav a{padding:3px 8px;font-size:11px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the week</a>
+<header class="top">
+  <div class="top-row">
+    <a class="home-link" href="./" data-act="home" aria-label="Celetel, back to all posts">
+      <img src="assets/brand/celetel-logo-full-colour.svg" width="2260" height="820" alt="Celetel">
+      <span class="tt">Week 3 approvals</span>
+    </a>
+    <nav class="wk-nav" aria-label="Switch week"><a href="../week1/">W1</a><a href="../week2/">W2</a><a href="../week3/" class="on" aria-current="page">W3</a></nav>
+    <span class="sp"></span>
+    <a class="hlink" href="../brand/" title="Brand guidelines" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8.5 7.5h7"/></svg><span>Brand guidelines</span><span class="vh"> (opens in a new tab)</span></a>
+    <a class="hlink" id="sheetLink" title="Review log (Google Sheet)" href="https://docs.google.com/spreadsheets/d/1BZPeZsX28RNQaa0AekrIgN8eKF3ZDaQ914KuiGPEj8I/edit" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg><span>Review log (Google Sheet)</span><span class="vh"> (opens in a new tab)</span></a>
+    <button class="chip" id="whoBtn" type="button" data-act="who"><span class="av" id="whoAv"></span><span class="nm" id="whoName"></span></button>
+  </div>
+</header>
+<div class="syncbar" id="syncBar" role="status" aria-live="polite"></div>
+
+<main class="home" id="home"></main>
+
+<div class="scrim" id="scrim" data-act="home"></div>
+<section class="panel" id="panel" aria-labelledby="pnTitle" tabindex="-1">
+  <div class="pn-hd">
+    <button class="back" type="button" data-act="home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All posts</button>
+    <h2 class="pn-title" id="pnTitle"></h2>
+    <span class="sp"></span>
+    <button class="nav" type="button" data-act="prev" aria-label="Previous post"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="nav" type="button" data-act="next" aria-label="Next post"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <nav class="strip" id="strip" aria-label="All 15 posts"></nav>
+  <div class="pn-bd" id="pnBody"></div>
+  <div class="pn-ft" id="pnFoot"></div>
+</section>
+
+<div class="modal" id="picker" role="dialog" aria-modal="true" aria-labelledby="pkTitle" hidden>
+  <div class="mcard" tabindex="-1">
+    <div class="eyebrow">Celetel social · Week 3</div>
+    <h2 id="pkTitle">Choose your name to start</h2>
+    <p class="mp">Your answers are saved on this device, separately for each reviewer. Nothing is sent until you send the feedback.</p>
+    <div class="who-grid" id="pkGrid"></div>
+    <button class="linkbtn pk-close" type="button" data-act="closePicker" id="pkClose">Close</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button type="button" id="toastUndo">Undo</button></div>
+
+<script id="data" type="application/json">{"title":"Celetel social, Week 3","week":"Sat 26 Dec 2026 – Fri 1 Jan 2027, IST","posts":[{"id":"X-20","channel":"X (@celetelhq)","format":"Image post","date":"2026-12-26","day":"Sat 26 Dec","time":"10:30 IST","copy":"Looks like a messaging problem. Usually isn’t:\n\n– templates written like ads\n– addresses nobody checks at checkout\n– a CRM that doesn’t know the customer already replied\n– a sale planned the night before\n\nSoftware sends the message. It can’t fix the process behind it.","why":"Process, not product. Every rival on X is selling AI that fixes everything; a messaging company saying software can’t fix a bad process is the reverse-psychology line, and it gives an ops or CX lead four things to check on Monday. It stands alone: no question, no link, and the card repeats the list as \"looks like → usually is\" so it reads as a screenshot.","hashtags":[],"assets":[{"src":"assets/X-20_1600x900.webp","thumb":"assets/thumbs/X-20_1600x900.webp","w":1600,"h":900,"alt":"Looks like a messaging problem. Usually isn’t. Process, not product. Four rows, what it looks like and what it usually is: customers ignore our updates, usually templates written like ads; too many failed deliveries, usually addresses nobody checks at checkout; reminders keep going after they reply, usually a CRM that doesn’t know they replied; the sale message flopped, usually a sale planned the night before. Software sends the message. It can’t fix the process behind it.","sticker":null}],"note":"Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Master X-20, reworded for zero audience and to avoid repeats: \"no opt-in, ever\" (Week 2 IG-9), \"three tools\" (LI-11 this week) and \"nobody owns replies after 7 PM\" are out; addresses, CRM and sale-planning are in. · Image optional; text works alone on X. The card’s four rows use the same causes as the post."},{"id":"IG-6","channel":"Instagram","format":"Single image, quote card (feed post 1 of 2)","date":"2026-12-26","day":"Sat 26 Dec","time":"18:30 IST","copy":"A note from Lalit Upadhyay, founder of Celetel:\n\n“A five-person store sends the same kind of messages a bank does: a login code, a confirmation, an update the customer is waiting for. It should get the same channels.”\n\nThat’s why WhatsApp, RCS and SMS are on every Celetel plan, not kept for the biggest one. The store and the bank on the card are examples.\n\n14-day trial, no card: link in bio.","why":"Instagram is where store owners scroll, and Week 2 was light on founder posts (2 of 15). This gives the grid a human face with one opinion a small store can agree with: its messages are as important as a bank’s. The proof is a fact checked on the live pricing page (\"Available channels in every plan: WhatsApp Business API · SMS · RCS\"), not a number.","hashtags":["#D2CIndia","#WhatsAppAPI","#BuiltInIndia"],"assets":[{"src":"assets/IG-6_1080x1350.webp","thumb":"assets/thumbs/IG-6_1080x1350.webp","w":1080,"h":1350,"alt":"Quote card. A note from Lalit: A five-person store sends the same kind of messages a bank does. It should get the same channels. Two example cards side by side, joined by an equals sign: Example Store, five people, sends a login code, an order confirmation and a delivery update; Example Bank, a large team, sends a login code, a payment confirmation and an account alert. Both show WhatsApp, RCS and SMS. Every Celetel plan: WhatsApp, RCS and SMS. Lalit Upadhyay, Founder, Celetel, Noida.","sticker":null},{"src":"assets/IG-6_fallback-company-voice_1080x1350.webp","thumb":"assets/thumbs/IG-6_fallback-company-voice_1080x1350.webp","w":1080,"h":1350,"alt":"Company version, no quote: A five-person store sends the same kind of messages a bank does. So every plan gets the same channels. The same two example cards. Every Celetel plan: WhatsApp, RCS and SMS. The Celetel team.","sticker":null}],"note":"NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Master IG-6 kept as a slot with a new quote: the master line (\"We started Celetel in Noida to make the message that matters get through…\") repeats Week 1 LI-2’s \"why I started Celetel\", and the master used it again in FB-6. · Fallback if Lalit hasn’t said yes by Fri 25 Dec: post IG-6_fallback-company-voice_1080x1350.png (same card, no quote marks, signed \"The Celetel team\") with the caption’s first two lines rewritten without the quote. · \"Noida\" under Lalit’s name: Ayesha to approve \"built in Noida\" as public (open since Week 1). · Every example on the card is labelled (Example Store, Example Bank). No customer or bank names. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Instagram account: the metrics log shows @celetel.official. Confirm before posting."},{"id":"X-21","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-27","day":"Sun 27 Dec","time":"10:30 IST","copy":"Lalit Upadhyay, founder of Celetel:\n\n“This account isn’t for growth hacks. It’s for the people who run operations and own the customer inbox, and want the important message to get through.”","why":"Identity-based self-selection with a name behind it. On an account with no followers yet, saying who it is for (and who it isn’t for) tells the first people who find it what they will get, and quietly filters for ops and CX buyers. It counters the \"#1 AI-native\" hype tone of rival bios without naming anyone, and it stands alone: no question, no link, nothing to reply to.","hashtags":[],"assets":[],"note":"NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Fallback if Lalit hasn’t said yes by Sat 26 Dec (company voice, no quote, no name): \"This account isn’t for growth hacks. It’s for the people who run operations and own the customer inbox, and want the important message to get through.\" (150/280 weighted). · Master X-21 (\"Who this account is for\"), restored. It replaces the round-1 \"price ends on 31 December\" post, pulled under Ayesha’s hold on payment and pricing posts. · Edited from master: \"run operations, read invoices and own the customer inbox\" → \"run operations and own the customer inbox\" (no billing or invoice mention while the hold is on). · Overlap for Ayesha to OK: Week 1 X-1 (pinned) says what this account posts, and X-26 (Fri 1 Jan) is the account’s 2027 promise. This one says who it is for, so the three should read as a set, not a repeat."},{"id":"LI-8","channel":"LinkedIn company page","format":"Single image 1200x1500","date":"2026-12-28","day":"Mon 28 Dec","time":"09:30 IST","copy":"In most companies, three teams send messages to the same customer.\n\nMarketing sends campaigns.\nCustomer experience sends updates and answers replies.\nProduct and engineering send OTPs and alerts.\n\nEach team usually picks its own tool. The customer sees one company.\n\nFour things worth settling before January plans are locked:\n\n1. Who owns opt-in, across all three teams.\n2. Who sees a customer’s reply, whichever team sent the message.\n3. Which channel is the backup when WhatsApp doesn’t get through.\n4. Whether all three teams read one report, or three.\n\nWe don’t have a magic answer. We built Celetel around one inbox, one set of analytics and one API so those answers have a single place to live. But they’re worth settling whatever you use.","why":"A framework the reader can use on Monday. It speaks to the three buyers in the brand guidelines (marketing, CX, product) at once, and shows we think about ownership, not just features: rivals pitch features team by team, this starts from who owns what. It sells nothing, so it suits a page with no audience yet, and the card (three teams, one customer, four things to settle) is something an ops lead forwards to the other two teams.","hashtags":[],"assets":[{"src":"assets/LI-8_1200x1500.webp","thumb":"assets/thumbs/LI-8_1200x1500.webp","w":1200,"h":1500,"alt":"Three teams. One customer. Marketing, customer experience and product all message the same person, each with its own tool. Left: three cards, Marketing sends campaigns, Customer experience sends updates and replies, Product and engineering send OTPs and alerts, each with its own tool. An arrow points to a card for the customer, who sees one company, with three example messages from the same business: New-year sale starts today; Your order has shipped; Your login code is 482193. Below: four things to settle before January. 1, who owns opt-in, across all three teams. 2, who sees a reply, whichever team sent the message. 3, which channel is the backup when WhatsApp doesn’t get through. 4, one report all three teams read, not three. Footer: WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider.","sticker":null}],"note":"Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Master LI-8 (\"Who owns the customer conversation?\", master Mon 21 Dec), moved to Mon 28 Dec. It replaces LI-11 (\"Three vendors, three invoices\"), pulled under Ayesha’s hold on payment, billing, invoice, fee and pricing posts. · Edited from master: the four questions are written as statements (standing rule: no questions while we have no audience); \"before the January budget\" → \"before January plans are locked\"; \"so those questions have a single place to live\" → \"answers\". No link, no trial line, no prices: zero payment, billing, invoice or pricing mentions. · Master LI-8 was text-only. The 1200x1500 card is new; its three example messages are labelled Example. No names or logos. · Overlap for Ayesha to OK: Week 2’s X-14 poll (Sun 20 Dec) asked who owns customer messaging. LI-8 goes further (three teams, four things to settle) on another channel. Week 4’s IG-8 (\"Three teams, one platform\") uses the same three teams, so it should take a different angle or move later."},{"id":"X-18","channel":"X (@celetelhq)","format":"Image post","date":"2026-12-28","day":"Mon 28 Dec","time":"10:30 IST","copy":"Most “where is my order” chats are replies to an update that was never sent.\n\nShipped. Out for delivery. Delivered. Send each one before the customer has to ask.\n\nEvery update you skip comes back as a chat someone has to answer.","why":"Replaces the master’s crowd question (\"What’s the worst business message you got this year?\"), which needs an audience to answer it. This is a standalone insight a store owner can act on today: the update you skip turns into work for your support team. It teaches without selling, and the card shows the mechanism at a glance.","hashtags":[],"assets":[{"src":"assets/X-18_1600x900.webp","thumb":"assets/thumbs/X-18_1600x900.webp","w":1600,"h":900,"alt":"Most “where is my order” chats answer a missing update. Send each update before the customer has to ask. An example order timeline, order #1043: order placed, update sent; shipped, no update, and an example customer chat, Hi, still waiting for my order, a chat someone has to answer; out for delivery, no update, and a second chat, Please share an update on my order; delivered, update sent. Note: example order and messages, made up.","sticker":null}],"note":"Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Replacement: master X-18 was a question and reply-bait at zero audience (standing rule 2). Moved from Thu 24 Dec (master) to Mon 28 Dec. · The two customer messages on the card are labelled Example and written as statements, so no question mark appears anywhere. · Not a repeat: Week 1 IG-1 covered COD confirmation messages and IG-S1 rewrote one update; Week 2 IG-10 covered the failed first attempt. This is about update gaps creating inbound chats."},{"id":"IG-S6","channel":"Instagram Stories","format":"Story set, 3 frames (link sticker on frame 3), saved to the \"Rewrites\" highlight","date":"2026-12-28","day":"Mon 28 Dec","time":"18:30 IST","copy":"Frame 1: Before. \"HURRY!!! Your cart is waiting!!! Complete your purchase NOW before it’s GONE!!! Use code NY50\" (Example) Notes: 1 shouting, 2 no item named, 3 a deadline that isn’t real.\nFrame 2: After. \"Hi Priya, the cotton kurta (size M) is still in your cart. It’s here if you want it: [link]\" (Example) Notes: 1 the item, by name, 2 no fake deadline, 3 one link.\nFrame 3: Three rules for a cart reminder: name the item, not the cart; no deadline you don’t mean; send it only to people who opted in to offers. WhatsApp, RCS and SMS on one platform.  [Link sticker on the green stage]","why":"New-year sales start this week, and cart reminders are the D2C message most often written in a panic. A before/after rewrite is the format that works on a zero-audience account because it lives on in the \"Rewrites\" highlight next to Week 1’s IG-S1. Frame 3 adds the rule that keeps stores out of trouble: a cart reminder is a marketing message, so it goes only to people who opted in to offers.","hashtags":[],"assets":[{"src":"assets/IG-S6_frame-1_1080x1920.webp","thumb":"assets/thumbs/IG-S6_frame-1_1080x1920.webp","w":1080,"h":1920,"alt":"Rewrite, cart reminder. Before: loud, vague, and in a hurry it doesn’t mean. Example WhatsApp message from Example Store: HURRY!!! Your cart is waiting!!! Complete your purchase NOW before it’s GONE!!! Use code NY50. Notes: 1, shouting; 2, no item named; 3, a deadline that isn’t real.","sticker":null},{"src":"assets/IG-S6_frame-2_1080x1920.webp","thumb":"assets/thumbs/IG-S6_frame-2_1080x1920.webp","w":1080,"h":1920,"alt":"Rewrite, cart reminder. After: same reminder, said like a shop assistant. Example WhatsApp message: Hi Priya, the cotton kurta (size M) is still in your cart. It’s here if you want it, with a link. Notes: 1, the item, by name; 2, no fake deadline; 3, one link.","sticker":null},{"src":"assets/IG-S6_frame-3_1080x1920.webp","thumb":"assets/thumbs/IG-S6_frame-3_1080x1920.webp","w":1080,"h":1920,"alt":"Keep this. Three rules for a cart reminder: 1, name the item, not the cart; 2, no deadline you don’t mean; 3, send it only to people who opted in to offers. WhatsApp, RCS and SMS on one platform.","sticker":"celetel.com"}],"note":"Both messages are labelled Example on screen. The product, name and code NY50 are made up. · Add the link sticker in the Instagram app, centred on the empty light-green stage in frame 3 (about 72% down, well above the bottom 350 px caption and reply zone). No poll, quiz or question sticker. · Save all three frames to the existing \"Rewrites\" highlight. · Not a repeat: IG-S1 rewrote an order update (name first, one fact, one next step); this rewrites a cart reminder with its own three rules. Week 2 IG-9 covered how to collect opt-in; frame 3 only says who a cart reminder may go to. · Instagram account: the metrics log shows @celetel.official. Confirm before posting.","link_sticker":"https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w3&utm_content=igs6"},{"id":"LI-10","channel":"LinkedIn company page","format":"Single image 1200x1500","date":"2026-12-29","day":"Tue 29 Dec","time":"09:30 IST","copy":"We sell RCS. Here’s an honest view of it anyway.\n\nRCS is good for:\n— rich cards, images and buttons inside the phone’s own messages app, with nothing to install\n— a verified sender name instead of an unknown number\n— a richer second route than plain SMS, for updates and offers\n\nRCS is not:\n— a WhatsApp replacement. Your customers live on WhatsApp, and a new channel doesn’t change that.\n— on every phone. Support depends on the handset and the operator. On Celetel, when a phone can’t show RCS, the message goes as a standard SMS instead.\n— magic. A bad message in a rich card is still a bad message.\n\nWe’d use RCS as step two of a plan, not step one.\n\nBe careful with anyone who tells you RCS will replace WhatsApp in India this year.","why":"Credibility through limitation: we sell RCS and still say what it isn’t. Enterprise buyers are hearing RCS hype from the category, so an honest \"good for / not\" card is something they keep and forward. The one product fact in it (RCS falls back to SMS when a phone can’t show it) is stated on Celetel’s own pricing page.","hashtags":[],"assets":[{"src":"assets/LI-10_1200x1500.webp","thumb":"assets/thumbs/LI-10_1200x1500.webp","w":1200,"h":1500,"alt":"RCS, honestly. We sell it. Here’s what it’s good for, and what it isn’t. An example RCS rich card from Example Store, verified sender: Your order has shipped, with Track order and View items buttons. Beside it: when a phone can’t show RCS, the same message goes as SMS, Your order has shipped. Track: link. On Celetel, the same message goes as a standard SMS. Good for: rich cards and buttons in the phone’s own messages app; a verified sender name, not an unknown number; a richer second route than plain SMS. Not: a WhatsApp replacement; on every phone, support depends on the handset and the operator; magic, a bad message in a rich card is still a bad message.","sticker":null}],"note":"Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Master LI-10, edited: both RCS rates (₹0.25 / ₹0.35) removed, since pricing is not cleared. The \"iPhones and older devices may get SMS\" line is generalised to \"handset and operator\". · Fallback wording verified on celetel.com/pricing, 18 Dec 2026: \"SMS Fallback · Auto-fallback when device doesn’t support RCS · Standard SMS rate\". Ayesha to confirm anyway (open since the master plan). · The rich card on the image is labelled Example (Example Store). No phone or OS logos. · Not a repeat: Week 1 IG-4 Reel mapped which message goes on which channel; this is a limits-of-RCS post. X-17 (the same idea for X) is not used this week."},{"id":"X-23","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-29","day":"Tue 29 Dec","time":"10:30 IST","copy":"Your WhatsApp number has a quality rating, and your customers set it.\n\nEvery block and every report counts against it. A low rating can hold back how many people that number is allowed to message.\n\nGuard it the way you guard your email domain.","why":"Number quality is the topic nobody in the category posts about. It turns an abstract \"don’t spam\" into a mechanism (blocks and reports → rating → reach) and an analogy every ops and product lead already respects (the email domain). Useful whether or not anyone buys.","hashtags":[],"assets":[],"note":"Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Re-read Meta’s \"Quality rating and messaging limits\" page the day before. Meta changed how messaging limits work in 2025–26, so the post only says a low rating \"can hold back\" reach, not that limits drop. · Master X-23, reworded: \"Treat opt-ins the way you treat ad spend\" is out (Week 2 IG-9 covered opt-in). LI-12, the LinkedIn version of this idea, is left for Week 4 or later so the idea runs once."},{"id":"IG-7","channel":"Instagram","format":"Carousel, 5 slides (feed post 2 of 2)","date":"2026-12-29","day":"Tue 29 Dec","time":"18:30 IST","copy":"New year, one messaging goal: make one flow work every day.\n\nPick the one where your store loses the most: COD orders nobody confirmed, “where is my order” chats, or parcels that come back. Write that one message plainly. Then give one person ten minutes every Monday to check what happened.\n\nWhen it works every day for a month, add the next one. Skip the 40-branch chatbot for now.\n\nThe messages on the slides are examples.\n\nCeletel puts WhatsApp, RCS and SMS on one platform. 14-day trial, no card: link in bio.","why":"Fresh-start effect: the week before January is when store owners make lists. This tells them to cross most of the list off, which is the opposite of what a vendor usually says, and gives a four-step routine they can save. Slide 2 stands alone if the carousel resurfaces there. The caption gives the whole method, no \"swipe to find out\".","hashtags":["#D2CIndia","#WhatsAppAPI","#ecommerceindia"],"assets":[{"src":"assets/IG-7_slide-1_1080x1350.webp","thumb":"assets/thumbs/IG-7_slide-1_1080x1350.webp","w":1080,"h":1350,"alt":"New year. One flow. January, for store owners. The only messaging goal your store needs this month. An example January list: a chatbot for every question, an offer broadcast every day and a new tool for every channel are crossed out; one message that works every day is ticked.","sticker":null},{"src":"assets/IG-7_slide-2_1080x1350.webp","thumb":"assets/thumbs/IG-7_slide-2_1080x1350.webp","w":1080,"h":1350,"alt":"Step 1. Pick the one where orders leak. Three options: 1, COD orders nobody confirmed, the parcel ships before anyone said yes; 2, where is my order chats, each one answers an update you didn’t send; 3, parcels that come back, often after one missed doorstep. Pick one. Not all three.","sticker":null},{"src":"assets/IG-7_slide-3_1080x1350.webp","thumb":"assets/thumbs/IG-7_slide-3_1080x1350.webp","w":1080,"h":1350,"alt":"Step 2. Write that one message plainly. A shipping update, for example. Example WhatsApp chat from Example Store: Hi Priya, your order #1043 has shipped. It should reach you by Friday. Track it here, with a link. The customer replies: Thanks. Someone will be home on Friday. Callouts: 1, the order number, nobody has to ask which one; 2, a day, not soon, Friday is a fact, soon isn’t; 3, one link, one thing to tap, nothing else.","sticker":null},{"src":"assets/IG-7_slide-4_1080x1350.webp","thumb":"assets/thumbs/IG-7_slide-4_1080x1350.webp","w":1080,"h":1350,"alt":"Step 3. Check it every Monday. Ten minutes, one person, the same four lines. Monday check, 10 minutes: how many went out; how many got a reply or a click; which ones failed, and why; one thing to fix this week. Owner: one named person.","sticker":null},{"src":"assets/IG-7_slide-5_1080x1350.webp","thumb":"assets/thumbs/IG-7_slide-5_1080x1350.webp","w":1080,"h":1350,"alt":"Step 4. Works every day for a month. Then add the next. January, COD confirmation; February, shipping updates; March, faster replies. Skip the 40-branch chatbot for now. WhatsApp, RCS and SMS on one platform. 14-day trial, no card. Link in bio.","sticker":null}],"note":"Master IG-7 (A16), store version. The enterprise version of the same plan runs as LI-13 on Wed 30 Dec with different slides (four industries). X-24, a third version, is not used. · Not a repeat of Week 1 FB-4 (\"test a vendor on one real flow\"): this is about rollout order after you’ve chosen a tool, not about choosing one. · Every message on slide 3 is labelled Example (Example Store, order #1043, Priya). Slide 1’s list is labelled Example. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Instagram account: the metrics log shows @celetel.official. Confirm before posting."},{"id":"LI-13","channel":"LinkedIn company page","format":"Document (PDF carousel), 5 pages 1080x1350","date":"2026-12-30","day":"Wed 30 Dec","time":"09:30 IST","copy":"If your 2027 plan says “do more on WhatsApp”, here’s an unfashionable suggestion: do one thing first.\n\nPick one flow. Make it work every day for a month. Then add the next.\n\nWhich flow first depends on where you lose the most:\n— a store: COD orders nobody confirmed\n— a clinic or hospital group: missed appointments\n— a logistics team: failed first deliveries\n— a lender: missed EMI dates\n\nA first flow is working when three things are true:\n1. Every message ends in a clear outcome: confirmed, rescheduled, or no reply.\n2. It’s a plain utility message, with no offer squeezed in.\n3. One named owner reads the results every week.\n\nWhat we’d skip in January: a chatbot with 40 branches, “AI agents” before you’ve written one clean template, and anything with a three-month rollout plan.\n\nThe five pages below are the plan, one step a page.\n\nIf you want to try that first flow on Celetel, the trial is 14 days with no card. Bring a small set of real cases, not a demo.\n\nhttps://www.celetel.com/?utm_source=linkedin&utm_medium=social&utm_campaign=launch_w3&utm_content=li13","why":"The week’s saveable asset, and the only document this week (documents are the strongest page format on LinkedIn). It counters the AI-agent launch wave with a do-less plan for ops and CX leads across four industries, and it is useful whether or not they ever try Celetel. The trial CTA appears once, at the end, in the week January budgets open.","hashtags":[],"assets":[{"src":"assets/LI-13_page-1_1080x1350.webp","thumb":"assets/thumbs/LI-13_page-1_1080x1350.webp","w":1080,"h":1350,"alt":"Page 1 of 5. A January plan for WhatsApp. One flow. Not ten. Make one flow work every day for a month. Then add the next. A cloud of crossed-out projects (festive broadcast, cart recovery, feedback survey, upsell series, loyalty points, 40-branch chatbot) around one ticked pill: one flow that works every day.","sticker":null},{"src":"assets/LI-13_page-2_1080x1350.webp","thumb":"assets/thumbs/LI-13_page-2_1080x1350.webp","w":1080,"h":1350,"alt":"Page 2 of 5. Step 1, pick. Start where you lose the most. Your first flow fixes your most expensive leak. Store: COD confirmation, fixes orders nobody confirmed. Clinic or hospital: appointment reminders, fixes missed appointments. Logistics: delivery slots and ETAs, fixes failed first deliveries. Lender: EMI reminders, fixes missed EMI dates.","sticker":null},{"src":"assets/LI-13_page-3_1080x1350.webp","thumb":"assets/thumbs/LI-13_page-3_1080x1350.webp","w":1080,"h":1350,"alt":"Page 3 of 5. Step 2, make it work. It works when three things are true. 1, every message ends in a clear outcome: confirmed, rescheduled, no reply. 2, a plain utility message; example: Hi Rahul, your appointment is tomorrow at 10:30 AM. Reply 1 to confirm or 2 to reschedule. 3, one owner reads the results: one named person, every Monday, 10 minutes.","sticker":null},{"src":"assets/LI-13_page-4_1080x1350.webp","thumb":"assets/thumbs/LI-13_page-4_1080x1350.webp","w":1080,"h":1350,"alt":"Page 4 of 5. Step 3, then add the next. Add the next flow once the first one holds. January: your first flow, the one from step 1. February: order or shipping updates, plain updates with no offer inside. March: replies to customers who message first, answered inside the 24-hour window.","sticker":null},{"src":"assets/LI-13_page-5_1080x1350.webp","thumb":"assets/thumbs/LI-13_page-5_1080x1350.webp","w":1080,"h":1350,"alt":"Page 5 of 5. What we’d skip in January. Skip the 40-branch chatbot. And these two, until the first flow works every day: AI agents before one clean template; anything with a three-month rollout plan. Try your first flow on Celetel. 14-day trial, no card. celetel.com. Official WhatsApp Business API provider.","sticker":null}],"note":"Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Upload LI-13_one-flow-not-ten_document.pdf as a LinkedIn document. Document title: \"One flow, not ten: a January plan for WhatsApp\". The five PNG pages are the same pages, in order 1–5. · Master LI-13, edited: \"sits at the lower utility rate\" → \"a plain utility message\" (no rate claims while pricing is on hold); \"answering inbound chats inside the 24-hour window\" stays without the word \"free\". · The appointment message on page 3 is labelled Example. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Link now goes to the homepage (https://www.celetel.com/), not /pricing, while Ayesha has payment and pricing content on hold (18 Dec). UTM parameters unchanged. The homepage still carried unapproved figures and badges on 18 Dec (website edits list, Priority 1): Ayesha to confirm those edits are live before this goes out. · Page 5 now prints \"celetel.com\" (was \"celetel.com/pricing\"); page 5 PNG and the PDF were re-rendered. · Not a repeat of Week 1 FB-4 (test a vendor on one flow): this is the rollout order after choosing."},{"id":"X-34","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-30","day":"Wed 30 Dec","time":"10:30 IST","copy":"Test every WhatsApp template with the name field left empty.\n\n“Hi ,” is how a customer finds out they’re a row in a spreadsheet.\n\nGive every variable a default. “Hi there” beats “Hi null”.","why":"A concrete, testable fix that product and ops teams screenshot: template variables fail quietly and make a brand look careless. It’s the kind of plain mechanism no AI-agent launch post covers, and it reads well on an account with no followers because it needs no reply.","hashtags":[],"assets":[],"note":"Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · ID is X-34 (was X-33 in round 1) so it doesn’t collide with Week 2’s X-33 (Sun 20 Dec) in the shared Google Sheet. · New post. It fills Wed 30 Dec because the master X-24 (\"January goal\") would be the third version of the one-flow idea this week (IG-7, LI-13). · Not a repeat: Week 1 X-7 was SMS encoding and X-4 was template approval timing; this is about variables and default values."},{"id":"FB-6","channel":"Facebook","format":"Text with link preview","date":"2026-12-30","day":"Wed 30 Dec","time":"18:30 IST","copy":"A year-end note from Lalit Upadhyay, founder of Celetel:\n\n“If you run a small business, here’s one thing worth doing before January: write your messaging rules down, on one page.\n\nWho is allowed to send messages from your business number.\nWhich messages go out on their own: order updates, reminders, receipts.\nWhat you will never send, however slow the month gets.\nWho reads the replies, and by when.\n\nIt takes twenty minutes. It saves you from the day a new hire sends an offer to every customer you have.\n\nThank you for reading along this December. If you’d like WhatsApp, RCS and SMS on one platform, you can try Celetel for 14 days with no card.”\n\nhttps://www.celetel.com/?utm_source=facebook&utm_medium=social&utm_campaign=launch_w3&utm_content=fb6","why":"Facebook’s audience is owner-operators, and the Page is still near empty, so this is upkeep, not a growth bet. A year-end note with a name on it reads as real, and the one-page rulebook is advice a shop owner can do between Christmas and New Year with nothing to buy. The trial line comes once, at the end.","hashtags":[],"assets":[],"note":"NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Fallback if Lalit hasn’t said yes by Tue 29 Dec: the same note without the quote marks and the first line, signed \"The Celetel team\". · Master FB-6, new content: the master text reused IG-6’s Lalit line and the \"three tools, three invoices\" idea from LI-11. · Not a repeat: Week 2 IG-9 covered collecting opt-in, and X-11 listed what not to send. This is a one-page house policy for the business number. X-23 (Tue) covers the number’s quality rating; this covers who may use it. · Facebook’s only post this week (1–2 allowed). The Page had 0 followers on 12 Dec, so a second post would add little. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Link now goes to the homepage (https://www.celetel.com/), not /pricing, while Ayesha has payment and pricing content on hold (18 Dec). UTM parameters unchanged. The homepage still carried unapproved figures and badges on 18 Dec (website edits list, Priority 1): Ayesha to confirm those edits are live before this goes out."},{"id":"Lalit-3","channel":"LinkedIn (Lalit personal)","format":"Text only, posted by Lalit from his own profile","date":"2026-12-31","day":"Thu 31 Dec","time":"09:30 IST","copy":"In January a lot of messaging contracts get signed or renewed. Before yours, here’s something I’d want every buyer to hear from a vendor, including us.\n\nNobody can promise that every message will arrive.\n\nA phone can be switched off. A number can stop using WhatsApp. A network can have a bad hour. A vendor who promises every message will land is promising something they don’t control.\n\nWhat a vendor can promise is narrower, and more useful:\n— a second route for the messages that matter, so an OTP isn’t stuck with one channel\n— a delivery report for every send, so you can see what happened instead of guessing\n— a straight answer about what their platform doesn’t do\n\nThat’s the standard I’d hold any messaging vendor to in 2027. It’s the one we’re holding ourselves to at Celetel: WhatsApp, RCS and SMS on one platform, as an official WhatsApp Business API provider.\n\nIf you’d like to see how that works in practice, the trial is 14 days and needs no card. Or message me here.\n\nhttps://www.celetel.com/?utm_source=linkedin&utm_medium=social&utm_campaign=launch_w3&utm_content=lalit3","why":"Founder voice reaches 2–9x further than a company page in this category, and Lalit agreed on 15 Dec to post from his own profile. The strongest thing a founder can say before contract season is what he won’t promise. It builds trust with enterprise buyers through candour, it’s consistent with our claim rules (no delivery guarantees), and it ends on two low-pressure next steps.","hashtags":[],"assets":[],"note":"NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Lalit posts it himself. The company page can re-share it with one line of its own; never a bare repost. · Master Lalit-3 (\"a soft invitation\") kept as the slot, moved from Tue 29 to Thu 31 Dec, with a new core idea. The master mentioned Voice and implied automatic fallback (\"lands on the backup channel\"); both are out. · LI-14 (\"Four weeks in\", company page, Thu 31 Dec) is not used. It ends on \"What should we write about in January… Comment with yours\" (a question and engagement ask), and its recap bullets aren’t all true yet. · \"Or message me here\": Lalit to confirm he wants DMs. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Link now goes to the homepage (https://www.celetel.com/), not /pricing, while Ayesha has payment and pricing content on hold (18 Dec). UTM parameters unchanged. The homepage still carried unapproved figures and badges on 18 Dec (website edits list, Priority 1): Ayesha to confirm those edits are live before this goes out."},{"id":"X-25","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-31","day":"Thu 31 Dec","time":"10:30 IST","copy":"2026 in one line:\n\nEveryone wanted AI agents.\n\nMost teams still needed the OTP and the order update to arrive on time.","why":"A shareable, contrarian year-end summary that positions reliability over hype without naming anyone. On the one day everyone posts a recap, this one fits in a glance and says what the account stands for.","hashtags":[],"assets":[],"note":"Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Master X-25, unchanged. Not a delivery promise: it says what teams needed, not what Celetel guarantees."},{"id":"X-26","channel":"X (@celetelhq)","format":"Text only","date":"2027-01-01","day":"Fri 1 Jan","time":"10:30 IST","copy":"Happy New Year from Celetel.\n\nLalit Upadhyay, founder: “At school we were told to show our working, not just the answer. That’s this account’s plan for 2027: every rate with its source, every example labelled, our own limits said out loud.”","why":"A New Year post that is a commitment, not a greeting. \"Show your working\" is something every Indian reader recognises from school, and it sums up the whole account (sources, labelled examples, honest limits). A public promise with a name on it is the commitment-and-consistency lever.","hashtags":[],"assets":[],"note":"NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Fallback if Lalit hasn’t said yes by Thu 31 Dec (company voice): \"Happy New Year from Celetel. Our plan for this account in 2027: show the working. Every rate with its source, every example labelled, our own limits said out loud.\" (164/280 weighted). · Master X-26 reworked: \"prices written down, no inflated numbers\" echoed Week 1 LI-2’s closing line (\"Plain words, real rates, no inflated numbers\"). This uses a new frame (show the working). · \"At school we were told…\" is a general line, not a personal story. Lalit to confirm or edit."}]}<\/script>
+</body>
+</html>

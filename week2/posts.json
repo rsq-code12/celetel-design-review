@@ -1,0 +1,412 @@
+{
+  "title": "Celetel social, Week 2",
+  "week": "Sat 19 Dec – Fri 25 Dec 2026, IST",
+  "posts": [
+    {
+      "id": "X-8",
+      "channel": "X (@celetelhq)",
+      "format": "Image post",
+      "date": "2026-12-19",
+      "day": "Sat 19 Dec",
+      "time": "10:30 IST",
+      "copy": "Same platform, different first message:\n\nBFSI: OTPs and fraud alerts\nHealthcare: appointment reminders\nLogistics: delivery slots and ETAs\nReal estate: site-visit confirmations\n\nNone of them sells anything. Each decides whether the customer opens the next one from that number.",
+      "why": "Four industries, four first messages, and the point that none of them is a sales message. Enterprise buyers in BFSI, healthcare, logistics and real estate see their own first message named, without any claim from us. The closing line gives a stranger something to take away: the first message is what earns the next open. The image adds one labelled example per industry, so the post is worth keeping even from a zero-follower account.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/X-8_1600x900.webp",
+          "thumb": "assets/thumbs/X-8_1600x900.webp",
+          "w": 1600,
+          "h": 900,
+          "alt": "Same platform, different first message. None of them sells anything. Each decides whether the customer opens the next one from that number. Four example first messages: BFSI, OTPs and fraud alerts: Card ending 4417 used for ₹2,350 at Example Mart. Not you: reply BLOCK. Healthcare, appointment reminders: Dr Mehta, Tue 22 Dec, 4:30 PM. Reply 1 to confirm. Logistics, delivery slots and ETAs: Arriving tomorrow, 10 AM to 1 PM. Reply 2 to change the slot. Real estate, site-visit confirmations: Site visit confirmed: Sat 26 Dec, 11 AM, Tower B.",
+          "sticker": null
+        }
+      ],
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · If X-1 hasn't gone out by Fri 18 Dec: post X-1 at 10:00 IST today and pin it, then this post at 10:30 IST (week2-drafts, 'The X gap'). Don't catch up the other unposted Week 1 X posts. · Changed from week2-drafts: the closing line 'The channel depends on the moment, not the industry' is replaced, because it restates IG-4's Week 1 line 'Pick the channel by the message, not by habit'. · Image added (1600x900). Every message on it is labelled Example. ₹2,350 is an example amount inside a fraud alert, not a price. · Industry list comes from the use cases on celetel.com (master plan X-8)."
+    },
+    {
+      "id": "IG-9",
+      "channel": "Instagram",
+      "format": "Carousel, 5 slides (feed post 1 of 2)",
+      "date": "2026-12-19",
+      "day": "Sat 19 Dec",
+      "time": "18:30 IST",
+      "copy": "Year-end sale week is when every brand messages the same customers. The ones who asked to hear from you are the ones worth messaging.\n\nThree habits that cost nothing:\n1. Ask at checkout, with two separate boxes: order updates, and offers. Don't tick them for the customer.\n2. Write the yes down: number, date and time, and where they said it.\n3. When someone says stop, stop the offers that day.\n\nThe checkbox wording on slide 2 is an example. Use your own words, and keep it that plain.\n\nCeletel puts WhatsApp, RCS and SMS on one platform. 14-day trial, no card: link in bio.",
+      "why": "Sale season plus Meta's per-user marketing limits mean the list matters more than the copy. This is a how-to any store can use today, with no product claim, and every slide carries something to copy: a list with opt-in status, the two checkboxes, an opt-in record, and a STOP handled properly. The opt-in idea has never run as a post (it sat as one line in bench B-3).",
+      "hashtags": [
+        "#D2CIndia",
+        "#WhatsAppAPI",
+        "#ecommerceIndia"
+      ],
+      "assets": [
+        {
+          "src": "assets/IG-9_slide-1_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-9_slide-1_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Before the sale message, check they actually said yes. An example sale list: +91 98xxx xx210, said yes at checkout on 12 Dec, opted in. +91 99xxx xx457, said yes on a form on 3 Nov, opted in. +91 97xxx xx082, no record of a yes, don't send. The sale message goes to the first two. Not the third.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-9_slide-2_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-9_slide-2_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Habit 1, ask: Ask at checkout, in plain words. Two boxes. Neither ticked for them. An example checkout for Example Store: a mobile number field and two unticked checkboxes, Send my order updates on WhatsApp, and Send me offers on WhatsApp, then a Place order button. Labels: two separate boxes, neither ticked for them.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-9_slide-3_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-9_slide-3_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Habit 2, record: Write the yes down. Phone number, date and time, and where they said it. An example opt-in record: phone +91 98xxx xx210, 19 Dec 2026 at 6:42 PM, at checkout, said yes to order updates and offers, kept in your own records. Two earlier entries: one from a form on 3 Nov, one from a chat on 14 Dec.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-9_slide-4_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-9_slide-4_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Habit 3, stop: Make stop easy. Someone replies STOP to an offer: take them off offers that day. Keep order updates going if they still want them. Example WhatsApp chat: the store sends a year-end sale offer with 'Reply STOP to stop offers'. The customer replies STOP. The store confirms: Done. No more offers from us. You'll still get updates on your orders. Status, same day: offers off, order updates on.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-9_slide-5_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-9_slide-5_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "The rule: A smaller list of people who said yes beats a big list of people who didn't. Recap: 1, ask at checkout, two boxes, neither ticked. 2, write the yes down: number, date and time, where. 3, make stop easy: offers off the same day. WhatsApp, RCS and SMS on one platform. celetel.com, 14-day trial, no card. Official WhatsApp Business API provider.",
+          "sticker": null
+        }
+      ],
+      "note": "Zero-audience rule (as Week 1 round 2): slide 1 in week2-drafts was a question ('did they actually say yes?'). It is now a statement: 'Before the sale message, check they actually said yes.' · Every store, phone number, chat and offer on the slides is labelled Example. Phone numbers are masked (98xxx xx210). '20% off till Sunday' on slide 4 is an example store offer, not a Celetel price. · Replaces IG-3 (plan prices, held until Ayesha clears pricing). IG-2 (COD flow) would repeat IG-1. · Instagram account is @celetel.official per the 12 Dec metrics pull; Ranjeet to confirm the bio and link-in-bio URL before posting (link: https://www.celetel.com/pricing?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig9)."
+    },
+    {
+      "id": "X-33",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-20",
+      "day": "Sun 20 Dec",
+      "time": "10:30 IST",
+      "copy": "A messaging setup isn't tested on a sale day. Everyone is watching then.\n\nIt's tested on a quiet Sunday, when failures pile up in the delivery reports and nobody is looking.\n\nDecide now who gets that alert, and on which phone.",
+      "why": "Replaces the X-14 poll. A zero-follower account can't run a poll, so the slot gets a standalone statement instead. It posts on a quiet Sunday, so the reader is living the point as they read it. The lever is loss aversion plus a little reverse psychology: a messaging vendor saying the real test isn't the busy day everyone prepares for. It ends on one action an ops, CX or product lead can take on Monday. It makes no claim about Celetel's alerting.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-14 (native poll 'Who owns customer messaging at your company?'): standing rule, no questions, polls or reply-bait on X at the zero-audience stage. · Doesn't repeat Week 1 (X-3 is about what 'delivered' means, X-4 about pre-approved bad-day templates). It also doesn't pre-empt Week 3: LI-8 covers who owns the conversation and X-20 who owns replies after 7 PM. This post is about failure alerts. · LI-8 (Week 3) no longer gets poll answers. Its copy doesn't depend on them."
+    },
+    {
+      "id": "LI-15",
+      "channel": "LinkedIn company page",
+      "format": "Text only",
+      "date": "2026-12-21",
+      "day": "Mon 21 Dec",
+      "time": "09:30 IST",
+      "copy": "Last Monday, 14 December, Meta removed general-purpose AI assistants from the WhatsApp Business API in most countries, India included. The best-known one, Instinct, now stays on WhatsApp only in Europe, Brazil and Turkey.\n\nMeta's explanation was one sentence: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"\n\nMeta's rule is aimed at general-purpose assistants. A business answering its own customers about their orders, bookings or accounts is the job the API was built for.\n\nStill, it's a good week for one piece of advice we'd give any client, ourselves included:\n\nDon't build anything that only works if one platform never changes its rules.\n\nThree things worth keeping in your own hands:\n1. Your opt-in records: who said yes, when, and where.\n2. Your customer and order data, in your own systems. The chat should be a window onto that data, not the only copy.\n3. A written copy of your approved templates and their categories, so you could rebuild them quickly if you ever had to.\n\nThat isn't a case against WhatsApp. We're an official WhatsApp Business API provider, and it's the first channel we'd suggest to most Indian businesses. It's a case for knowing which parts of your setup are yours.\n\nReported by Engadget and TechCrunch, 10 December 2026.",
+      "why": "The biggest WhatsApp Business API story of the week, while it's still fresh. The reverse psychology is a WhatsApp provider saying 'don't depend on one platform', which builds trust with ops and product leaders without a pitch. Competitors are all launching AI agents, so they can't say this. The three things to keep are practical and stand alone.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Needs Ayesha's OK on a WhatsApp provider commenting on a Meta policy, especially the line 'Meta's rule is aimed at general-purpose assistants'. · Re-open both sources on Mon 21 Dec before posting. 'Last Monday, 14 December' is only right if it posts on Mon 21 Dec; if it moves, change that line. · Safe partner line used exactly: 'official WhatsApp Business API provider'. · NEW. Replaces LI-4 (coupon teardown): its core is the ₹ price gap, which is on hold until pricing is cleared."
+    },
+    {
+      "id": "X-11",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-21",
+      "day": "Mon 21 Dec",
+      "time": "10:30 IST",
+      "copy": "Don't use WhatsApp for:\n– \"Good morning\" broadcasts\n– 10 promos a week\n– people who never opted in\n– anything you wouldn't want screenshotted\n\nThat's how numbers get reported.",
+      "why": "Year-end sale week starts today, and 'send more' is everyone's default. A WhatsApp provider telling people what not to send is the reverse-psychology line, and the timing makes it sharper. A short list that stands alone and gets screenshotted.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · Kept word for word from master Week 2 (moved from Thu 17 Dec). · Knock-on for Week 4: X-23 ('Every block and every report counts against it') makes a related point. Reword X-23 so it doesn't repeat this one."
+    },
+    {
+      "id": "IG-S5",
+      "channel": "Instagram Stories",
+      "format": "Story set, 2 frames (link sticker on frame 2), saved to a highlight",
+      "date": "2026-12-21",
+      "day": "Mon 21 Dec",
+      "time": "18:30 IST",
+      "copy": "Frame 1: \"Delivery failed\" is three different problems. Courier updates today (Example): Customer not available (nobody home when the courier came). Address incomplete (no landmark or flat number). Refused at the door (changed their mind, or cash not ready). Same word on the report. Three different fixes.\nFrame 2: Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform.  [Link sticker on the green stage]",
+      "why": "Stories are seen mostly by followers, and we have almost none. So, like IG-S1 in Week 1, this set is built for the highlight shelf, where a store owner who visits the profile can read it any day. It splits 'delivery failed' into the three reasons a courier gives, each with its own same-day message. There's nothing to vote on or reply to; the only sticker is the link. It leads into IG-10 on Wednesday without teasing it.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/IG-S5_frame-1_1080x1920.webp",
+          "thumb": "assets/thumbs/IG-S5_frame-1_1080x1920.webp",
+          "w": 1080,
+          "h": 1920,
+          "alt": "Delivery failed is three different problems. Example courier updates today, each marked failed: customer not available, nobody home when the courier came. Address incomplete, no landmark or flat number. Refused at the door, changed their mind, or cash not ready. Same word on the report. Three different fixes.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-S5_frame-2_1080x1920.webp",
+          "thumb": "assets/thumbs/IG-S5_frame-2_1080x1920.webp",
+          "w": 1080,
+          "h": 1920,
+          "alt": "Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider.",
+          "sticker": "celetel.com"
+        }
+      ],
+      "note": "Zero-audience rule (as Week 1 round 2, IG-S1): the week2-drafts version was a poll sticker ('Had an order come back to you this month?' Yes / Not yet) plus a teaser for Wednesday. Both are removed. The new frames stand alone with no question or teaser. If Ranjeet prefers the poll, it is the drafts version. · The claim note from the drafts no longer applies: 'Most returns start with one missed doorstep' is gone. · Courier reasons are typical status wording, labelled Example, not quoted from any one courier. A business-started WhatsApp message here needs an approved utility template; an SMS needs a DLT-registered template. · Link sticker: place it in the empty green stage at the bottom of frame 2 (y about 1356–1494 px, 71–78%), above the bottom 350 px caption and buttons zone. Save both frames to a new 'Deliveries' highlight. · Replaces IG-S3 (poll: WhatsApp only or with SMS backup), which led with the same backup idea as IG-4 and LI-6.",
+      "link_sticker": "https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=igs5"
+    },
+    {
+      "id": "LI-5",
+      "channel": "LinkedIn company page",
+      "format": "Single image 1200x1500 (myth card)",
+      "date": "2026-12-22",
+      "day": "Tue 22 Dec",
+      "time": "09:30 IST",
+      "copy": "Myth we hear a lot: \"Nobody reads SMS any more. WhatsApp killed it.\"\n\nThree things that are true at the same time:\n\n1. WhatsApp is the right first channel for most Indian businesses. We sell it. We mean it.\n2. WhatsApp only works when the number is on WhatsApp, the app is installed, and the message actually reaches the phone. That's most of the time, not all of the time.\n3. SMS is still how most of India gets OTPs. It's boring, regulated (DLT), and it lands.\n\nSo the real choice isn't WhatsApp or SMS. It's what happens to the important message when WhatsApp doesn't deliver.\n\nFor a marketing push, maybe nothing. Let it go.\nFor an OTP, a bank alert or a delivery update, something should happen next: RCS where the handset supports it, then SMS.\n\nThat's why WhatsApp, RCS and SMS sit on one Celetel platform. Not because more channels are better. Because one failed OTP is one customer who can't log in.\n\nYou'll notice we haven't quoted any open rates. Be careful with anyone who does without telling you where the number came from.",
+      "why": "Lever: a contrarian myth-bust, with a last line that makes the reader distrust inflated stats (inoculation). It justifies the multi-channel product without naming rivals, and counters the WhatsApp-only pitch and unsourced open-rate claims common on vendor homepages. It's useful to any enterprise team that sends OTPs and alerts, whether or not they buy from us. The card carries the three truths so the post works when saved or shared.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/LI-5_1200x1500.webp",
+          "thumb": "assets/thumbs/LI-5_1200x1500.webp",
+          "w": 1200,
+          "h": 1500,
+          "alt": "A myth we hear a lot: WhatsApp killed SMS, with the word killed struck through. It didn't. Three things are true at the same time. 1, WhatsApp is the right first channel for most Indian businesses. We sell it. We mean it. 2, it only works when the message reaches the phone: on WhatsApp, app installed, phone reachable. Most of the time, not all of it. Marked not always. 3, SMS is still how most of India gets OTPs. Boring, regulated (DLT), and it lands. When WhatsApp doesn't deliver an OTP or an alert: WhatsApp, then RCS, then SMS. Something should happen next. Official WhatsApp Business API provider.",
+          "sticker": null
+        }
+      ],
+      "note": "Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · NEW in this slot. Replaces LI-16 (Meta INR billing deadline), pulled because Ayesha asked to skip all payment-related posts (payments, billing, fees, GST, pricing) for now. LI-5 comes from the master plan (Tue 15 Dec slot), reworded as below. · No payment, billing or pricing wording: master 'an OTP, a payment alert or a confirmation' is now 'an OTP, a bank alert or a delivery update', master 'every Celetel plan has all three channels' is now 'WhatsApp, RCS and SMS sit on one Celetel platform', and master 'one backup is cheaper than one failed OTP' is now 'one failed OTP is one customer who can't log in'. · Zero-audience rule: the master line 'isn't \"WhatsApp or SMS?\". It's \"what happens … doesn't deliver?\"' is now a statement with no question marks. · Overlap note: week2-drafts benched LI-5 because IG-4 (Week 1 Reel: 'SMS for OTPs') and LI-6 (Thu 24 Dec, OTP route) make a related point. LI-5 is the channel myth; LI-6 is the OTP route. Ranjeet to OK running both in the same week, or swap LI-6 to its company-page fallback in Week 3. · Ayesha to confirm the 'RCS where the handset supports it, then SMS' line. It says what should happen, not that Celetel switches channels automatically. · Text-only in the master plan; this week it gets a 1200x1500 card (LI-5/LI-5_1200x1500.png) in the v4 light design system."
+    },
+    {
+      "id": "X-29",
+      "channel": "X (@celetelhq)",
+      "format": "Text only + self-reply (source)",
+      "date": "2026-12-22",
+      "day": "Tue 22 Dec",
+      "time": "10:30 IST",
+      "copy": "Sale week on WhatsApp: Meta may hold back a marketing template from someone who's had too many lately, from any business (error 131049).\n\nIt depends on how that person reads and how full their inbox is, not on your brand.\n\nSend to people who open. Wait 24h before retrying.",
+      "why": "Most marketers only meet this mechanism as an error code in the middle of a sale. Explaining it during sale week is teaching, not selling, and it's specific enough (error 131049, wait 24 hours) to be saved and passed to a developer.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-9 (price post, on hold). · Source quotes (Meta): 'WhatsApp may limit the number of marketing template messages a WhatsApp user receives from any business…', based on 'recent marketing message read rate and how many messages they currently have in their inbox'; 'wait at least 24 hours before resending'. · Knock-on for Week 3: master X-15 ('Peak-season restraint') makes a similar 'send fewer' point. Retire X-15 or swap in a bench post.",
+      "self_reply": "Source, Meta's 'Per-user marketing template message limits': https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits"
+    },
+    {
+      "id": "LI-7",
+      "channel": "LinkedIn company page",
+      "format": "Document (PDF carousel), 9 pages, 1080x1350 (A08)",
+      "date": "2026-12-23",
+      "day": "Wed 23 Dec",
+      "time": "09:30 IST",
+      "copy": "Seven things to check in any WhatsApp API vendor before you sign. Including us.\n\n1. Whether they're an official WhatsApp Business API provider, or an unofficial wrapper around the WhatsApp app.\n2. Whether their delivery reports separate sent, delivered and read. \"Sent\" only means the message left.\n3. How template approvals and rejections are handled: who submits them, where you see the status, and whether you see the reason.\n4. What happens to a message WhatsApp doesn't deliver, and whether the backup channel is on the same plan or with another vendor.\n5. Who you talk to when a template is rejected.\n6. Whether you can export your contacts and chat history if you leave.\n7. What the trial includes, and whether it needs a card.\n\nOur short answers to two of them: WhatsApp, RCS and SMS are on every Celetel plan (check 4). The trial is 14 days, with no card (check 7). For the other five, check us the way you'd check anyone else, and hold us to the answer.\n\nChecks 5 and 6 are the ones vendors are slowest to answer. Get them in writing anyway.\n\nhttps://www.celetel.com/?utm_source=linkedin&utm_medium=social&utm_campaign=launch_w2&utm_content=li7",
+      "why": "The month's main saveable asset for buyers comparing vendors. With competitors all shipping AI agents this week, the API route, delivery reports, template handling, exports and support are still what decide a purchase. Each page is a fill-in card a buyer can use on any vendor, us included. That's authority through transparency, and the comparison happens on our terms.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/LI-7_slide-1_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-1_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 1 of 9: 7 things to check in any WhatsApp API vendor. Including us. A checklist: 01 official API, not a wrapper. 02 sent, delivered and read. 03 how templates get approved. 04 if WhatsApp doesn't deliver. 05 help with rejected templates. 06 export if you leave. 07 what the trial includes.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-2_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-2_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 2 of 9, check 1 of 7: Whether they're an official WhatsApp Business API provider. Or an unofficial wrapper around the WhatsApp app. Example: how they connect to WhatsApp, tick one. Official WhatsApp Business API: templates go to Meta for approval, and the number runs under WhatsApp's business rules; built for business messaging. Unofficial wrapper: automates the WhatsApp app or WhatsApp Web from outside; against WhatsApp's terms. Tick one, in writing. With a wrapper, the number is what's at risk.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-3_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-3_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 3 of 9, check 2 of 7: Delivery reports that separate sent, delivered and read. Sent only means it left. The other two tell you it arrived. Example delivery report for one campaign, with a blank count for each status: sent, left the vendor's platform. Delivered, reached the customer's phone. Read, opened by the customer. Failed, not delivered, with a reason. One sent number for everything hides the failures.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-4_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-4_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 4 of 9, check 3 of 7: How template approvals and rejections are handled. Who submits them, where the status shows, and why. Example template delivery_slot_v1, category utility, moving from submitted to in review, then approved or rejected. Who submits it to Meta: you or vendor. Where you see the status: blank. Rejection reason shown: yes or no. A rejection without a reason is a guess.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-5_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-5_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 5 of 9, check 4 of 7: What happens when WhatsApp doesn't deliver. And whether the backup channel is on the same plan, or with another vendor. Example: one WhatsApp message, not delivered. Backup channel: two checkboxes, on the same plan, with another vendor. Get the answer in writing.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-6_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-6_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 6 of 9, check 5 of 7: Who helps when a template is rejected. Get a named process, not just a ticket number. Example template order_delayed_v2, category utility, rejected. Blank lines: who you contact, how you reach them, how long a fix takes. A named person or a written process.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-7_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-7_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 7 of 9, check 6 of 7: Whether you can export your contacts and chats if you leave. Check before you sign, not after. Example checklist: contacts, chat history, opt-in records, templates and categories, each with a file type. If the answer is no for any of these, you know before you sign.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-8_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-8_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 8 of 9, check 7 of 7: What the trial includes, and whether it needs a card. Read the trial terms before you plan a test. Example trial terms form: length in days, channels included, messages you can send, card needed yes or no. Plan the test around one real message flow.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-7_slide-9_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-7_slide-9_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Slide 9 of 9: Check us too. Hold us to the same seven. Our answers to two of them: check 4, WhatsApp, RCS and SMS are on every Celetel plan. Check 7, the trial is 14 days, with no card. For the other five, check us the way you'd check anyone else. See the platform: celetel.com. Official WhatsApp Business API provider.",
+          "sticker": null
+        }
+      ],
+      "note": "Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Upload the PDF (LI-7_document_9pages_1080x1350.pdf) as a LinkedIn document post, with the title above. The 9 PNGs are the same pages, in order 1 to 9. · Zero-audience rule (copy-strategy round 2: no question marks in copy or images): '7 questions to ask' is now '7 things to check', the seven checks are statements, 'Swipe' is gone from page 1 (no teaser), and page 9 reads 'Check us too' (master: 'Ask us too'). · Payment-related content removed (Ayesha: skip payments, billing, fees, GST and pricing for now). Master checks 1–3 (platform and per-message fees, rates against Meta's list, GST) are replaced by three operational checks: official API provider or unofficial wrapper, delivery reports that separate sent, delivered and read, and how template approvals and rejections are handled. Checks 4–7 are unchanged. Page 9 now says 'See the platform: celetel.com' (was 'Rates and plans: celetel.com/pricing'), and the link goes to the homepage, not /pricing. · We answer only check 4 and check 7, both verified on Celetel's pricing page on 12 Dec (internal check only; nothing public points there). Ayesha to say whether she's happy to answer checks 1, 2, 3, 5 and 6 in comments or DMs. Check 1 is the one we can answer with the approved line ('Official WhatsApp Business API provider'), which is on page 9. · Checks 3 and 5 both touch templates: check 3 is the approval process (who submits, where the status shows, whether the reason is shown); check 5 is who helps after a rejection. Different template on each page (delivery_slot_v1, order_delayed_v2). · Check 1, 'against WhatsApp's terms', refers to automating the consumer WhatsApp app or WhatsApp Web, which WhatsApp's terms prohibit. It names no vendor. · Check 4 says 'backup channel', not 'fallback', so we don't imply an automatic WhatsApp-to-SMS switch until Ayesha confirms that wording. · Kept from master Week 2 (moved from Fri 18 Dec)."
+    },
+    {
+      "id": "X-30",
+      "channel": "X (@celetelhq)",
+      "format": "Image post + self-reply (source)",
+      "date": "2026-12-23",
+      "day": "Wed 23 Dec",
+      "time": "10:30 IST",
+      "copy": "SMS senders in India: register every DLT template in the right category.\n\nUnder TRAI's 2026 Third Amendment, a template registered in the wrong category is blacklisted after a complaint. Five blacklisted in 90 days, and the sender is suspended for at least a month.",
+      "why": "An India-only rule with a real penalty, useful to anyone sending OTPs or alerts. It's specific and checkable, and nobody else in the category is saying it. The image turns the rule into four steps, with five boxes for the five strikes, so it can be screenshotted and shared on its own.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/X-30_1600x900.webp",
+          "thumb": "assets/thumbs/X-30_1600x900.webp",
+          "w": 1600,
+          "h": 900,
+          "alt": "Wrong category, five times in 90 days. Then the SMS sender is suspended for at least a month. Register every template in the right category. How it works, TRAI DLT content templates: 1, a complaint comes in showing a template was registered in the wrong category. 2, that template is blacklisted. 3, five blacklisted for this within 90 days. 4, the sender is suspended for one month, or until every template is re-verified, whichever is later. Source: TRAI, TCCCPR (Third Amendment) Regulations, 2026 (05 of 2026), dated 18 Sep 2026.",
+          "sticker": null
+        }
+      ],
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · Needs Ayesha's OK on the wording ('suspended for at least a month'; the regulation says one month or until all templates are re-verified, whichever is later) and on Celetel talking about DLT enforcement in public. · No start date is given, because the Gazette date isn't confirmed. · Image added (1600x900): the TRAI rule as four steps, with the source line on the image. · NEW. Replaces X-10 (SMS myth, Lalit). That idea is on the bench because IG-4 and LI-6 cover it.",
+      "self_reply": "Source, TRAI, Telecom Commercial Communications Customer Preference (Third Amendment) Regulations, 2026 (05 of 2026), dated 18 Sep 2026: https://www.trai.gov.in/sites/default/files/2026-09/Regulation_18092026.pdf"
+    },
+    {
+      "id": "IG-10",
+      "channel": "Instagram",
+      "format": "Carousel, 5 slides (feed post 2 of 2)",
+      "date": "2026-12-23",
+      "day": "Wed 23 Dec",
+      "time": "18:30 IST",
+      "copy": "In gifting and sale weeks, couriers are busy and customers are out. A first delivery attempt gets missed, and the order quietly starts its way back to you.\n\nThe fix is one message, sent the same day, with three simple choices: tomorrow, another time, or a new address. Then the answer has to reach the courier before they try again.\n\nOn WhatsApp this needs an approved utility template. Keep it to the delivery, with no offer in it. The message on slide 3 is an example: the name and wording are made up.\n\n14-day trial, no card: link in bio.",
+      "why": "This week's COD and RTO talk on X is about the gap after the first failed attempt. IG-1 (Week 1) covered the messages at order time and out for delivery; this covers the moment after. It's practical and visual, and slide 2 makes the gap obvious. Competitors sell AI calling for this; we give away the one message.",
+      "hashtags": [
+        "#D2CIndia",
+        "#ecommerceIndia",
+        "#RTO",
+        "#WhatsAppAPI"
+      ],
+      "assets": [
+        {
+          "src": "assets/IG-10_slide-1_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-10_slide-1_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "After attempt one: The parcel didn't come back on the last day. It started coming back after attempt one. An example COD parcel timeline: shipped, done. Out for delivery, done. Attempt 1, customer not reached, highlighted with 'Start here': the courier knows today. Attempt 2, not yet. Back to you (RTO), where the store usually finds out.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-10_slide-2_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-10_slide-2_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "The gap: The courier misses the customer. Often the store only hears about it when the parcel is already on its way back. Example: the courier logs 'Attempt 1: customer not available' on Monday at 2:14 PM. Then no message to the customer and no word to the store. The store sees 'Return started (RTO)' on Thursday at 11:30 AM. Three days in between. That's the window.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-10_slide-3_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-10_slide-3_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "The message: Message the customer the same day. On WhatsApp, this is an approved utility template. Example chat from Example Store: Hi Priya, the courier couldn't deliver your order today. Reply 1 to try tomorrow, 2 to pick a time, 3 to change the address. Priya replies 1. The store answers: Thanks, Priya. The courier will try again tomorrow. Notes: when, the same day. What, three simple choices. Keep out, any offer.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-10_slide-4_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-10_slide-4_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Close the loop: Pass the answer to the courier before the next attempt. A reply nobody reads is the same as no reply. Example flow: customer replies, Priya: 1, try tomorrow. Your team reads it the same day, in one shared inbox. Courier: reattempt tomorrow, updated before the next run.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-10_slide-5_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-10_slide-5_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Keep this: One message after attempt one. Before attempt two. 1, the courier misses a delivery: attempt one fails. 2, message the customer that day: tomorrow, another time, or a new address. 3, pass the answer to the courier, before attempt two. WhatsApp, RCS and SMS on one platform. 14-day trial, no card. Link in bio. Official WhatsApp Business API provider.",
+          "sticker": null
+        }
+      ],
+      "note": "Every store, name, chat and timing on the slides is labelled Example ('Three days in between' is the example's timing, not a statistic). No third-party RTO figures are quoted. · Slide 4 names the shared inbox (a Celetel feature listed on celetel.com and used in Week 1 LI-1). The point stands with any inbox. · Link in bio: https://www.celetel.com/pricing?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig10 · NEW. Replaces IG-2 (COD confirmation flow), which would repeat IG-1."
+    },
+    {
+      "id": "LI-6",
+      "channel": "LinkedIn (Lalit personal)",
+      "format": "Text only, posted by Lalit Upadhyay from his personal LinkedIn profile",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "09:30 IST",
+      "copy": "An OTP is the smallest message a company sends and one of the most expensive to lose. If it doesn't arrive, the login fails, the sign-in stalls, and the customer calls support.\n\nAfter years around telecom, I think of an OTP as a route, not a message:\n\n1. First path: the channel the customer already uses, often WhatsApp.\n2. Second path: DLT-compliant SMS, if the first doesn't get through.\n3. Third path, where it makes sense: a voice call that reads the code aloud.\n4. Delivery reports for every send, so you can see what happened.\n\nNone of this is exotic. It just has to be built in before the incident, not after.\n\nIf you run authentication or alerts for a bank, a lender, a hospital group, a logistics network or a SaaS product, draw your OTP route on one page this week. The gaps show up fast.",
+      "why": "The founder's point of view for enterprise buyers in BFSI, healthcare, logistics and SaaS. It's the only post this week that explains why Celetel bundles channels, and it does it without a scale claim. Founder posts are the strongest pattern in the category (Gallabox's co-founder posts drew several times the page's reactions), and Lalit agreed on 15 Dec to post from his own profile. It ends on a one-page exercise, not a question.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Goes on LALIT'S PERSONAL LINKEDIN, not the company page. Lalit agreed on 15 Dec to post from his personal profile, but this text still needs his OK, and he posts it himself. Then Ayesha's approval in Celetel X Social, as usual. · Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Lalit to confirm or remove 'After years around telecom'. Only he can confirm biographical lines. · Ayesha to confirm the voice-call OTP (path 3) is live today. The wording 'if the first doesn't get through' doesn't promise an automatic WhatsApp-to-SMS switch. · Zero-audience rule: the closing question ('which path would you add first?') is now a statement with an action. The sign-off 'Lalit Upadhyay, Founder, Celetel' is dropped, because the post sits under his name on his own profile. · If Lalit posts it, the company page has 3 posts this week (LI-15, LI-5, LI-7). If the fallback runs on the company page instead, it's 4, as the master plan sets for Week 2. · Kept from master Week 2 (moved from Thu 17 Dec)."
+    },
+    {
+      "id": "X-31",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "10:30 IST",
+      "copy": "Gift orders this week: the person who paid isn't the person at the door.\n\nPut the receiver's number on the shipping label for the courier.\n\nKeep your WhatsApp updates going to the buyer. They opted in. The receiver didn't.",
+      "why": "A seasonal, practical note for Christmas Eve. It also teaches opt-in (you can't message someone on WhatsApp who never opted in) without lecturing. It stands alone and suits gifting stores.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-12 (COD rule), which repeated IG-1."
+    },
+    {
+      "id": "FB-7",
+      "channel": "Facebook",
+      "format": "Text with link preview",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "18:30 IST",
+      "copy": "A parcel that comes back costs you twice: once to send it, and once to get it back. It often starts with one missed doorstep.\n\nIf you run a small online store, try one habit through the gifting and sale weeks. When the courier reports a failed attempt, message the customer the same day. Give three choices: tomorrow, another time, or a new address. Then pass the answer to the courier before they try again.\n\nIt's a small habit, and it doesn't need a chatbot.\n\nIf you'd like to send that message on WhatsApp, with SMS on the same platform, Celetel has a 14-day trial with no card:\nhttps://www.celetel.com/?utm_source=facebook&utm_medium=social&utm_campaign=launch_w2&utm_content=fb7",
+      "why": "Facebook's audience is owner-operators, and the cost of a return suits a plain-text Page post. It's the same moment as IG-10, but a different angle (the cost, and one habit) in different words. The master plan allows that for a second channel. With 1 view on FB-1, this is upkeep, not a growth bet.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Zero-audience rule: 'Ask one question: tomorrow, another time, or a new address?' is now 'Give three choices: tomorrow, another time, or a new address.' (no question mark in our copy). · Facebook's only post this week. NEW. Replaces FB-2 (a repeat of IG-1) and FB-3 (pricing, held)."
+    },
+    {
+      "id": "X-32",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-25",
+      "day": "Fri 25 Dec",
+      "time": "10:30 IST",
+      "copy": "Lalit Upadhyay, founder of Celetel:\n\n\"Merry Christmas to every support team on shift today.\n\nCustomers won't remember the template. They'll remember that someone replied on a holiday.\"",
+      "why": "A human festive post about the reader's job, not a generic greeting. It's the only post on Christmas Day: no LinkedIn, Instagram or Facebook.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · FOUNDER VOICE: needs Lalit's OK before it goes anywhere, then Ayesha's approval. Fallback: the same lines, unattributed (fallback_copy). · NEW. Replaces X-13 (GST question, pricing-adjacent and on hold). Master X-19 (Christmas, 'every COD customer pick up on the first try') is retired: its date now falls in Week 2 and its idea overlaps IG-10."
+    }
+  ]
+}

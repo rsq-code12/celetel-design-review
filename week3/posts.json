@@ -1,0 +1,370 @@
+{
+  "title": "Celetel social, Week 3",
+  "week": "Sat 26 Dec 2026 – Fri 1 Jan 2027, IST",
+  "posts": [
+    {
+      "id": "X-20",
+      "channel": "X (@celetelhq)",
+      "format": "Image post",
+      "date": "2026-12-26",
+      "day": "Sat 26 Dec",
+      "time": "10:30 IST",
+      "copy": "Looks like a messaging problem. Usually isn’t:\n\n– templates written like ads\n– addresses nobody checks at checkout\n– a CRM that doesn’t know the customer already replied\n– a sale planned the night before\n\nSoftware sends the message. It can’t fix the process behind it.",
+      "why": "Process, not product. Every rival on X is selling AI that fixes everything; a messaging company saying software can’t fix a bad process is the reverse-psychology line, and it gives an ops or CX lead four things to check on Monday. It stands alone: no question, no link, and the card repeats the list as \"looks like → usually is\" so it reads as a screenshot.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/X-20_1600x900.webp",
+          "thumb": "assets/thumbs/X-20_1600x900.webp",
+          "w": 1600,
+          "h": 900,
+          "alt": "Looks like a messaging problem. Usually isn’t. Process, not product. Four rows, what it looks like and what it usually is: customers ignore our updates, usually templates written like ads; too many failed deliveries, usually addresses nobody checks at checkout; reminders keep going after they reply, usually a CRM that doesn’t know they replied; the sale message flopped, usually a sale planned the night before. Software sends the message. It can’t fix the process behind it.",
+          "sticker": null
+        }
+      ],
+      "note": "Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Master X-20, reworded for zero audience and to avoid repeats: \"no opt-in, ever\" (Week 2 IG-9), \"three tools\" (LI-11 this week) and \"nobody owns replies after 7 PM\" are out; addresses, CRM and sale-planning are in. · Image optional; text works alone on X. The card’s four rows use the same causes as the post."
+    },
+    {
+      "id": "IG-6",
+      "channel": "Instagram",
+      "format": "Single image, quote card (feed post 1 of 2)",
+      "date": "2026-12-26",
+      "day": "Sat 26 Dec",
+      "time": "18:30 IST",
+      "copy": "A note from Lalit Upadhyay, founder of Celetel:\n\n“A five-person store sends the same kind of messages a bank does: a login code, a confirmation, an update the customer is waiting for. It should get the same channels.”\n\nThat’s why WhatsApp, RCS and SMS are on every Celetel plan, not kept for the biggest one. The store and the bank on the card are examples.\n\n14-day trial, no card: link in bio.",
+      "why": "Instagram is where store owners scroll, and Week 2 was light on founder posts (2 of 15). This gives the grid a human face with one opinion a small store can agree with: its messages are as important as a bank’s. The proof is a fact checked on the live pricing page (\"Available channels in every plan: WhatsApp Business API · SMS · RCS\"), not a number.",
+      "hashtags": [
+        "#D2CIndia",
+        "#WhatsAppAPI",
+        "#BuiltInIndia"
+      ],
+      "assets": [
+        {
+          "src": "assets/IG-6_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-6_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Quote card. A note from Lalit: A five-person store sends the same kind of messages a bank does. It should get the same channels. Two example cards side by side, joined by an equals sign: Example Store, five people, sends a login code, an order confirmation and a delivery update; Example Bank, a large team, sends a login code, a payment confirmation and an account alert. Both show WhatsApp, RCS and SMS. Every Celetel plan: WhatsApp, RCS and SMS. Lalit Upadhyay, Founder, Celetel, Noida.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-6_fallback-company-voice_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-6_fallback-company-voice_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Company version, no quote: A five-person store sends the same kind of messages a bank does. So every plan gets the same channels. The same two example cards. Every Celetel plan: WhatsApp, RCS and SMS. The Celetel team.",
+          "sticker": null
+        }
+      ],
+      "note": "NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Master IG-6 kept as a slot with a new quote: the master line (\"We started Celetel in Noida to make the message that matters get through…\") repeats Week 1 LI-2’s \"why I started Celetel\", and the master used it again in FB-6. · Fallback if Lalit hasn’t said yes by Fri 25 Dec: post IG-6_fallback-company-voice_1080x1350.png (same card, no quote marks, signed \"The Celetel team\") with the caption’s first two lines rewritten without the quote. · \"Noida\" under Lalit’s name: Ayesha to approve \"built in Noida\" as public (open since Week 1). · Every example on the card is labelled (Example Store, Example Bank). No customer or bank names. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Instagram account: the metrics log shows @celetel.official. Confirm before posting."
+    },
+    {
+      "id": "X-21",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-27",
+      "day": "Sun 27 Dec",
+      "time": "10:30 IST",
+      "copy": "Lalit Upadhyay, founder of Celetel:\n\n“This account isn’t for growth hacks. It’s for the people who run operations and own the customer inbox, and want the important message to get through.”",
+      "why": "Identity-based self-selection with a name behind it. On an account with no followers yet, saying who it is for (and who it isn’t for) tells the first people who find it what they will get, and quietly filters for ops and CX buyers. It counters the \"#1 AI-native\" hype tone of rival bios without naming anyone, and it stands alone: no question, no link, nothing to reply to.",
+      "hashtags": [],
+      "assets": [],
+      "note": "NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Fallback if Lalit hasn’t said yes by Sat 26 Dec (company voice, no quote, no name): \"This account isn’t for growth hacks. It’s for the people who run operations and own the customer inbox, and want the important message to get through.\" (150/280 weighted). · Master X-21 (\"Who this account is for\"), restored. It replaces the round-1 \"price ends on 31 December\" post, pulled under Ayesha’s hold on payment and pricing posts. · Edited from master: \"run operations, read invoices and own the customer inbox\" → \"run operations and own the customer inbox\" (no billing or invoice mention while the hold is on). · Overlap for Ayesha to OK: Week 1 X-1 (pinned) says what this account posts, and X-26 (Fri 1 Jan) is the account’s 2027 promise. This one says who it is for, so the three should read as a set, not a repeat."
+    },
+    {
+      "id": "LI-8",
+      "channel": "LinkedIn company page",
+      "format": "Single image 1200x1500",
+      "date": "2026-12-28",
+      "day": "Mon 28 Dec",
+      "time": "09:30 IST",
+      "copy": "In most companies, three teams send messages to the same customer.\n\nMarketing sends campaigns.\nCustomer experience sends updates and answers replies.\nProduct and engineering send OTPs and alerts.\n\nEach team usually picks its own tool. The customer sees one company.\n\nFour things worth settling before January plans are locked:\n\n1. Who owns opt-in, across all three teams.\n2. Who sees a customer’s reply, whichever team sent the message.\n3. Which channel is the backup when WhatsApp doesn’t get through.\n4. Whether all three teams read one report, or three.\n\nWe don’t have a magic answer. We built Celetel around one inbox, one set of analytics and one API so those answers have a single place to live. But they’re worth settling whatever you use.",
+      "why": "A framework the reader can use on Monday. It speaks to the three buyers in the brand guidelines (marketing, CX, product) at once, and shows we think about ownership, not just features: rivals pitch features team by team, this starts from who owns what. It sells nothing, so it suits a page with no audience yet, and the card (three teams, one customer, four things to settle) is something an ops lead forwards to the other two teams.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/LI-8_1200x1500.webp",
+          "thumb": "assets/thumbs/LI-8_1200x1500.webp",
+          "w": 1200,
+          "h": 1500,
+          "alt": "Three teams. One customer. Marketing, customer experience and product all message the same person, each with its own tool. Left: three cards, Marketing sends campaigns, Customer experience sends updates and replies, Product and engineering send OTPs and alerts, each with its own tool. An arrow points to a card for the customer, who sees one company, with three example messages from the same business: New-year sale starts today; Your order has shipped; Your login code is 482193. Below: four things to settle before January. 1, who owns opt-in, across all three teams. 2, who sees a reply, whichever team sent the message. 3, which channel is the backup when WhatsApp doesn’t get through. 4, one report all three teams read, not three. Footer: WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider.",
+          "sticker": null
+        }
+      ],
+      "note": "Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Master LI-8 (\"Who owns the customer conversation?\", master Mon 21 Dec), moved to Mon 28 Dec. It replaces LI-11 (\"Three vendors, three invoices\"), pulled under Ayesha’s hold on payment, billing, invoice, fee and pricing posts. · Edited from master: the four questions are written as statements (standing rule: no questions while we have no audience); \"before the January budget\" → \"before January plans are locked\"; \"so those questions have a single place to live\" → \"answers\". No link, no trial line, no prices: zero payment, billing, invoice or pricing mentions. · Master LI-8 was text-only. The 1200x1500 card is new; its three example messages are labelled Example. No names or logos. · Overlap for Ayesha to OK: Week 2’s X-14 poll (Sun 20 Dec) asked who owns customer messaging. LI-8 goes further (three teams, four things to settle) on another channel. Week 4’s IG-8 (\"Three teams, one platform\") uses the same three teams, so it should take a different angle or move later."
+    },
+    {
+      "id": "X-18",
+      "channel": "X (@celetelhq)",
+      "format": "Image post",
+      "date": "2026-12-28",
+      "day": "Mon 28 Dec",
+      "time": "10:30 IST",
+      "copy": "Most “where is my order” chats are replies to an update that was never sent.\n\nShipped. Out for delivery. Delivered. Send each one before the customer has to ask.\n\nEvery update you skip comes back as a chat someone has to answer.",
+      "why": "Replaces the master’s crowd question (\"What’s the worst business message you got this year?\"), which needs an audience to answer it. This is a standalone insight a store owner can act on today: the update you skip turns into work for your support team. It teaches without selling, and the card shows the mechanism at a glance.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/X-18_1600x900.webp",
+          "thumb": "assets/thumbs/X-18_1600x900.webp",
+          "w": 1600,
+          "h": 900,
+          "alt": "Most “where is my order” chats answer a missing update. Send each update before the customer has to ask. An example order timeline, order #1043: order placed, update sent; shipped, no update, and an example customer chat, Hi, still waiting for my order, a chat someone has to answer; out for delivery, no update, and a second chat, Please share an update on my order; delivered, update sent. Note: example order and messages, made up.",
+          "sticker": null
+        }
+      ],
+      "note": "Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Replacement: master X-18 was a question and reply-bait at zero audience (standing rule 2). Moved from Thu 24 Dec (master) to Mon 28 Dec. · The two customer messages on the card are labelled Example and written as statements, so no question mark appears anywhere. · Not a repeat: Week 1 IG-1 covered COD confirmation messages and IG-S1 rewrote one update; Week 2 IG-10 covered the failed first attempt. This is about update gaps creating inbound chats."
+    },
+    {
+      "id": "IG-S6",
+      "channel": "Instagram Stories",
+      "format": "Story set, 3 frames (link sticker on frame 3), saved to the \"Rewrites\" highlight",
+      "date": "2026-12-28",
+      "day": "Mon 28 Dec",
+      "time": "18:30 IST",
+      "copy": "Frame 1: Before. \"HURRY!!! Your cart is waiting!!! Complete your purchase NOW before it’s GONE!!! Use code NY50\" (Example) Notes: 1 shouting, 2 no item named, 3 a deadline that isn’t real.\nFrame 2: After. \"Hi Priya, the cotton kurta (size M) is still in your cart. It’s here if you want it: [link]\" (Example) Notes: 1 the item, by name, 2 no fake deadline, 3 one link.\nFrame 3: Three rules for a cart reminder: name the item, not the cart; no deadline you don’t mean; send it only to people who opted in to offers. WhatsApp, RCS and SMS on one platform.  [Link sticker on the green stage]",
+      "why": "New-year sales start this week, and cart reminders are the D2C message most often written in a panic. A before/after rewrite is the format that works on a zero-audience account because it lives on in the \"Rewrites\" highlight next to Week 1’s IG-S1. Frame 3 adds the rule that keeps stores out of trouble: a cart reminder is a marketing message, so it goes only to people who opted in to offers.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/IG-S6_frame-1_1080x1920.webp",
+          "thumb": "assets/thumbs/IG-S6_frame-1_1080x1920.webp",
+          "w": 1080,
+          "h": 1920,
+          "alt": "Rewrite, cart reminder. Before: loud, vague, and in a hurry it doesn’t mean. Example WhatsApp message from Example Store: HURRY!!! Your cart is waiting!!! Complete your purchase NOW before it’s GONE!!! Use code NY50. Notes: 1, shouting; 2, no item named; 3, a deadline that isn’t real.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-S6_frame-2_1080x1920.webp",
+          "thumb": "assets/thumbs/IG-S6_frame-2_1080x1920.webp",
+          "w": 1080,
+          "h": 1920,
+          "alt": "Rewrite, cart reminder. After: same reminder, said like a shop assistant. Example WhatsApp message: Hi Priya, the cotton kurta (size M) is still in your cart. It’s here if you want it, with a link. Notes: 1, the item, by name; 2, no fake deadline; 3, one link.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-S6_frame-3_1080x1920.webp",
+          "thumb": "assets/thumbs/IG-S6_frame-3_1080x1920.webp",
+          "w": 1080,
+          "h": 1920,
+          "alt": "Keep this. Three rules for a cart reminder: 1, name the item, not the cart; 2, no deadline you don’t mean; 3, send it only to people who opted in to offers. WhatsApp, RCS and SMS on one platform.",
+          "sticker": "celetel.com"
+        }
+      ],
+      "note": "Both messages are labelled Example on screen. The product, name and code NY50 are made up. · Add the link sticker in the Instagram app, centred on the empty light-green stage in frame 3 (about 72% down, well above the bottom 350 px caption and reply zone). No poll, quiz or question sticker. · Save all three frames to the existing \"Rewrites\" highlight. · Not a repeat: IG-S1 rewrote an order update (name first, one fact, one next step); this rewrites a cart reminder with its own three rules. Week 2 IG-9 covered how to collect opt-in; frame 3 only says who a cart reminder may go to. · Instagram account: the metrics log shows @celetel.official. Confirm before posting.",
+      "link_sticker": "https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w3&utm_content=igs6"
+    },
+    {
+      "id": "LI-10",
+      "channel": "LinkedIn company page",
+      "format": "Single image 1200x1500",
+      "date": "2026-12-29",
+      "day": "Tue 29 Dec",
+      "time": "09:30 IST",
+      "copy": "We sell RCS. Here’s an honest view of it anyway.\n\nRCS is good for:\n— rich cards, images and buttons inside the phone’s own messages app, with nothing to install\n— a verified sender name instead of an unknown number\n— a richer second route than plain SMS, for updates and offers\n\nRCS is not:\n— a WhatsApp replacement. Your customers live on WhatsApp, and a new channel doesn’t change that.\n— on every phone. Support depends on the handset and the operator. On Celetel, when a phone can’t show RCS, the message goes as a standard SMS instead.\n— magic. A bad message in a rich card is still a bad message.\n\nWe’d use RCS as step two of a plan, not step one.\n\nBe careful with anyone who tells you RCS will replace WhatsApp in India this year.",
+      "why": "Credibility through limitation: we sell RCS and still say what it isn’t. Enterprise buyers are hearing RCS hype from the category, so an honest \"good for / not\" card is something they keep and forward. The one product fact in it (RCS falls back to SMS when a phone can’t show it) is stated on Celetel’s own pricing page.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/LI-10_1200x1500.webp",
+          "thumb": "assets/thumbs/LI-10_1200x1500.webp",
+          "w": 1200,
+          "h": 1500,
+          "alt": "RCS, honestly. We sell it. Here’s what it’s good for, and what it isn’t. An example RCS rich card from Example Store, verified sender: Your order has shipped, with Track order and View items buttons. Beside it: when a phone can’t show RCS, the same message goes as SMS, Your order has shipped. Track: link. On Celetel, the same message goes as a standard SMS. Good for: rich cards and buttons in the phone’s own messages app; a verified sender name, not an unknown number; a richer second route than plain SMS. Not: a WhatsApp replacement; on every phone, support depends on the handset and the operator; magic, a bad message in a rich card is still a bad message.",
+          "sticker": null
+        }
+      ],
+      "note": "Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Master LI-10, edited: both RCS rates (₹0.25 / ₹0.35) removed, since pricing is not cleared. The \"iPhones and older devices may get SMS\" line is generalised to \"handset and operator\". · Fallback wording verified on celetel.com/pricing, 18 Dec 2026: \"SMS Fallback · Auto-fallback when device doesn’t support RCS · Standard SMS rate\". Ayesha to confirm anyway (open since the master plan). · The rich card on the image is labelled Example (Example Store). No phone or OS logos. · Not a repeat: Week 1 IG-4 Reel mapped which message goes on which channel; this is a limits-of-RCS post. X-17 (the same idea for X) is not used this week."
+    },
+    {
+      "id": "X-23",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-29",
+      "day": "Tue 29 Dec",
+      "time": "10:30 IST",
+      "copy": "Your WhatsApp number has a quality rating, and your customers set it.\n\nEvery block and every report counts against it. A low rating can hold back how many people that number is allowed to message.\n\nGuard it the way you guard your email domain.",
+      "why": "Number quality is the topic nobody in the category posts about. It turns an abstract \"don’t spam\" into a mechanism (blocks and reports → rating → reach) and an analogy every ops and product lead already respects (the email domain). Useful whether or not anyone buys.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Re-read Meta’s \"Quality rating and messaging limits\" page the day before. Meta changed how messaging limits work in 2025–26, so the post only says a low rating \"can hold back\" reach, not that limits drop. · Master X-23, reworded: \"Treat opt-ins the way you treat ad spend\" is out (Week 2 IG-9 covered opt-in). LI-12, the LinkedIn version of this idea, is left for Week 4 or later so the idea runs once."
+    },
+    {
+      "id": "IG-7",
+      "channel": "Instagram",
+      "format": "Carousel, 5 slides (feed post 2 of 2)",
+      "date": "2026-12-29",
+      "day": "Tue 29 Dec",
+      "time": "18:30 IST",
+      "copy": "New year, one messaging goal: make one flow work every day.\n\nPick the one where your store loses the most: COD orders nobody confirmed, “where is my order” chats, or parcels that come back. Write that one message plainly. Then give one person ten minutes every Monday to check what happened.\n\nWhen it works every day for a month, add the next one. Skip the 40-branch chatbot for now.\n\nThe messages on the slides are examples.\n\nCeletel puts WhatsApp, RCS and SMS on one platform. 14-day trial, no card: link in bio.",
+      "why": "Fresh-start effect: the week before January is when store owners make lists. This tells them to cross most of the list off, which is the opposite of what a vendor usually says, and gives a four-step routine they can save. Slide 2 stands alone if the carousel resurfaces there. The caption gives the whole method, no \"swipe to find out\".",
+      "hashtags": [
+        "#D2CIndia",
+        "#WhatsAppAPI",
+        "#ecommerceindia"
+      ],
+      "assets": [
+        {
+          "src": "assets/IG-7_slide-1_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-7_slide-1_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "New year. One flow. January, for store owners. The only messaging goal your store needs this month. An example January list: a chatbot for every question, an offer broadcast every day and a new tool for every channel are crossed out; one message that works every day is ticked.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-7_slide-2_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-7_slide-2_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Step 1. Pick the one where orders leak. Three options: 1, COD orders nobody confirmed, the parcel ships before anyone said yes; 2, where is my order chats, each one answers an update you didn’t send; 3, parcels that come back, often after one missed doorstep. Pick one. Not all three.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-7_slide-3_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-7_slide-3_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Step 2. Write that one message plainly. A shipping update, for example. Example WhatsApp chat from Example Store: Hi Priya, your order #1043 has shipped. It should reach you by Friday. Track it here, with a link. The customer replies: Thanks. Someone will be home on Friday. Callouts: 1, the order number, nobody has to ask which one; 2, a day, not soon, Friday is a fact, soon isn’t; 3, one link, one thing to tap, nothing else.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-7_slide-4_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-7_slide-4_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Step 3. Check it every Monday. Ten minutes, one person, the same four lines. Monday check, 10 minutes: how many went out; how many got a reply or a click; which ones failed, and why; one thing to fix this week. Owner: one named person.",
+          "sticker": null
+        },
+        {
+          "src": "assets/IG-7_slide-5_1080x1350.webp",
+          "thumb": "assets/thumbs/IG-7_slide-5_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Step 4. Works every day for a month. Then add the next. January, COD confirmation; February, shipping updates; March, faster replies. Skip the 40-branch chatbot for now. WhatsApp, RCS and SMS on one platform. 14-day trial, no card. Link in bio.",
+          "sticker": null
+        }
+      ],
+      "note": "Master IG-7 (A16), store version. The enterprise version of the same plan runs as LI-13 on Wed 30 Dec with different slides (four industries). X-24, a third version, is not used. · Not a repeat of Week 1 FB-4 (\"test a vendor on one real flow\"): this is about rollout order after you’ve chosen a tool, not about choosing one. · Every message on slide 3 is labelled Example (Example Store, order #1043, Priya). Slide 1’s list is labelled Example. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Instagram account: the metrics log shows @celetel.official. Confirm before posting."
+    },
+    {
+      "id": "LI-13",
+      "channel": "LinkedIn company page",
+      "format": "Document (PDF carousel), 5 pages 1080x1350",
+      "date": "2026-12-30",
+      "day": "Wed 30 Dec",
+      "time": "09:30 IST",
+      "copy": "If your 2027 plan says “do more on WhatsApp”, here’s an unfashionable suggestion: do one thing first.\n\nPick one flow. Make it work every day for a month. Then add the next.\n\nWhich flow first depends on where you lose the most:\n— a store: COD orders nobody confirmed\n— a clinic or hospital group: missed appointments\n— a logistics team: failed first deliveries\n— a lender: missed EMI dates\n\nA first flow is working when three things are true:\n1. Every message ends in a clear outcome: confirmed, rescheduled, or no reply.\n2. It’s a plain utility message, with no offer squeezed in.\n3. One named owner reads the results every week.\n\nWhat we’d skip in January: a chatbot with 40 branches, “AI agents” before you’ve written one clean template, and anything with a three-month rollout plan.\n\nThe five pages below are the plan, one step a page.\n\nIf you want to try that first flow on Celetel, the trial is 14 days with no card. Bring a small set of real cases, not a demo.\n\nhttps://www.celetel.com/?utm_source=linkedin&utm_medium=social&utm_campaign=launch_w3&utm_content=li13",
+      "why": "The week’s saveable asset, and the only document this week (documents are the strongest page format on LinkedIn). It counters the AI-agent launch wave with a do-less plan for ops and CX leads across four industries, and it is useful whether or not they ever try Celetel. The trial CTA appears once, at the end, in the week January budgets open.",
+      "hashtags": [],
+      "assets": [
+        {
+          "src": "assets/LI-13_page-1_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-13_page-1_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Page 1 of 5. A January plan for WhatsApp. One flow. Not ten. Make one flow work every day for a month. Then add the next. A cloud of crossed-out projects (festive broadcast, cart recovery, feedback survey, upsell series, loyalty points, 40-branch chatbot) around one ticked pill: one flow that works every day.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-13_page-2_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-13_page-2_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Page 2 of 5. Step 1, pick. Start where you lose the most. Your first flow fixes your most expensive leak. Store: COD confirmation, fixes orders nobody confirmed. Clinic or hospital: appointment reminders, fixes missed appointments. Logistics: delivery slots and ETAs, fixes failed first deliveries. Lender: EMI reminders, fixes missed EMI dates.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-13_page-3_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-13_page-3_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Page 3 of 5. Step 2, make it work. It works when three things are true. 1, every message ends in a clear outcome: confirmed, rescheduled, no reply. 2, a plain utility message; example: Hi Rahul, your appointment is tomorrow at 10:30 AM. Reply 1 to confirm or 2 to reschedule. 3, one owner reads the results: one named person, every Monday, 10 minutes.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-13_page-4_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-13_page-4_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Page 4 of 5. Step 3, then add the next. Add the next flow once the first one holds. January: your first flow, the one from step 1. February: order or shipping updates, plain updates with no offer inside. March: replies to customers who message first, answered inside the 24-hour window.",
+          "sticker": null
+        },
+        {
+          "src": "assets/LI-13_page-5_1080x1350.webp",
+          "thumb": "assets/thumbs/LI-13_page-5_1080x1350.webp",
+          "w": 1080,
+          "h": 1350,
+          "alt": "Page 5 of 5. What we’d skip in January. Skip the 40-branch chatbot. And these two, until the first flow works every day: AI agents before one clean template; anything with a three-month rollout plan. Try your first flow on Celetel. 14-day trial, no card. celetel.com. Official WhatsApp Business API provider.",
+          "sticker": null
+        }
+      ],
+      "note": "Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Upload LI-13_one-flow-not-ten_document.pdf as a LinkedIn document. Document title: \"One flow, not ten: a January plan for WhatsApp\". The five PNG pages are the same pages, in order 1–5. · Master LI-13, edited: \"sits at the lower utility rate\" → \"a plain utility message\" (no rate claims while pricing is on hold); \"answering inbound chats inside the 24-hour window\" stays without the word \"free\". · The appointment message on page 3 is labelled Example. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Link now goes to the homepage (https://www.celetel.com/), not /pricing, while Ayesha has payment and pricing content on hold (18 Dec). UTM parameters unchanged. The homepage still carried unapproved figures and badges on 18 Dec (website edits list, Priority 1): Ayesha to confirm those edits are live before this goes out. · Page 5 now prints \"celetel.com\" (was \"celetel.com/pricing\"); page 5 PNG and the PDF were re-rendered. · Not a repeat of Week 1 FB-4 (test a vendor on one flow): this is the rollout order after choosing."
+    },
+    {
+      "id": "X-34",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-30",
+      "day": "Wed 30 Dec",
+      "time": "10:30 IST",
+      "copy": "Test every WhatsApp template with the name field left empty.\n\n“Hi ,” is how a customer finds out they’re a row in a spreadsheet.\n\nGive every variable a default. “Hi there” beats “Hi null”.",
+      "why": "A concrete, testable fix that product and ops teams screenshot: template variables fail quietly and make a brand look careless. It’s the kind of plain mechanism no AI-agent launch post covers, and it reads well on an account with no followers because it needs no reply.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · ID is X-34 (was X-33 in round 1) so it doesn’t collide with Week 2’s X-33 (Sun 20 Dec) in the shared Google Sheet. · New post. It fills Wed 30 Dec because the master X-24 (\"January goal\") would be the third version of the one-flow idea this week (IG-7, LI-13). · Not a repeat: Week 1 X-7 was SMS encoding and X-4 was template approval timing; this is about variables and default values."
+    },
+    {
+      "id": "FB-6",
+      "channel": "Facebook",
+      "format": "Text with link preview",
+      "date": "2026-12-30",
+      "day": "Wed 30 Dec",
+      "time": "18:30 IST",
+      "copy": "A year-end note from Lalit Upadhyay, founder of Celetel:\n\n“If you run a small business, here’s one thing worth doing before January: write your messaging rules down, on one page.\n\nWho is allowed to send messages from your business number.\nWhich messages go out on their own: order updates, reminders, receipts.\nWhat you will never send, however slow the month gets.\nWho reads the replies, and by when.\n\nIt takes twenty minutes. It saves you from the day a new hire sends an offer to every customer you have.\n\nThank you for reading along this December. If you’d like WhatsApp, RCS and SMS on one platform, you can try Celetel for 14 days with no card.”\n\nhttps://www.celetel.com/?utm_source=facebook&utm_medium=social&utm_campaign=launch_w3&utm_content=fb6",
+      "why": "Facebook’s audience is owner-operators, and the Page is still near empty, so this is upkeep, not a growth bet. A year-end note with a name on it reads as real, and the one-page rulebook is advice a shop owner can do between Christmas and New Year with nothing to buy. The trial line comes once, at the end.",
+      "hashtags": [],
+      "assets": [],
+      "note": "NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Fallback if Lalit hasn’t said yes by Tue 29 Dec: the same note without the quote marks and the first line, signed \"The Celetel team\". · Master FB-6, new content: the master text reused IG-6’s Lalit line and the \"three tools, three invoices\" idea from LI-11. · Not a repeat: Week 2 IG-9 covered collecting opt-in, and X-11 listed what not to send. This is a one-page house policy for the business number. X-23 (Tue) covers the number’s quality rating; this covers who may use it. · Facebook’s only post this week (1–2 allowed). The Page had 0 followers on 12 Dec, so a second post would add little. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Link now goes to the homepage (https://www.celetel.com/), not /pricing, while Ayesha has payment and pricing content on hold (18 Dec). UTM parameters unchanged. The homepage still carried unapproved figures and badges on 18 Dec (website edits list, Priority 1): Ayesha to confirm those edits are live before this goes out."
+    },
+    {
+      "id": "Lalit-3",
+      "channel": "LinkedIn (Lalit personal)",
+      "format": "Text only, posted by Lalit from his own profile",
+      "date": "2026-12-31",
+      "day": "Thu 31 Dec",
+      "time": "09:30 IST",
+      "copy": "In January a lot of messaging contracts get signed or renewed. Before yours, here’s something I’d want every buyer to hear from a vendor, including us.\n\nNobody can promise that every message will arrive.\n\nA phone can be switched off. A number can stop using WhatsApp. A network can have a bad hour. A vendor who promises every message will land is promising something they don’t control.\n\nWhat a vendor can promise is narrower, and more useful:\n— a second route for the messages that matter, so an OTP isn’t stuck with one channel\n— a delivery report for every send, so you can see what happened instead of guessing\n— a straight answer about what their platform doesn’t do\n\nThat’s the standard I’d hold any messaging vendor to in 2027. It’s the one we’re holding ourselves to at Celetel: WhatsApp, RCS and SMS on one platform, as an official WhatsApp Business API provider.\n\nIf you’d like to see how that works in practice, the trial is 14 days and needs no card. Or message me here.\n\nhttps://www.celetel.com/?utm_source=linkedin&utm_medium=social&utm_campaign=launch_w3&utm_content=lalit3",
+      "why": "Founder voice reaches 2–9x further than a company page in this category, and Lalit agreed on 15 Dec to post from his own profile. The strongest thing a founder can say before contract season is what he won’t promise. It builds trust with enterprise buyers through candour, it’s consistent with our claim rules (no delivery guarantees), and it ends on two low-pressure next steps.",
+      "hashtags": [],
+      "assets": [],
+      "note": "NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Slot 09:30 IST. Kriti posts on Instagram/LinkedIn between 11:00 AM and 1:00 PM IST, so 09:30 IST stays outside her window — Ranjeet to confirm. · Lalit posts it himself. The company page can re-share it with one line of its own; never a bare repost. · Master Lalit-3 (\"a soft invitation\") kept as the slot, moved from Tue 29 to Thu 31 Dec, with a new core idea. The master mentioned Voice and implied automatic fallback (\"lands on the backup channel\"); both are out. · LI-14 (\"Four weeks in\", company page, Thu 31 Dec) is not used. It ends on \"What should we write about in January… Comment with yours\" (a question and engagement ask), and its recap bullets aren’t all true yet. · \"Or message me here\": Lalit to confirm he wants DMs. · No plan prices and no per-message rates (pricing not cleared by Ayesha). The only offer line is \"14-day trial, no card\", re-read on celetel.com/pricing on 18 Dec 2026. · Link now goes to the homepage (https://www.celetel.com/), not /pricing, while Ayesha has payment and pricing content on hold (18 Dec). UTM parameters unchanged. The homepage still carried unapproved figures and badges on 18 Dec (website edits list, Priority 1): Ayesha to confirm those edits are live before this goes out."
+    },
+    {
+      "id": "X-25",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2026-12-31",
+      "day": "Thu 31 Dec",
+      "time": "10:30 IST",
+      "copy": "2026 in one line:\n\nEveryone wanted AI agents.\n\nMost teams still needed the OTP and the order update to arrive on time.",
+      "why": "A shareable, contrarian year-end summary that positions reliability over hype without naming anyone. On the one day everyone posts a recap, this one fits in a glance and says what the account stands for.",
+      "hashtags": [],
+      "assets": [],
+      "note": "Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Master X-25, unchanged. Not a delivery promise: it says what teams needed, not what Celetel guarantees."
+    },
+    {
+      "id": "X-26",
+      "channel": "X (@celetelhq)",
+      "format": "Text only",
+      "date": "2027-01-01",
+      "day": "Fri 1 Jan",
+      "time": "10:30 IST",
+      "copy": "Happy New Year from Celetel.\n\nLalit Upadhyay, founder: “At school we were told to show our working, not just the answer. That’s this account’s plan for 2027: every rate with its source, every example labelled, our own limits said out loud.”",
+      "why": "A New Year post that is a commitment, not a greeting. \"Show your working\" is something every Indian reader recognises from school, and it sums up the whole account (sources, labelled examples, honest limits). A public promise with a name on it is the commitment-and-consistency lever.",
+      "hashtags": [],
+      "assets": [],
+      "note": "NEEDS LALIT'S OK, then Ayesha's approval in Celetel X Social. Lalit Upadhyay agreed on 15 Dec to post from his personal LinkedIn; the words here are a draft in his voice for him to edit. · Post only from @celetelhq once it exists. x.com/celetel is an unrelated account: never tag, link or reply to it. · Fallback if Lalit hasn’t said yes by Thu 31 Dec (company voice): \"Happy New Year from Celetel. Our plan for this account in 2027: show the working. Every rate with its source, every example labelled, our own limits said out loud.\" (164/280 weighted). · Master X-26 reworked: \"prices written down, no inflated numbers\" echoed Week 1 LI-2’s closing line (\"Plain words, real rates, no inflated numbers\"). This uses a new frame (show the working). · \"At school we were told…\" is a general line, not a personal story. Lalit to confirm or edit."
+    }
+  ]
+}
