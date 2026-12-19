@@ -18,11 +18,11 @@
           "thumb": "assets/thumbs/X-8_1600x900.webp",
           "w": 1600,
           "h": 900,
-          "alt": "Same platform, different first message. None of them sells anything. Each decides whether the customer opens the next one from that number. Four example first messages: BFSI, OTPs and fraud alerts: Card ending 4417 used for ₹2,350 at Example Mart. Not you: reply BLOCK. Healthcare, appointment reminders: Dr Mehta, Tue 22 Dec, 4:30 PM. Reply 1 to confirm. Logistics, delivery slots and ETAs: Arriving tomorrow, 10 AM to 1 PM. Reply 2 to change the slot. Real estate, site-visit confirmations: Site visit confirmed: Sat 26 Dec, 11 AM, Tower B.",
+          "alt": "Same platform, different first message. None of them sells anything. Each decides whether the customer opens the next one from that number. Example: a phone's lock screen with four first messages, each joined to its industry. BFSI, OTPs and fraud alerts, by SMS: Card alert. Card ending 4417 used for ₹2,350 at Kaveri Mart. Not you: Reply BLOCK. Healthcare, appointment reminders, on WhatsApp: Mehta Clinic. Dr Mehta, Tue 22 Dec, 4:30 PM. Reply 1 to confirm. Logistics, delivery slots and ETAs, on WhatsApp: Delivery update. Arriving tomorrow, 10 AM to 1 PM. Reply 2 to change the slot. Real estate, site-visit confirmations, on WhatsApp: Site visit. Site visit confirmed: Sat 26 Dec, 11 AM, Tower B.",
           "sticker": null
         }
       ],
-      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · If X-1 hasn't gone out by Fri 18 Dec: post X-1 at 10:00 IST today and pin it, then this post at 10:30 IST (week2-drafts, 'The X gap'). Don't catch up the other unposted Week 1 X posts. · Changed from week2-drafts: the closing line 'The channel depends on the moment, not the industry' is replaced, because it restates IG-4's Week 1 line 'Pick the channel by the message, not by habit'. · Image added (1600x900). Every message on it is labelled Example. ₹2,350 is an example amount inside a fraud alert, not a price. · Industry list comes from the use cases on celetel.com (master plan X-8)."
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · If X-1 hasn't gone out by Fri 18 Dec: post X-1 at 10:00 IST today and pin it, then this post at 10:30 IST (week2-drafts, 'The X gap'). Don't catch up the other unposted Week 1 X posts. · Changed from week2-drafts: the closing line 'The channel depends on the moment, not the industry' is replaced, because it restates IG-4's Week 1 line 'Pick the channel by the message, not by habit'. · Image (1600x900): one phone's lock screen holding four example first messages (an SMS card alert and three WhatsApp messages), each joined to its industry, labelled Example. Kaveri Mart is an invented merchant name, not a real business. ₹2,350 is an example amount inside a fraud alert, not a price. · Revised 19 Dec (Ayesha): 'Example Mart' is now Kaveri Mart, an invented Indian merchant name (we don't use a real brand we have no permission to use). 'reply BLOCK' is now 'Reply BLOCK', so all four reply keywords start with a capital R. · Industry list comes from the use cases on celetel.com (master plan X-8)."
     },
     {
       "id": "IG-9",
@@ -52,7 +52,7 @@
           "thumb": "assets/thumbs/IG-9_slide-2_1080x1350.webp",
           "w": 1080,
           "h": 1350,
-          "alt": "Habit 1, ask: Ask at checkout, in plain words. Two boxes. Neither ticked for them. An example checkout for Example Store: a mobile number field and two unticked checkboxes, Send my order updates on WhatsApp, and Send me offers on WhatsApp, then a Place order button. Labels: two separate boxes, neither ticked for them.",
+          "alt": "Habit 1, ask: Ask at checkout, in plain words. Two boxes. Neither ticked for them. An example checkout on a phone, for Saanjh Home, 2 items, cash on delivery: a mobile number field with +91 98xxx xx210 and two unticked checkboxes, Send my order updates on WhatsApp, and Send me offers on WhatsApp, then a Place order button. Notes: two boxes, order updates and offers, asked separately. Default: neither ticked for them. Wording: plain words, in your own voice.",
           "sticker": null
         },
         {
@@ -60,7 +60,7 @@
           "thumb": "assets/thumbs/IG-9_slide-3_1080x1350.webp",
           "w": 1080,
           "h": 1350,
-          "alt": "Habit 2, record: Write the yes down. Phone number, date and time, and where they said it. An example opt-in record: phone +91 98xxx xx210, 19 Dec 2026 at 6:42 PM, at checkout, said yes to order updates and offers, kept in your own records. Two earlier entries: one from a form on 3 Nov, one from a chat on 14 Dec.",
+          "alt": "Habit 2, record: Write the yes down. Phone number, date and time, and where they said it. An example opt-in record: phone +91 98xxx xx210, 12 Dec 2026 at 6:42 PM, at checkout, said yes to order updates and offers, kept in your own records. Two earlier entries: one from a form on 3 Nov, one from a chat on 8 Dec.",
           "sticker": null
         },
         {
@@ -68,7 +68,7 @@
           "thumb": "assets/thumbs/IG-9_slide-4_1080x1350.webp",
           "w": 1080,
           "h": 1350,
-          "alt": "Habit 3, stop: Make stop easy. Someone replies STOP to an offer: take them off offers that day. Keep order updates going if they still want them. Example WhatsApp chat: the store sends a year-end sale offer with 'Reply STOP to stop offers'. The customer replies STOP. The store confirms: Done. No more offers from us. You'll still get updates on your orders. Status, same day: offers off, order updates on.",
+          "alt": "Habit 3, stop: Make stop easy. Someone replies STOP to an offer: take them off offers that day. Keep order updates going if they still want them. Example WhatsApp chat on a phone with Saanjh Home: the store sends a year-end sale offer with 'Reply STOP to stop offers'. The customer replies STOP. The store confirms: Done. No more offers from us. You'll still get updates on your orders. Notes: same day, offers off. Still wanted, order updates on.",
           "sticker": null
         },
         {
@@ -80,7 +80,7 @@
           "sticker": null
         }
       ],
-      "note": "Zero-audience rule (as Week 1 round 2): slide 1 in week2-drafts was a question ('did they actually say yes?'). It is now a statement: 'Before the sale message, check they actually said yes.' · Every store, phone number, chat and offer on the slides is labelled Example. Phone numbers are masked (98xxx xx210). '20% off till Sunday' on slide 4 is an example store offer, not a Celetel price. · Replaces IG-3 (plan prices, held until Ayesha clears pricing). IG-2 (COD flow) would repeat IG-1. · Instagram account is @celetel.official per the 12 Dec metrics pull; Ranjeet to confirm the bio and link-in-bio URL before posting (link: https://www.celetel.com/pricing?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig9)."
+      "note": "Zero-audience rule (as Week 1 round 2): slide 1 in week2-drafts was a question ('did they actually say yes?'). It is now a statement: 'Before the sale message, check they actually said yes.' · Every store, phone number, chat and offer on the slides is labelled Example. Saanjh Home is an invented store name. Phone numbers are masked (98xxx xx210). '20% off till Sunday' on slide 4 is an example store offer, not a Celetel price. · Revised 19 Dec (Ayesha): +91 98xxx xx210 now said yes on 12 Dec on both slide 1 and slide 3 (slide 3 said 19 Dec). On slide 3 the second earlier entry moves from 14 Dec to 8 Dec, so both earlier entries really are earlier than 12 Dec. Slides 2 and 4 are now shown on a phone (checkout and WhatsApp chat), with the store named Saanjh Home instead of 'Example Store'. · Replaces IG-3 (plan prices, held until Ayesha clears pricing). IG-2 (COD flow) would repeat IG-1. · Instagram account is @celetel.official per the 12 Dec metrics pull; Ranjeet to confirm the bio and link-in-bio URL before posting (link: https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig9)."
     },
     {
       "id": "X-33",
@@ -102,11 +102,11 @@
       "date": "2026-12-21",
       "day": "Mon 21 Dec",
       "time": "09:30 IST",
-      "copy": "Last Monday, 14 December, Meta removed general-purpose AI assistants from the WhatsApp Business API in most countries, India included. The best-known one, Instinct, now stays on WhatsApp only in Europe, Brazil and Turkey.\n\nMeta's explanation was one sentence: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"\n\nMeta's rule is aimed at general-purpose assistants. A business answering its own customers about their orders, bookings or accounts is the job the API was built for.\n\nStill, it's a good week for one piece of advice we'd give any client, ourselves included:\n\nDon't build anything that only works if one platform never changes its rules.\n\nThree things worth keeping in your own hands:\n1. Your opt-in records: who said yes, when, and where.\n2. Your customer and order data, in your own systems. The chat should be a window onto that data, not the only copy.\n3. A written copy of your approved templates and their categories, so you could rebuild them quickly if you ever had to.\n\nThat isn't a case against WhatsApp. We're an official WhatsApp Business API provider, and it's the first channel we'd suggest to most Indian businesses. It's a case for knowing which parts of your setup are yours.\n\nReported by Engadget and TechCrunch, 10 December 2026.",
+      "copy": "Last Monday, 14 December, Meta extended its ban on general-purpose AI assistants on the WhatsApp Business API to most countries, India included. The best-known one, Instinct, now stays on WhatsApp only in Europe, Brazil and Turkey.\n\nMeta's explanation was one sentence: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"\n\nMeta's rule is aimed at general-purpose assistants. A business answering its own customers about their orders, bookings or accounts is the job the API was built for.\n\nStill, it's a good week for one piece of advice we'd give any client, ourselves included:\n\nDon't build anything that only works if one platform never changes its rules.\n\nThree things worth keeping in your own hands:\n1. Your opt-in records: who said yes, when, and where.\n2. Your customer and order data, in your own systems. The chat should be a window onto that data, not the only copy.\n3. A written copy of your approved templates and their categories, so you could rebuild them quickly if you ever had to.\n\nThat isn't a case against WhatsApp. We're an official WhatsApp Business API provider, and it's the first channel we'd suggest to most Indian businesses. It's a case for knowing which parts of your setup are yours.\n\nReported by Engadget and TechCrunch, 10 December 2026.",
       "why": "The biggest WhatsApp Business API story of the week, while it's still fresh. The reverse psychology is a WhatsApp provider saying 'don't depend on one platform', which builds trust with ops and product leaders without a pitch. Competitors are all launching AI agents, so they can't say this. The three things to keep are practical and stand alone.",
       "hashtags": [],
       "assets": [],
-      "note": "Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Needs Ayesha's OK on a WhatsApp provider commenting on a Meta policy, especially the line 'Meta's rule is aimed at general-purpose assistants'. · Re-open both sources on Mon 21 Dec before posting. 'Last Monday, 14 December' is only right if it posts on Mon 21 Dec; if it moves, change that line. · Safe partner line used exactly: 'official WhatsApp Business API provider'. · NEW. Replaces LI-4 (coupon teardown): its core is the ₹ price gap, which is on hold until pricing is cleared."
+      "note": "Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Needs Ayesha's OK on a WhatsApp provider commenting on a Meta policy, especially the line 'Meta's rule is aimed at general-purpose assistants'. · Re-open both sources on Mon 21 Dec before posting. 'Last Monday, 14 December' is only right if it posts on Mon 21 Dec; if it moves, change that line. · Safe partner line used exactly: 'official WhatsApp Business API provider'. · NEW. Replaces LI-4 (coupon teardown): its core is the ₹ price gap, which is on hold until pricing is cleared. · Revised 19 Dec (Ayesha): the opening now says Meta 'extended its ban on general-purpose AI assistants' instead of 'removed', because the rule itself took effect in January 2026; 14 December extended it to most countries."
     },
     {
       "id": "X-11",
@@ -115,11 +115,11 @@
       "date": "2026-12-21",
       "day": "Mon 21 Dec",
       "time": "10:30 IST",
-      "copy": "Don't use WhatsApp for:\n– \"Good morning\" broadcasts\n– 10 promos a week\n– people who never opted in\n– anything you wouldn't want screenshotted\n\nThat's how numbers get reported.",
+      "copy": "Don't use WhatsApp for:\n– \"Good morning\" broadcasts\n– 10 promos a week\n– people who never opted in\n– anything you wouldn't want screenshotted\n\nThat's how WhatsApp Business numbers get reported.",
       "why": "Year-end sale week starts today, and 'send more' is everyone's default. A WhatsApp provider telling people what not to send is the reverse-psychology line, and the timing makes it sharper. A short list that stands alone and gets screenshotted.",
       "hashtags": [],
       "assets": [],
-      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · Kept word for word from master Week 2 (moved from Thu 17 Dec). · Knock-on for Week 4: X-23 ('Every block and every report counts against it') makes a related point. Reword X-23 so it doesn't repeat this one."
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · From master Week 2 (moved from Thu 17 Dec). Revised 19 Dec (Ayesha: 'which number'): the last line now names WhatsApp Business numbers, the business sender numbers that customers can block and report. · Knock-on for Week 4: X-23 ('Every block and every report counts against it') makes a related point. Reword X-23 so it doesn't repeat this one."
     },
     {
       "id": "IG-S5",
@@ -128,7 +128,7 @@
       "date": "2026-12-21",
       "day": "Mon 21 Dec",
       "time": "18:30 IST",
-      "copy": "Frame 1: \"Delivery failed\" is three different problems. Courier updates today (Example): Customer not available (nobody home when the courier came). Address incomplete (no landmark or flat number). Refused at the door (changed their mind, or cash not ready). Same word on the report. Three different fixes.\nFrame 2: Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform.  [Link sticker on the green stage]",
+      "copy": "Frame 1: \"Delivery failed\" is three different problems. Same word on the report. Three different fixes. (Example) A store owner's phone, lock screen, three courier notifications, each titled Delivery failed: Order #4471: Customer not available. Nobody home when the courier came. Order #4468: Address incomplete. No landmark or flat number. Order #4459: Refused at the door. Changed their mind, or cash not ready.\nFrame 2: Each one needs its own message, the same day. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider. (Example) The store's WhatsApp Business chats, one same-day message per reason: Rahul S., Not available: Sorry we missed you today. Reply with a time that suits you, and we'll send it then. Ananya, Address incomplete: Please share your landmark and flat number, so the courier finds you tomorrow. Imran K., Refused at the door: Your order is on hold with us. Tell us what changed before it ships back.  [Link sticker on the empty part of the chat list, below the three chats]",
       "why": "Stories are seen mostly by followers, and we have almost none. So, like IG-S1 in Week 1, this set is built for the highlight shelf, where a store owner who visits the profile can read it any day. It splits 'delivery failed' into the three reasons a courier gives, each with its own same-day message. There's nothing to vote on or reply to; the only sticker is the link. It leads into IG-10 on Wednesday without teasing it.",
       "hashtags": [],
       "assets": [
@@ -137,7 +137,7 @@
           "thumb": "assets/thumbs/IG-S5_frame-1_1080x1920.webp",
           "w": 1080,
           "h": 1920,
-          "alt": "Delivery failed is three different problems. Example courier updates today, each marked failed: customer not available, nobody home when the courier came. Address incomplete, no landmark or flat number. Refused at the door, changed their mind, or cash not ready. Same word on the report. Three different fixes.",
+          "alt": "\"Delivery failed\" is three different problems. Same word on the report. Three different fixes. Example: A store owner's phone, lock screen, three courier notifications, each titled Delivery failed: Order #4471: Customer not available. Nobody home when the courier came. Order #4468: Address incomplete. No landmark or flat number. Order #4459: Refused at the door. Changed their mind, or cash not ready.",
           "sticker": null
         },
         {
@@ -145,15 +145,19 @@
           "thumb": "assets/thumbs/IG-S5_frame-2_1080x1920.webp",
           "w": 1080,
           "h": 1920,
-          "alt": "Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider.",
-          "sticker": "celetel.com"
+          "alt": "Each one needs its own message, the same day. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider. Example: The store's WhatsApp Business chats, one same-day message per reason: Rahul S., Not available: Sorry we missed you today. Reply with a time that suits you, and we'll send it then. Ananya, Address incomplete: Please share your landmark and flat number, so the courier finds you tomorrow. Imran K., Refused at the door: Your order is on hold with us. Tell us what changed before it ships back.",
+          "sticker": {
+            "type": "link",
+            "label": "celetel.com",
+            "y": 77.8
+          }
         }
       ],
-      "note": "Zero-audience rule (as Week 1 round 2, IG-S1): the week2-drafts version was a poll sticker ('Had an order come back to you this month?' Yes / Not yet) plus a teaser for Wednesday. Both are removed. The new frames stand alone with no question or teaser. If Ranjeet prefers the poll, it is the drafts version. · The claim note from the drafts no longer applies: 'Most returns start with one missed doorstep' is gone. · Courier reasons are typical status wording, labelled Example, not quoted from any one courier. A business-started WhatsApp message here needs an approved utility template; an SMS needs a DLT-registered template. · Link sticker: place it in the empty green stage at the bottom of frame 2 (y about 1356–1494 px, 71–78%), above the bottom 350 px caption and buttons zone. Save both frames to a new 'Deliveries' highlight. · Replaces IG-S3 (poll: WhatsApp only or with SMS backup), which led with the same backup idea as IG-4 and LI-6.",
+      "note": "Revised 21 Dec brief (Ayesha, 'half of the space looks empty'): both frames rebuilt around a phone that rises from the bottom edge, on a green field that bleeds off the bottom, so the whole 9:16 frame is used. Frame 1 is the store owner's lock screen with three 'Delivery failed' notifications; frame 2 is the store's WhatsApp Business chat list with one same-day message per reason. All text and the link-sticker zone sit between y 297 and 1558 px: clear of the top ~250 px story header and the bottom ~350 px caption and reply bar. Below 1570 px there is only the phone body and the field. · Zero-audience rule (as Week 1 round 2, IG-S1): the week2-drafts version was a poll sticker ('Had an order come back to you this month?' Yes / Not yet) plus a teaser for Wednesday. Both are removed. The new frames stand alone with no question or teaser. · Courier reasons are typical status wording, labelled Example, not quoted from any one courier. Customer names, order numbers and messages are invented examples. A business-started WhatsApp message here needs an approved utility template; an SMS needs a DLT-registered template. · Link sticker: frame 2, centred on the empty part of the chat list below the three chats (y about 1428–1558 px, 74–81%). Use a coloured sticker style (green or black), so it stands out on the white screen. Save both frames to a new 'Deliveries' highlight. · Replaces IG-S3 (poll: WhatsApp only or with SMS backup), which led with the same backup idea as IG-4 and LI-6.",
       "link_sticker": "https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=igs5",
       "frames": [
-        "\"Delivery failed\" is three different problems. Customer not available. Address incomplete. Refused at the door. Same word on the report. Three different fixes. (Example)",
-        "Each one needs its own message, the same day. Not available: offer a new time. Address incomplete: ask for the landmark and flat number. Refused at the door: ask what changed, before it ships back. WhatsApp, RCS and SMS on one platform."
+        "\"Delivery failed\" is three different problems. Same word on the report. Three different fixes. (Example) A store owner's phone, lock screen, three courier notifications, each titled Delivery failed: Order #4471: Customer not available. Nobody home when the courier came. Order #4468: Address incomplete. No landmark or flat number. Order #4459: Refused at the door. Changed their mind, or cash not ready.",
+        "Each one needs its own message, the same day. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider. (Example) The store's WhatsApp Business chats, one same-day message per reason: Rahul S., Not available: Sorry we missed you today. Reply with a time that suits you, and we'll send it then. Ananya, Address incomplete: Please share your landmark and flat number, so the courier finds you tomorrow. Imran K., Refused at the door: Your order is on hold with us. Tell us what changed before it ships back."
       ]
     },
     {
@@ -185,11 +189,11 @@
       "date": "2026-12-22",
       "day": "Tue 22 Dec",
       "time": "10:30 IST",
-      "copy": "Sale week on WhatsApp: Meta may hold back a marketing template from someone who's had too many lately, from any business (error 131049).\n\nIt depends on how that person reads and how full their inbox is, not on your brand.\n\nSend to people who open. Wait 24h before retrying.",
+      "copy": "Sale week on WhatsApp: Meta may hold back a marketing template from someone who's already received too many, from any business (error 131049).\n\nIt depends on how that person reads and how full their inbox is, not on your brand.\n\nSend to people who open. Wait 24h before retrying.",
       "why": "Most marketers only meet this mechanism as an error code in the middle of a sale. Explaining it during sale week is teaching, not selling, and it's specific enough (error 131049, wait 24 hours) to be saved and passed to a developer.",
       "hashtags": [],
       "assets": [],
-      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-9 (price post, on hold). · Source quotes (Meta): 'WhatsApp may limit the number of marketing template messages a WhatsApp user receives from any business…', based on 'recent marketing message read rate and how many messages they currently have in their inbox'; 'wait at least 24 hours before resending'. · Knock-on for Week 3: master X-15 ('Peak-season restraint') makes a similar 'send fewer' point. Retire X-15 or swap in a bench post.",
+      "note": "Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-9 (price post, on hold). · Revised 19 Dec (Ayesha): 'someone who's had too many lately' is now 'someone who's already received too many'. · Source quotes (Meta): 'WhatsApp may limit the number of marketing template messages a WhatsApp user receives from any business…', based on 'recent marketing message read rate and how many messages they currently have in their inbox'; 'wait at least 24 hours before resending'. · Knock-on for Week 3: master X-15 ('Peak-season restraint') makes a similar 'send fewer' point. Retire X-15 or swap in a bench post.",
       "self_reply": "Source, Meta's 'Per-user marketing template message limits': https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits"
     },
     {
@@ -276,7 +280,7 @@
           "sticker": null
         }
       ],
-      "note": "Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Upload the PDF (LI-7_document_9pages_1080x1350.pdf) as a LinkedIn document post, with the title above. The 9 PNGs are the same pages, in order 1 to 9. · Zero-audience rule (copy-strategy round 2: no question marks in copy or images): '7 questions to ask' is now '7 things to check', the seven checks are statements, 'Swipe' is gone from page 1 (no teaser), and page 9 reads 'Check us too' (master: 'Ask us too'). · Payment-related content removed (Ayesha: skip payments, billing, fees, GST and pricing for now). Master checks 1–3 (platform and per-message fees, rates against Meta's list, GST) are replaced by three operational checks: official API provider or unofficial wrapper, delivery reports that separate sent, delivered and read, and how template approvals and rejections are handled. Checks 4–7 are unchanged. Page 9 now says 'See the platform: celetel.com' (was 'Rates and plans: celetel.com/pricing'), and the link goes to the homepage, not /pricing. · We answer only check 4 and check 7, both verified on Celetel's pricing page on 12 Dec (internal check only; nothing public points there). Ayesha to say whether she's happy to answer checks 1, 2, 3, 5 and 6 in comments or DMs. Check 1 is the one we can answer with the approved line ('Official WhatsApp Business API provider'), which is on page 9. · Checks 3 and 5 both touch templates: check 3 is the approval process (who submits, where the status shows, whether the reason is shown); check 5 is who helps after a rejection. Different template on each page (delivery_slot_v1, order_delayed_v2). · Check 1, 'against WhatsApp's terms', refers to automating the consumer WhatsApp app or WhatsApp Web, which WhatsApp's terms prohibit. It names no vendor. · Check 4 says 'backup channel', not 'fallback', so we don't imply an automatic WhatsApp-to-SMS switch until Ayesha confirms that wording. · Kept from master Week 2 (moved from Fri 18 Dec)."
+      "note": "Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Upload the PDF (LI-7_document_9pages_1080x1350.pdf) as a LinkedIn document post, with the title above. The 9 PNGs are the same pages, in order 1 to 9. · Zero-audience rule (copy-strategy round 2: no question marks in copy or images): '7 questions to ask' is now '7 things to check', the seven checks are statements, 'Swipe' is gone from page 1 (no teaser), and page 9 reads 'Check us too' (master: 'Ask us too'). · Payment-related content removed (Ayesha: skip payments, billing, fees, GST and pricing for now). Master checks 1–3 (platform and per-message fees, rates against Meta's list, GST) are replaced by three operational checks: official API provider or unofficial wrapper, delivery reports that separate sent, delivered and read, and how template approvals and rejections are handled. Checks 4–7 are unchanged. Page 9 now says 'See the platform: celetel.com' (it used to point to the pricing page), and the link goes to the homepage. · We answer only check 4 and check 7, both verified on Celetel's pricing page on 12 Dec (internal check only; nothing public points there). Ayesha to say whether she's happy to answer checks 1, 2, 3, 5 and 6 in comments or DMs. Check 1 is the one we can answer with the approved line ('Official WhatsApp Business API provider'), which is on page 9. · Checks 3 and 5 both touch templates: check 3 is the approval process (who submits, where the status shows, whether the reason is shown); check 5 is who helps after a rejection. Different template on each page (delivery_slot_v1, order_delayed_v2). · Check 1, 'against WhatsApp's terms', refers to automating the consumer WhatsApp app or WhatsApp Web, which WhatsApp's terms prohibit. It names no vendor. · Check 4 says 'backup channel', not 'fallback', so we don't imply an automatic WhatsApp-to-SMS switch until Ayesha confirms that wording. · Kept from master Week 2 (moved from Fri 18 Dec)."
     },
     {
       "id": "X-30",
@@ -322,7 +326,7 @@
           "thumb": "assets/thumbs/IG-10_slide-1_1080x1350.webp",
           "w": 1080,
           "h": 1350,
-          "alt": "After attempt one: The parcel didn't come back on the last day. It started coming back after attempt one. An example COD parcel timeline: shipped, done. Out for delivery, done. Attempt 1, customer not reached, highlighted with 'Start here': the courier knows today. Attempt 2, not yet. Back to you (RTO), where the store usually finds out.",
+          "alt": "After attempt one: The parcel didn't come back on the last day. It started coming back after attempt one. Example: order #4471 from Saanjh Home, one COD parcel, tracked on a phone. Shipped, Friday 11:20 AM, done. Out for delivery, Monday 9:05 AM, done. Attempt 1: customer not available, Monday 2:14 PM, highlighted. Attempt 2, not yet. Back to you (RTO), not yet. Notes: start here, attempt 1, the courier knows today. Back to you (RTO), where the store usually finds out.",
           "sticker": null
         },
         {
@@ -338,7 +342,7 @@
           "thumb": "assets/thumbs/IG-10_slide-3_1080x1350.webp",
           "w": 1080,
           "h": 1350,
-          "alt": "The message: Message the customer the same day. On WhatsApp, this is an approved utility template. Example chat from Example Store: Hi Priya, the courier couldn't deliver your order today. Reply 1 to try tomorrow, 2 to pick a time, 3 to change the address. Priya replies 1. The store answers: Thanks, Priya. The courier will try again tomorrow. Notes: when, the same day. What, three simple choices. Keep out, any offer.",
+          "alt": "The message: Message the customer the same day. On WhatsApp, this is an approved utility template. Example WhatsApp chat on a phone, from Saanjh Home: Hi Priya, the courier couldn't deliver your order today. Reply 1 to try tomorrow, 2 to pick a time, 3 to change the address. Priya replies 1. The store answers: Thanks, Priya. The courier will try again tomorrow. Notes: when, the same day. What, three simple choices. Keep out, any offer.",
           "sticker": null
         },
         {
@@ -358,7 +362,7 @@
           "sticker": null
         }
       ],
-      "note": "Every store, name, chat and timing on the slides is labelled Example ('Three days in between' is the example's timing, not a statistic). No third-party RTO figures are quoted. · Slide 4 names the shared inbox (a Celetel feature listed on celetel.com and used in Week 1 LI-1). The point stands with any inbox. · Link in bio: https://www.celetel.com/pricing?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig10 · NEW. Replaces IG-2 (COD confirmation flow), which would repeat IG-1."
+      "note": "Every store, name, chat and timing on the slides is labelled Example ('Three days in between' is the example's timing, not a statistic). Saanjh Home, Priya and order #4471 are invented. No third-party RTO figures are quoted. · Revised 19 Dec (Ayesha: slide 1 said 'customer not reached', slide 2 'customer not available'): every slide, the alt text and IG-S5 now use one status, 'Attempt 1: customer not available'. Slides 1 and 3 are now shown on a phone (order tracking and the WhatsApp chat). · Slide 4 names the shared inbox (a Celetel feature listed on celetel.com and used in Week 1 LI-1). The point stands with any inbox. · Link in bio: https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig10 (homepage, not the pricing page). · NEW. Replaces IG-2 (COD confirmation flow), which would repeat IG-1."
     },
     {
       "id": "LI-6",
@@ -397,7 +401,12 @@
       "why": "Facebook's audience is owner-operators, and the cost of a return suits a plain-text Page post. It's the same moment as IG-10, but a different angle (the cost, and one habit) in different words. The master plan allows that for a second channel. With 1 view on FB-1, this is upkeep, not a growth bet.",
       "hashtags": [],
       "assets": [],
-      "note": "Zero-audience rule: 'Ask one question: tomorrow, another time, or a new address?' is now 'Give three choices: tomorrow, another time, or a new address.' (no question mark in our copy). · Facebook's only post this week. NEW. Replaces FB-2 (a repeat of IG-1) and FB-3 (pricing, held)."
+      "note": "Revised 19 Dec (Ayesha: the preview said 'Celetel pricing' but the link opens the homepage): the link preview now matches the homepage. Facebook builds the card from the page's own og:title, which on celetel.com is 'Celetel', so the review mock shows celetel.com / Celetel. Re-check with Facebook's Sharing Debugger before posting. · Zero-audience rule: 'Ask one question: tomorrow, another time, or a new address?' is now 'Give three choices: tomorrow, another time, or a new address.' (no question mark in our copy). · Facebook's only post this week. NEW. Replaces FB-2 (a repeat of IG-1) and FB-3 (pricing, held).",
+      "link_preview": {
+        "url": "https://www.celetel.com/",
+        "domain": "celetel.com",
+        "title": "Celetel"
+      }
     },
     {
       "id": "X-32",

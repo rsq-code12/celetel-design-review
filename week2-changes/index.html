@@ -1,0 +1,1436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="theme-color" content="#FAFAF7">
+<title>Celetel · Week 2 changes for approval</title>
+<link rel="icon" type="image/png" sizes="16x16" href="assets/brand/celetel-favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/celetel-favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/celetel-favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/celetel-touch-icon-180.png">
+<link rel="preload" href="assets/fonts/Inter.subset.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/Inter.subset.woff) format("woff")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:100 800;font-display:swap;src:url(assets/fonts/JetBrainsMono.subset.woff) format("woff")}
+:root{
+  --ink:#111; --air:#FAFAF7; --paper:#EFEEE7; --paper-2:#F5F4EF;
+  --green:#79A429; --forest:#5E831F; --forest-d:#46651A; --blue:#2088D2; --lime:#C4D800;
+  --amber:#8A5300; --amber-bg:#FCEBD2; --amber-2:#E0A040;
+  --hair:rgba(14,17,20,.1); --mut:rgba(17,17,17,.64); --mut2:rgba(17,17,17,.5);
+  --f-sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --e-expo:cubic-bezier(.16,1,.3,1); --e-quint:cubic-bezier(.22,1,.36,1);
+  --sh-print:0 0 0 1px rgba(14,17,20,.07),0 1px 2px rgba(14,17,20,.05),0 12px 28px -14px rgba(14,17,20,.16),0 48px 90px -50px rgba(14,17,20,.32);
+  --sh-soft:0 0 0 1px rgba(14,17,20,.08),0 1px 2px rgba(14,17,20,.04),0 10px 24px -16px rgba(14,17,20,.22);
+  --top-h:58px; --ft-h:78px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-sans);font-optical-sizing:auto;color:var(--ink);background:var(--air);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.5;min-height:100vh;min-height:100dvh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 42% at 100% 0%,rgba(150,196,62,.13),rgba(150,196,62,0) 70%),radial-gradient(44% 34% at 0% 100%,rgba(32,136,210,.05),rgba(32,136,210,0) 70%)}
+body.locked{overflow:hidden}
+button{font:inherit;color:inherit}
+a{color:inherit}
+::selection{background:rgba(121,164,41,.32)}
+[hidden]{display:none!important}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--forest);outline-offset:2px;border-radius:8px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sp{flex:1}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#111;color:#fff;padding:8px 14px;border-radius:10px;font-weight:600;text-decoration:none}
+.skip:focus{top:8px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(17,17,17,.6)}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:70;height:var(--top-h);background:rgba(250,250,247,.97);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 1px 0 rgba(14,17,20,.08),0 8px 24px -18px rgba(14,17,20,.25)}
+.top-row{height:100%;display:flex;align-items:center;gap:8px;padding:0 max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left));max-width:1680px;margin:0 auto}
+.home-link{display:flex;align-items:center;gap:12px;text-decoration:none;border-radius:10px;padding:6px;margin-left:-6px;min-width:0}
+.home-link img{height:30px;width:auto;display:block;flex:none}
+.home-link .tt{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(17,17,17,.6);white-space:nowrap;padding-left:12px;border-left:1px solid rgba(14,17,20,.14)}
+.hlink{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px 0 11px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13.5px;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);white-space:nowrap;flex:none}
+.hlink:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.32)}
+.hlink svg{width:18px;height:18px;color:var(--forest)}
+.chip{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 5px;border-radius:999px;border:0;cursor:pointer;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);font-weight:600;font-size:13.5px;white-space:nowrap;flex:none}
+.chip:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.32)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:800;background:linear-gradient(180deg,#8DBA34,#79A429);color:var(--ink);flex:none}
+.av.second{background:linear-gradient(180deg,#EAF2D6,#D7E7B0)}
+.av.none{background:rgba(14,17,20,.08)}
+
+/* ---------- buttons ---------- */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border:0;border-radius:14px;font-weight:700;font-size:15.5px;cursor:pointer;padding:0 16px;transition:transform .15s var(--e-quint),box-shadow .25s,background .25s;text-decoration:none;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;stroke-width:2.2}
+.btn.solid{background:linear-gradient(180deg,#8DBA34,#79A429 55%,#6F9825);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 1px rgba(94,131,31,.45),0 8px 18px -10px rgba(94,131,31,.8)}
+.btn.solid:hover{background:linear-gradient(180deg,#95C23A,#80AC2D 55%,#74A027)}
+.btn.ghost{background:#fff;box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.18),0 4px 12px -8px rgba(14,17,20,.3)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.4)}
+.btn[aria-pressed="true"].solid{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 2px var(--forest-d),0 0 0 5px rgba(121,164,41,.25)}
+.btn[aria-pressed="true"].ghost{background:var(--amber-bg);box-shadow:inset 0 0 0 2px #C27A00;color:#5d3800}
+.btn.wa{background:#1FAF55;color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 8px 18px -10px rgba(18,140,60,.9)}
+.btn.wa:hover{background:#1a9e4c}
+.btn.sm{min-height:44px;font-size:14.5px;border-radius:12px}
+.linkbtn{border:0;background:none;padding:0;color:var(--forest-d);font-weight:600;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- status ---------- */
+.state{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:3px 9px 3px 7px;border-radius:999px;white-space:nowrap;line-height:1.35}
+.state svg{width:13px;height:13px;stroke-width:2.6}
+.state.ok{background:rgba(121,164,41,.18);color:var(--forest-d)}
+.state.ch{background:var(--amber-bg);color:var(--amber)}
+.state.no{background:none;box-shadow:inset 0 0 0 1px rgba(14,17,20,.18);color:var(--mut)}
+.oth{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:700;color:var(--mut);white-space:nowrap}
+.oth i{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:9.5px;background:rgba(14,17,20,.08);color:var(--ink)}
+.oth.ok i{background:var(--green)}
+.oth.ch i{background:var(--amber-2)}
+
+/* ---------- home ---------- */
+.home{max-width:1680px;margin:0 auto;padding:18px 16px 48px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:18px}
+.intro > *{min-width:0}
+.intro h1{font-size:clamp(30px,8vw,40px);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:6px 0 0}
+.intro h1 em{font-style:normal;color:var(--forest)}
+.lede{font-size:15px;line-height:1.55;color:rgba(17,17,17,.74);margin:0}
+.pcard{background:#fff;border-radius:18px;box-shadow:var(--sh-print);padding:14px 16px 16px;display:grid;gap:12px}
+.pc-hd{display:flex;align-items:center;gap:10px;font-size:14px}
+.pc-hd b{font-weight:700}
+.bar{display:flex;gap:3px;height:8px}
+.bar i{flex:1;border-radius:3px;background:rgba(14,17,20,.1)}
+.bar i.ok{background:var(--green)}.bar i.ch{background:var(--amber-2)}
+.counts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;color:var(--mut)}
+.counts b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.counts .ok b{color:var(--forest)}.counts .ch b{color:#A86400}
+.pc-btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.pc-btns .btn{padding:0 12px;font-size:15px;gap:8px}
+.bcard{display:flex;align-items:center;gap:12px;text-decoration:none;background:#fff;border-radius:16px;box-shadow:var(--sh-soft);padding:12px 14px;transition:box-shadow .2s,transform .2s var(--e-quint)}
+.bcard:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(14,17,20,.2),0 10px 24px -14px rgba(14,17,20,.35)}
+.bcard img{width:34px;height:auto;flex:none}
+.bcard b{display:block;font-size:15px}
+.bcard small{display:block;font-size:12.5px;color:var(--mut);line-height:1.35}
+.bcard .go{margin-left:auto;color:var(--mut)}
+.facts{font-size:13px;color:var(--mut);line-height:1.6}
+.facts b{color:var(--ink)}
+.note{font-size:12.5px;color:var(--mut);line-height:1.5;border-left:2px solid var(--green);padding-left:10px;margin:0}
+
+.filters{position:sticky;top:var(--top-h);z-index:20;display:flex;gap:6px;align-items:center;padding:10px 16px;margin:0 -16px 6px;background:rgba(250,250,247,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);overflow-x:auto;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters .lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin-right:2px;white-space:nowrap}
+.fbtn{border:0;cursor:pointer;height:36px;padding:0 13px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);font-size:13.5px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.fbtn b{font-variant-numeric:tabular-nums;font-weight:800}
+.fbtn[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:none}
+.fbtn .dot{width:8px;height:8px;border-radius:50%;background:rgba(14,17,20,.25)}
+.fbtn .dot.ok{background:var(--green)}.fbtn .dot.ch{background:var(--amber-2)}
+
+.board{display:grid;gap:18px}
+.day h2{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(17,17,17,.62);display:flex;align-items:baseline;gap:8px}
+.day h2 b{color:var(--ink);font-weight:800}
+.day h2 span{font-weight:600;letter-spacing:0;text-transform:none;color:var(--mut2);margin-left:auto}
+.cards{display:grid;gap:8px}
+.pc{position:relative;display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:start;width:100%;border:0;text-align:left;cursor:pointer;background:#fff;border-radius:14px;padding:8px 12px 8px 8px;box-shadow:var(--sh-soft);transition:transform .2s var(--e-quint),box-shadow .2s,opacity .25s}
+.pc:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(14,17,20,.18),0 12px 26px -14px rgba(14,17,20,.35)}
+.pc.ok{background:#F3F8E9;box-shadow:inset 0 0 0 1.5px rgba(121,164,41,.55),0 1px 2px rgba(14,17,20,.04)}
+.pc.ch{background:#FEF6EA;box-shadow:inset 0 0 0 1.5px rgba(224,160,64,.7),0 1px 2px rgba(14,17,20,.04)}
+.pc.dim{opacity:.28}
+.pc.dim:hover{opacity:.7}
+.th{position:relative;display:block;width:100%;aspect-ratio:4/5;border-radius:9px;overflow:hidden;background:var(--paper-2);box-shadow:inset 0 0 0 1px rgba(14,17,20,.06)}
+.th img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.th img.tall{object-position:center 28%}
+.th img.wide{object-fit:cover;object-position:center}
+.th .tx{display:block;padding:7px;font-size:9.5px;line-height:1.35;color:rgba(17,17,17,.78);height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(#000 40%,transparent 72%);mask-image:linear-gradient(#000 40%,transparent 72%)}
+.th .cl{position:absolute;left:5px;bottom:5px;width:18px;height:18px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+.th .bd{position:absolute;top:5px;right:5px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 2px #fff}
+.th .bd svg{width:13px;height:13px;stroke-width:2.8}
+.bd.ok{background:var(--green)}
+.bd.ch{background:var(--amber-2);color:#3d2600}
+.th .nv{position:absolute;left:5px;top:5px;font-size:9.5px;font-weight:700;background:rgba(17,17,17,.75);color:#fff;border-radius:999px;padding:1px 6px}
+.pc-b{display:grid;gap:4px;min-width:0;padding-top:2px}
+.pc-ch{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;line-height:1.3;min-width:0;white-space:nowrap}
+.pc-ch .cl{width:16px;height:16px;flex:none}
+.pc-ch .cn{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pc-ch .t{flex:none}
+.pc-ch .t{color:var(--mut);font-weight:600;font-variant-numeric:tabular-nums}
+.pc-st .id{font-family:var(--f-mono);font-size:10.5px;font-weight:500;color:var(--forest-d);background:rgba(121,164,41,.12);padding:1px 5px;border-radius:5px;margin-left:auto;white-space:nowrap}
+.pc-hook{font-size:13.5px;line-height:1.38;color:rgba(17,17,17,.84);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-st{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.empty{font-size:13px;color:var(--mut2);padding:8px 2px}
+.board-end{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;font-size:13px;color:var(--mut)}
+
+/* ---------- panel ---------- */
+.scrim{position:fixed;left:0;right:0;bottom:0;top:var(--top-h);z-index:45;background:rgba(17,17,17,.3);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.panel{position:fixed;z-index:50;top:var(--top-h);right:0;bottom:0;width:100%;background:var(--air);display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .42s var(--e-expo),visibility 0s linear .42s;outline:0}
+.panel.on{transform:none;visibility:visible;transition:transform .42s var(--e-expo),visibility 0s}
+.pn-hd{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--hair);flex:none}
+.back{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 16px 0 10px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-weight:700;font-size:14.5px;cursor:pointer;white-space:nowrap;flex:none}
+.back:hover{background:#2a2a2a}
+.back svg{width:18px;height:18px;stroke-width:2.4}
+.pn-title{margin:0 0 0 6px;font-size:13.5px;font-weight:600;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-variant-numeric:tabular-nums}
+.pn-title b{color:var(--ink);font-weight:800}
+.nav{width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);display:grid;place-items:center;cursor:pointer;color:var(--ink);flex:none}
+.nav:hover{box-shadow:inset 0 0 0 1px rgba(14,17,20,.35)}
+.nav[disabled]{opacity:.3;cursor:default}
+.strip{flex:none;overflow-x:auto;scrollbar-width:none;background:#fff;border-bottom:1px solid var(--hair);overscroll-behavior-x:contain}
+.strip::-webkit-scrollbar{display:none}
+.st-in{display:flex;gap:12px;padding:6px 12px 8px;width:max-content;margin:0 auto}
+.sg{display:grid;gap:3px}
+.sg .sd{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut2);white-space:nowrap}
+.sg .sr{display:flex;gap:5px}
+.sb{position:relative;width:38px;height:38px;border-radius:9px;border:0;padding:0;cursor:pointer;background:var(--paper-2);overflow:visible;box-shadow:inset 0 0 0 1px rgba(14,17,20,.1);flex:none}
+.sb .in{position:absolute;inset:0;border-radius:9px;overflow:hidden;display:grid;place-items:center}
+.sb img.p{width:100%;height:100%;object-fit:cover;object-position:top}
+.sb .cl{width:18px;height:18px}
+.sb.ok{box-shadow:0 0 0 2px var(--green)}
+.sb.ch{box-shadow:0 0 0 2px var(--amber-2)}
+.sb.cur{box-shadow:0 0 0 2px var(--air),0 0 0 4px var(--ink)}
+.sb .dt{position:absolute;right:-4px;top:-4px;width:15px;height:15px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 1.5px #fff;z-index:1}
+.sb .dt svg{width:9px;height:9px;stroke-width:3.4}
+.sb.dim .in{opacity:.5}
+.pn-bd{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.pn-ft{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + var(--safe-b));background:rgba(250,250,247,.96);border-top:1px solid var(--hair)}
+.pn-ft .kbd{display:none}
+.enter-l{animation:inL .38s var(--e-expo)}
+.enter-r{animation:inR .38s var(--e-expo)}
+@keyframes inL{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- post view ---------- */
+.post{display:grid;gap:18px;padding:16px 16px 28px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ch-badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.ch-badge .cl{width:24px;height:24px;flex:none}
+.when{font-size:14px;color:var(--mut);font-weight:500}
+.when b{color:var(--ink);font-weight:700}
+.pid{font-family:var(--f-mono);font-size:11.5px;font-weight:500;color:var(--forest-d);background:rgba(121,164,41,.12);padding:2px 7px;border-radius:6px}
+.fmt{font-size:13.5px;color:var(--mut);margin-top:4px;line-height:1.45}
+.stage{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}
+.vers{display:inline-flex;padding:3px;border-radius:999px;background:rgba(14,17,20,.05);box-shadow:inset 0 0 0 1px rgba(14,17,20,.07);max-width:100%}
+.vers button{border:0;background:none;border-radius:999px;padding:8px 14px;font-weight:600;font-size:13px;color:rgba(17,17,17,.7);cursor:pointer;white-space:nowrap}
+.vers button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgba(14,17,20,.06),0 2px 6px -2px rgba(14,17,20,.18)}
+.vers-lbl{font-size:12px;color:var(--mut);margin-top:-4px}
+.mock{width:100%;max-width:480px;background:#fff;border-radius:14px;box-shadow:var(--sh-print);overflow:hidden;color:#0f1419;font-size:14.5px;line-height:1.45}
+.mh{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.mh .mav{width:40px;height:40px;border-radius:50%;flex:none;object-fit:cover;box-shadow:0 0 0 1px rgba(14,17,20,.1)}
+.mh .nm{font-weight:700;font-size:14.5px;line-height:1.25}
+.mh .sub{font-size:12.5px;color:#65676b;line-height:1.3;display:flex;align-items:center;gap:4px}
+.mh .sub svg{width:12px;height:12px}
+.mh .more{margin-left:auto;color:#65676b}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal}
+.lnk{color:#0a66c2;overflow-wrap:anywhere}
+.tag{color:#0a66c2}
+.acts{display:flex;align-items:center;justify-content:space-around;padding:6px 8px 8px;color:#5f6368;font-size:13px;font-weight:600;border-top:1px solid rgba(0,0,0,.08)}
+.acts span{display:inline-flex;align-items:center;gap:6px;padding:8px 6px}
+.cap-note{font-size:12px;color:var(--mut);text-align:center;max-width:460px;line-height:1.45}
+.m-li .mh .mav{border-radius:6px}
+.m-li .txt{padding:0 16px 12px}
+.m-li .follow{margin-left:auto;color:#0a66c2;font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:2px}
+.m-li .react{display:flex;align-items:center;gap:6px;padding:8px 16px;font-size:12.5px;color:#666}
+.m-li .react i{width:16px;height:16px;border-radius:50%;background:#378fe9;display:inline-block;box-shadow:0 0 0 1.5px #fff}
+.m-x{border-radius:16px;padding:12px 14px 4px}
+.xrow{display:grid;grid-template-columns:40px 1fr;gap:10px}
+.xrow .mav{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 1px rgba(14,17,20,.1)}
+.xhd{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap;font-size:14.5px;line-height:1.3}
+.xhd b{font-weight:700}
+.xhd span{color:#536471}
+.m-x .txt{font-size:15px;line-height:1.4;margin-top:2px}
+.m-x .lnk{color:#1d9bf0}
+.m-x .gal{margin-top:10px;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px #cfd9de}
+.xacts{display:flex;justify-content:space-between;color:#536471;font-size:13px;padding:10px 0 8px;max-width:420px}
+.xacts span{display:inline-flex;align-items:center;gap:5px}
+.xacts svg{width:18px;height:18px}
+.thread .av-col{position:relative}
+.thread .av-col::after{content:"";position:absolute;left:19px;top:44px;bottom:-8px;width:2px;background:#cfd9de}
+.xreply{border-top:1px solid #eff3f4;margin:0 -14px;padding:12px 14px 4px}
+.xcount{font-size:12px;color:var(--mut)}
+.m-fb .txt{padding:0 16px 12px;font-size:15px}
+.m-fb .lnk{color:#385898}
+.m-fb .acts{color:#65676b}
+.fb-react{display:flex;justify-content:space-between;padding:8px 16px;font-size:13px;color:#65676b}
+.lp{background:#f0f2f5;border-top:1px solid rgba(0,0,0,.06)}
+.lp-img{aspect-ratio:1.91/1;display:grid;place-items:center;background:linear-gradient(135deg,#FAFAF7 0%,#EFEEE7 60%,#E3EDCB 100%)}
+.lp-img img{width:46%;height:auto}
+.lp-meta{padding:10px 14px 12px}
+.lp-meta .d{font-size:12px;text-transform:uppercase;color:#65676b;letter-spacing:.02em}
+.lp-meta .t{font-weight:700;font-size:15.5px;color:#050505}
+.m-ig{border-radius:10px}
+.m-ig .mh .mav{width:34px;height:34px;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #d62976}
+.m-ig .nm{font-size:13.5px}
+.igacts{display:flex;align-items:center;gap:14px;padding:10px 14px 4px;color:#111}
+.igacts svg{width:24px;height:24px}
+.igacts .sv{margin-left:auto}
+.m-ig .cap{padding:4px 14px 14px;font-size:14px}
+.m-ig .cap b{font-weight:700;margin-right:6px}
+.m-ig .tag,.m-ig .lnk{color:#00376b}
+.m-ig .dt{font-size:11.5px;color:#737373;text-transform:uppercase;letter-spacing:.03em;margin-top:8px}
+.gal{position:relative;background:#f4f4f2;touch-action:pan-y pinch-zoom}
+.snap{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y pinch-zoom}
+.snap::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;margin:0;position:relative;container-type:inline-size}
+.sl img{display:block;width:100%;height:auto}
+.gal .cnt{position:absolute;top:10px;right:10px;background:rgba(17,17,17,.72);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;pointer-events:none}
+.dots{display:flex;justify-content:center;gap:5px;padding:10px 0 2px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c7c7c7;transition:background .2s,transform .2s}
+.dots i.on{background:#0095f6;transform:scale(1.1)}
+.gbtn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 10px -2px rgba(0,0,0,.35);display:grid;place-items:center;cursor:pointer;color:#111;z-index:3}
+.gbtn.p{left:10px}.gbtn.n{right:10px}
+.gbtn svg{width:18px;height:18px;stroke-width:2.4}
+.phone{position:relative;width:min(100%,360px,calc((100dvh - 390px) * 9 / 16));min-width:250px;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#111;box-shadow:var(--sh-print),0 0 0 6px #fff,0 0 0 7px rgba(14,17,20,.08);margin:6px 0}
+.phone .gal,.phone .snap,.phone .sl{height:100%}
+.phone .sl img{height:100%;object-fit:cover}
+.st-top{position:absolute;left:0;right:0;top:0;z-index:2;padding:10px 10px 30px;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,0));pointer-events:none;color:#fff}
+.st-segs{display:flex;gap:3px}
+.st-segs i{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.45)}
+.st-segs i.on,.st-segs i.done{background:#fff}
+.st-who{display:flex;align-items:center;gap:8px;margin-top:9px;font-size:13px;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.st-who img{width:28px;height:28px;border-radius:50%;background:#fff}
+.st-who span{opacity:.85;font-weight:500}
+.tapz{position:absolute;top:70px;bottom:70px;width:34%;z-index:2;border:0;background:none;cursor:pointer;padding:0}
+.tapz.p{left:0}.tapz.n{right:0}
+.st-bot{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 12px 14px;pointer-events:none}
+.st-bot .reply{flex:1;height:38px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(17,17,17,.35);font-size:13px;color:rgba(17,17,17,.6);display:flex;align-items:center;padding:0 14px;background:rgba(255,255,255,.4)}
+.st-bot svg{color:#111}
+.stk{position:absolute;left:50%;transform:translate(-50%,-50%);z-index:1;pointer-events:none;font-family:var(--f-sans)}
+.lstk{display:inline-flex;align-items:center;gap:1.8cqw;background:#fff;border-radius:2.6cqw;padding:2.6cqw 4.2cqw;box-shadow:0 2cqw 6cqw -2cqw rgba(0,0,0,.35);font-weight:700;font-size:4.4cqw;letter-spacing:.01em;text-transform:uppercase;color:#2e7fd9;white-space:nowrap}
+.lstk svg{width:4.8cqw;height:4.8cqw;stroke-width:2.4}
+.rl-side{position:absolute;right:8px;bottom:96px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:16px;color:#111;pointer-events:none}
+.rl-side svg{width:26px;height:26px;filter:drop-shadow(0 1px 1px rgba(255,255,255,.6))}
+.rl-cap{position:absolute;left:12px;right:56px;bottom:14px;z-index:2;color:#111;font-size:12.5px;line-height:1.35;pointer-events:none}
+.rl-cap .rw{display:flex;align-items:center;gap:7px;font-weight:700;margin-bottom:4px}
+.rl-cap img{width:26px;height:26px;border-radius:50%;background:#fff}
+.rl-cap .one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.85}
+.rl-tag{position:absolute;top:12px;left:12px;z-index:3;font-size:12px;font-weight:700;color:#111;background:rgba(255,255,255,.85);padding:4px 10px;border-radius:999px}
+.play{position:absolute;top:10px;right:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 9px;border:0;border-radius:999px;background:rgba(17,17,17,.78);color:#fff;font-size:12.5px;font-weight:600;cursor:pointer}
+.play svg{width:14px;height:14px;fill:currentColor;stroke:none}
+.rl-prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(17,17,17,.12);z-index:3}
+.rl-prog i{display:block;height:100%;width:0;background:#111}
+.kf{font-size:13px;color:var(--mut);font-weight:600;min-width:118px;text-align:center;font-variant-numeric:tabular-nums}
+.fctl{display:flex;align-items:center;gap:6px}
+.fctl .nav{box-shadow:var(--sh-soft)}
+
+.info{display:grid;gap:14px;align-content:start;min-width:0}
+.card{background:#fff;border-radius:16px;box-shadow:var(--sh-soft);padding:15px 17px}
+.card h3{margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:rgba(17,17,17,.6)}
+.card p{margin:0}
+.why p{font-size:15px;line-height:1.55}
+.paper{background:var(--paper-2);box-shadow:inset 0 0 0 1px rgba(14,17,20,.07)}
+.frames{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:f}
+.frames li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:14.5px;counter-increment:f}
+.frames li::before{content:counter(f);font-family:var(--f-mono);font-size:11px;font-weight:500;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:rgba(121,164,41,.14);color:var(--forest-d);margin-top:1px}
+.kv{font-size:13px;color:var(--mut);margin-top:10px;overflow-wrap:anywhere}
+.kv b{color:var(--ink);font-weight:600}
+details.alt summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--mut);list-style:none;display:flex;align-items:center;gap:6px;padding:4px 0}
+details.alt summary::-webkit-details-marker{display:none}
+details.alt summary::before{content:"";width:7px;height:7px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-right:2px}
+details.alt[open] summary::before{transform:rotate(45deg)}
+details.alt ol{margin:10px 0 0;padding-left:20px;font-size:13.5px;color:var(--mut);display:grid;gap:6px}
+.other{border-left:3px solid var(--green)}
+.other.ch{border-left-color:var(--amber-2)}
+.other .who{font-weight:700;font-size:13.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.other p{font-size:14.5px;margin-top:6px;white-space:pre-wrap}
+.cmt label{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.cmt .saved{font-size:12px;color:var(--forest-d);opacity:0;transition:opacity .3s;font-weight:600}
+.cmt .saved.on{opacity:1}
+textarea{width:100%;min-height:92px;resize:vertical;border:0;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;line-height:1.45;color:var(--ink);background:var(--air);box-shadow:inset 0 0 0 1px rgba(14,17,20,.14);transition:box-shadow .2s;margin-top:8px}
+textarea:focus{outline:0;box-shadow:inset 0 0 0 1.5px var(--forest),0 0 0 4px rgba(121,164,41,.18)}
+textarea.need{box-shadow:inset 0 0 0 1.5px #C27A00,0 0 0 4px rgba(224,160,64,.22);animation:nudge .4s}
+@keyframes nudge{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.hint{font-size:13px;color:var(--amber);margin-top:8px;font-weight:600;display:none}
+.hint.on{display:block}
+.decided{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}
+
+/* ---------- send view ---------- */
+.sendv{padding:18px 16px 32px;display:grid;gap:16px;max-width:760px;margin:0 auto}
+.sendv h2{margin:4px 0 0;font-size:clamp(26px,6vw,34px);line-height:1.05;letter-spacing:-.025em;font-weight:800}
+.sendv h2 em{font-style:normal;color:var(--forest)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:#fff;border-radius:14px;box-shadow:var(--sh-soft);padding:12px 14px}
+.stat .v{font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat .l{font-size:12px;color:var(--mut);font-weight:600}
+.stat.ok .v{color:var(--forest)}.stat.ch .v{color:#A86400}
+.notice{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;background:var(--amber-bg);color:#5d3800;border-radius:14px;padding:12px 14px;font-size:14px;font-weight:600}
+.send{display:grid;gap:10px}
+.send .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.copied{font-size:13px;color:var(--forest-d);font-weight:600;min-height:20px;text-align:center}
+pre.msg{white-space:pre-wrap;font-family:var(--f-mono);font-size:12.5px;line-height:1.55;background:#fff;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(14,17,20,.1);padding:14px 16px;margin:10px 0 0;max-height:420px;overflow:auto}
+.list{display:grid;gap:8px}
+.li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:start;background:#fff;border:0;text-align:left;border-radius:14px;box-shadow:var(--sh-soft);padding:12px 14px;cursor:pointer;width:100%}
+.li .cl{width:22px;height:22px;margin-top:1px}
+.li .h{font-weight:700;font-size:14.5px}
+.li .h span{font-weight:500;color:var(--mut)}
+.li .s{display:block;font-size:13px;color:var(--mut)}
+.li .c{grid-column:2/-1;font-size:14px;margin-top:4px;white-space:pre-wrap;color:rgba(17,17,17,.84);border-left:2px solid rgba(14,17,20,.12);padding-left:10px}
+.foot{font-size:12.5px;color:var(--mut2);text-align:center}
+
+/* ---------- picker ---------- */
+.modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:16px;background:rgba(17,17,17,.42);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.mcard{width:min(560px,100%);background:var(--air);border-radius:22px;box-shadow:0 30px 80px -20px rgba(0,0,0,.45);padding:22px 20px 18px;outline:0}
+.mcard h2{margin:8px 0 6px;font-size:26px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.mp{margin:0;font-size:14.5px;color:var(--mut)}
+.who-grid{display:grid;gap:10px;margin-top:18px}
+.pick{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:14px;border:0;text-align:left;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:var(--sh-soft);cursor:pointer;transition:transform .2s var(--e-quint),box-shadow .2s}
+.pick:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(14,17,20,.2),0 10px 24px -14px rgba(14,17,20,.35)}
+.pick[aria-current="true"]{box-shadow:0 0 0 2px var(--forest),var(--sh-soft)}
+.pick .av{width:48px;height:48px;font-size:19px}
+.pick .n{font-size:18px;font-weight:800;letter-spacing:-.01em;display:block}
+.pick .r{font-size:13px;color:var(--mut);display:block}
+.pick .pg{font-size:12.5px;color:var(--forest-d);font-weight:600;display:block}
+.pick .go{color:var(--mut)}
+.pk-close{display:block;margin:14px auto 0;font-size:14px}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:calc(24px + var(--safe-b));transform:translate(-50%,16px);opacity:0;z-index:95;background:#111;color:#fff;font-size:14px;font-weight:600;padding:10px 12px 10px 16px;border-radius:999px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);transition:opacity .25s,transform .35s var(--e-expo);pointer-events:none;white-space:nowrap;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast.up{bottom:calc(var(--ft-h) + var(--safe-b) + 12px)}
+.toast button{border:0;background:rgba(255,255,255,.16);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px;cursor:pointer}
+
+/* ---------- phone tweaks ---------- */
+@media (max-width:599px){
+  .home-link .tt{display:none}
+  .home-link img{height:26px}
+  .hlink span:not(.vh){display:none}
+  .hlink{padding:0;width:40px;justify-content:center}
+  .chip .nm{display:none}
+  .chip{padding:0 5px}
+  .pn-ft .btn{font-size:15px;gap:7px;padding:0 10px}
+  .pc-btns .btn{font-size:14.5px;gap:6px;padding:0 8px}
+  .filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible}
+  .filters .lbl{display:none}
+  .fbtn{height:auto;min-height:50px;flex-direction:column;justify-content:center;gap:0;padding:5px 4px;border-radius:12px;font-size:12px;line-height:1.2}
+  .fbtn b{font-size:17px;order:-1}
+  .fbtn .dot{position:absolute;top:7px;right:7px}
+  .fbtn{position:relative}
+  .pc.dim{display:none}
+  .day:not(:has(.pc:not(.dim))){display:none}
+}
+@media (max-width:400px){ .pc-btns .btn svg{display:none} }
+@media (max-width:370px){
+  .hlink span:not(.vh){display:none}
+  .hlink{padding:0;width:40px;justify-content:center}
+  .pn-ft .btn svg{display:none}
+}
+
+/* ---------- tablet: days wrap into 4 columns ---------- */
+@media (min-width:760px){
+  .home{padding:22px 24px 48px}
+  .intro{grid-template-columns:minmax(0,1.15fr) minmax(300px,1fr);column-gap:28px;align-items:start}
+  .intro > .lead-col{grid-column:1}
+  .intro > .act-col{grid-column:2;grid-row:1/span 2}
+  .filters{margin:0 -24px 8px;padding:10px 24px}
+  .board{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 12px;align-items:start}
+  .day{background:rgba(14,17,20,.028);border-radius:14px;padding:10px 8px 8px}
+  .day h2{flex-wrap:wrap;gap:2px 6px;padding:0 2px}
+  .day h2 span{flex-basis:100%;margin-left:0}
+  .pc{grid-template-columns:1fr;gap:8px;padding:6px 6px 9px}
+  .th{aspect-ratio:auto;height:96px}
+  .pc-b{padding:0 3px}
+  .pc-hook{display:none}
+}
+/* ---------- laptop: side column + full week in 7 columns ---------- */
+@media (min-width:1200px){
+  :root{--top-h:64px}
+  .top-row{padding:0 28px}
+  .home{display:grid;grid-template-columns:292px minmax(0,1fr);gap:24px;padding:24px 28px 40px}
+  .day{padding:9px 5px 6px}
+  .pc{padding:5px 5px 8px}
+  .pc-st{gap:4px}
+  .pc-btns{grid-template-columns:minmax(0,1fr)}
+  .intro .lede{font-size:14.5px}
+  .intro{display:flex;flex-direction:column;gap:14px;margin:0;position:sticky;top:calc(var(--top-h) + 20px);align-self:start}
+  .intro h1{font-size:36px}
+  .filters{margin:0 0 8px;padding:0 0 10px;top:var(--top-h);padding-top:10px}
+  .board{grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+  .th{height:78px}
+  .pc-ch{font-size:12px;gap:5px}
+}
+/* ---------- panel on wider screens ---------- */
+@media (min-width:900px){
+  .panel{width:min(940px,calc(100vw - 180px));box-shadow:-30px 0 80px -40px rgba(0,0,0,.4);border-left:1px solid var(--hair)}
+  .pn-hd{padding:10px 20px}
+  .st-in{padding:8px 20px 10px}
+  .post{grid-template-columns:minmax(0,1fr) 330px;gap:18px 28px;padding:22px 26px 28px;align-items:start}
+  .post .meta-wrap{grid-column:1/-1}
+  .info{position:sticky;top:0}
+  .pn-ft{grid-template-columns:1fr auto auto;align-items:center;padding:12px 26px}
+  .pn-ft .btn{min-width:210px}
+  .pn-ft .kbd{display:block;font-size:12px;color:var(--mut2)}
+  .pn-ft .kbd kbd{font-family:var(--f-mono);font-size:11px;background:#fff;border-radius:5px;padding:1px 6px;box-shadow:inset 0 0 0 1px rgba(14,17,20,.15),0 1px 0 rgba(14,17,20,.12)}
+  .sendv{padding:26px 28px 40px}
+  .who-grid{grid-template-columns:1fr 1fr}
+  .mcard{padding:28px 28px 20px}
+}
+
+
+.syncbar{display:flex;justify-content:center;font-size:12px;font-weight:600;color:var(--mut);padding:0 16px}
+.syncbar span{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;margin-top:6px;border-radius:999px;background:rgba(14,17,20,.045)}
+.syncbar span:before{content:"";width:7px;height:7px;border-radius:50%;background:#b8bec4}
+.syncbar.ok span:before{background:var(--green)}
+.syncbar.busy span:before{background:var(--amber-2)}
+.syncbar.bad span:before{background:#c4553c}
+.syncnote{font-size:12.5px;color:var(--mut);margin:2px 0 0}
+.rbs{display:inline-flex;gap:3px;align-items:center}
+.rb{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:10.5px;font-weight:800;font-style:normal;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(14,17,20,.2);color:var(--mut)}
+.rb.ok{background:var(--green);box-shadow:none;color:#16210a}
+.rb.ch{background:var(--amber-2);box-shadow:none;color:#3a2200}
+.btn.sm2{white-space:normal;min-height:40px;height:auto;padding:8px 12px;font-size:13px;line-height:1.25;width:100%;text-align:center}
+.resend{margin-top:2px}
+.when2{font-weight:500;color:var(--mut);font-size:12px;margin-left:4px}
+.resend-msg{font-size:12.5px;color:var(--mut);margin:6px 0 0}
+
+.wk-nav{display:inline-flex;align-items:center;gap:2px;background:var(--bg2,#f2f4ef);border:1px solid var(--line,#e2e7dc);border-radius:999px;padding:2px;margin-left:6px}
+.wk-nav a{font-size:12px;font-weight:600;color:var(--ink2,#4b5548);text-decoration:none;padding:4px 10px;border-radius:999px;line-height:1.2;white-space:nowrap}
+.wk-nav a:hover{color:var(--ink,#141a12)}
+.wk-nav a.on{background:#fff;color:var(--ink,#141a12);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+@media(max-width:640px){.wk-nav{margin-left:0}.wk-nav a{padding:3px 8px;font-size:11px}}
+
+/* W2 changes: Ayesha's comment and what changed */
+.card.rev{background:var(--amber-bg);box-shadow:inset 0 0 0 1px rgba(138,83,0,.18)}
+.card.rev h3{color:var(--amber)}
+.card.rev p{font-size:15px;line-height:1.5;color:#3a2200}
+.card.rev p::before{content:"\201C"}.card.rev p::after{content:"\201D"}
+.card.chg{box-shadow:inset 0 0 0 1.5px rgba(94,131,31,.35),var(--sh-soft)}
+.card.chg h3{color:var(--forest-d)}
+.card.chg p{font-size:15px;line-height:1.55}
+.revtag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--forest-d);background:oklch(.95 .06 120);border-radius:999px;padding:3px 9px}
+.th .nv.rv{background:var(--forest-d)}
+.pc-rev{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;line-height:1.4;color:#6b4100;background:var(--amber-bg);border-radius:8px;padding:0 3px;border:5px solid var(--amber-bg);margin-top:2px}
+.pc-rev b{font-weight:700}
+</style>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the week</a>
+<header class="top">
+  <div class="top-row">
+    <a class="home-link" href="./" data-act="home" aria-label="Celetel, back to all posts">
+      <img src="assets/brand/celetel-logo-full-colour.svg" width="2260" height="820" alt="Celetel">
+      <span class="tt">W2 changes</span>
+    </a>
+    <nav class="wk-nav" aria-label="Switch week"><a href="../week1/">W1</a><a href="../week2/">W2</a><a href="../week2-changes/" class="on" aria-current="page">W2 Changes</a><a href="../week3/">W3</a></nav>
+    <span class="sp"></span>
+    <a class="hlink" href="../brand/" title="Brand guidelines" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8.5 7.5h7"/></svg><span>Brand guidelines</span><span class="vh"> (opens in a new tab)</span></a>
+    <a class="hlink" id="sheetLink" title="Review log (Google Sheet)" href="https://docs.google.com/spreadsheets/d/1BZPeZsX28RNQaa0AekrIgN8eKF3ZDaQ914KuiGPEj8I/edit" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg><span>Review log (Google Sheet)</span><span class="vh"> (opens in a new tab)</span></a>
+    <button class="chip" id="whoBtn" type="button" data-act="who"><span class="av" id="whoAv"></span><span class="nm" id="whoName"></span></button>
+  </div>
+</header>
+<div class="syncbar" id="syncBar" role="status" aria-live="polite"></div>
+
+<main class="home" id="home"></main>
+
+<div class="scrim" id="scrim" data-act="home"></div>
+<section class="panel" id="panel" aria-labelledby="pnTitle" tabindex="-1">
+  <div class="pn-hd">
+    <button class="back" type="button" data-act="home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All posts</button>
+    <h2 class="pn-title" id="pnTitle"></h2>
+    <span class="sp"></span>
+    <button class="nav" type="button" data-act="prev" aria-label="Previous post"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="nav" type="button" data-act="next" aria-label="Next post"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <nav class="strip" id="strip" aria-label="All 8 revised posts"></nav>
+  <div class="pn-bd" id="pnBody"></div>
+  <div class="pn-ft" id="pnFoot"></div>
+</section>
+
+<div class="modal" id="picker" role="dialog" aria-modal="true" aria-labelledby="pkTitle" hidden>
+  <div class="mcard" tabindex="-1">
+    <div class="eyebrow">Celetel social · Week 2 changes</div>
+    <h2 id="pkTitle">Choose your name to start</h2>
+    <p class="mp">Your answers are saved on this device, separately for each reviewer. Nothing is sent until you send the feedback.</p>
+    <div class="who-grid" id="pkGrid"></div>
+    <button class="linkbtn pk-close" type="button" data-act="closePicker" id="pkClose">Close</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button type="button" id="toastUndo">Undo</button></div>
+
+<script id="data" type="application/json">{"title":"Celetel social, Week 2 changes","week":"Sat 19 Dec – Fri 25 Dec 2026, IST","posts":[{"id":"X-8","channel":"X (@celetelhq)","format":"Image post","date":"2026-12-19","day":"Sat 19 Dec","time":"10:30 IST","copy":"Same platform, different first message:\n\nBFSI: OTPs and fraud alerts\nHealthcare: appointment reminders\nLogistics: delivery slots and ETAs\nReal estate: site-visit confirmations\n\nNone of them sells anything. Each decides whether the customer opens the next one from that number.","why":"Four industries, four first messages, and the point that none of them is a sales message. Enterprise buyers in BFSI, healthcare, logistics and real estate see their own first message named, without any claim from us. The closing line gives a stranger something to take away: the first message is what earns the next open. The image adds one labelled example per industry, so the post is worth keeping even from a zero-follower account.","hashtags":[],"assets":[{"src":"assets/X-8_1600x900.webp","thumb":"assets/thumbs/X-8_1600x900.webp","w":1600,"h":900,"alt":"Same platform, different first message. None of them sells anything. Each decides whether the customer opens the next one from that number. Example: a phone's lock screen with four first messages, each joined to its industry. BFSI, OTPs and fraud alerts, by SMS: Card alert. Card ending 4417 used for ₹2,350 at Kaveri Mart. Not you: Reply BLOCK. Healthcare, appointment reminders, on WhatsApp: Mehta Clinic. Dr Mehta, Tue 22 Dec, 4:30 PM. Reply 1 to confirm. Logistics, delivery slots and ETAs, on WhatsApp: Delivery update. Arriving tomorrow, 10 AM to 1 PM. Reply 2 to change the slot. Real estate, site-visit confirmations, on WhatsApp: Site visit. Site visit confirmed: Sat 26 Dec, 11 AM, Tower B.","sticker":null}],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · If X-1 hasn't gone out by Fri 18 Dec: post X-1 at 10:00 IST today and pin it, then this post at 10:30 IST (week2-drafts, 'The X gap'). Don't catch up the other unposted Week 1 X posts. · Changed from week2-drafts: the closing line 'The channel depends on the moment, not the industry' is replaced, because it restates IG-4's Week 1 line 'Pick the channel by the message, not by habit'. · Image (1600x900): one phone's lock screen holding four example first messages (an SMS card alert and three WhatsApp messages), each joined to its industry, labelled Example. Kaveri Mart is an invented merchant name, not a real business. ₹2,350 is an example amount inside a fraud alert, not a price. · Revised 19 Dec (Ayesha): 'Example Mart' is now Kaveri Mart, an invented Indian merchant name (we don't use a real brand we have no permission to use). 'reply BLOCK' is now 'Reply BLOCK', so all four reply keywords start with a capital R. · Industry list comes from the use cases on celetel.com (master plan X-8).","sheet_id":"X-8 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"Instead of example mart, you can add any real name. Also in BFSI , there's 'reply BLOCK', r is small in rest the reply is with capital R.","what_changed":"‘Example Mart’ is now Kaveri Mart, an invented Indian merchant name that reads like a real shop (we don’t use a real brand without permission). ‘reply BLOCK’ is now ‘Reply BLOCK’, so all four replies start with a capital R. The image is redrawn as a phone lock screen holding the four first messages, each joined to its industry."}},{"id":"IG-9","channel":"Instagram","format":"Carousel, 5 slides (feed post 1 of 2)","date":"2026-12-19","day":"Sat 19 Dec","time":"18:30 IST","copy":"Year-end sale week is when every brand messages the same customers. The ones who asked to hear from you are the ones worth messaging.\n\nThree habits that cost nothing:\n1. Ask at checkout, with two separate boxes: order updates, and offers. Don't tick them for the customer.\n2. Write the yes down: number, date and time, and where they said it.\n3. When someone says stop, stop the offers that day.\n\nThe checkbox wording on slide 2 is an example. Use your own words, and keep it that plain.\n\nCeletel puts WhatsApp, RCS and SMS on one platform. 14-day trial, no card: link in bio.","why":"Sale season plus Meta's per-user marketing limits mean the list matters more than the copy. This is a how-to any store can use today, with no product claim, and every slide carries something to copy: a list with opt-in status, the two checkboxes, an opt-in record, and a STOP handled properly. The opt-in idea has never run as a post (it sat as one line in bench B-3).","hashtags":["#D2CIndia","#WhatsAppAPI","#ecommerceIndia"],"assets":[{"src":"assets/IG-9_slide-1_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-1_1080x1350.webp","w":1080,"h":1350,"alt":"Before the sale message, check they actually said yes. An example sale list: +91 98xxx xx210, said yes at checkout on 12 Dec, opted in. +91 99xxx xx457, said yes on a form on 3 Nov, opted in. +91 97xxx xx082, no record of a yes, don't send. The sale message goes to the first two. Not the third.","sticker":null},{"src":"assets/IG-9_slide-2_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-2_1080x1350.webp","w":1080,"h":1350,"alt":"Habit 1, ask: Ask at checkout, in plain words. Two boxes. Neither ticked for them. An example checkout on a phone, for Saanjh Home, 2 items, cash on delivery: a mobile number field with +91 98xxx xx210 and two unticked checkboxes, Send my order updates on WhatsApp, and Send me offers on WhatsApp, then a Place order button. Notes: two boxes, order updates and offers, asked separately. Default: neither ticked for them. Wording: plain words, in your own voice.","sticker":null},{"src":"assets/IG-9_slide-3_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-3_1080x1350.webp","w":1080,"h":1350,"alt":"Habit 2, record: Write the yes down. Phone number, date and time, and where they said it. An example opt-in record: phone +91 98xxx xx210, 12 Dec 2026 at 6:42 PM, at checkout, said yes to order updates and offers, kept in your own records. Two earlier entries: one from a form on 3 Nov, one from a chat on 8 Dec.","sticker":null},{"src":"assets/IG-9_slide-4_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-4_1080x1350.webp","w":1080,"h":1350,"alt":"Habit 3, stop: Make stop easy. Someone replies STOP to an offer: take them off offers that day. Keep order updates going if they still want them. Example WhatsApp chat on a phone with Saanjh Home: the store sends a year-end sale offer with 'Reply STOP to stop offers'. The customer replies STOP. The store confirms: Done. No more offers from us. You'll still get updates on your orders. Notes: same day, offers off. Still wanted, order updates on.","sticker":null},{"src":"assets/IG-9_slide-5_1080x1350.webp","thumb":"assets/thumbs/IG-9_slide-5_1080x1350.webp","w":1080,"h":1350,"alt":"The rule: A smaller list of people who said yes beats a big list of people who didn't. Recap: 1, ask at checkout, two boxes, neither ticked. 2, write the yes down: number, date and time, where. 3, make stop easy: offers off the same day. WhatsApp, RCS and SMS on one platform. celetel.com, 14-day trial, no card. Official WhatsApp Business API provider.","sticker":null}],"note":"Zero-audience rule (as Week 1 round 2): slide 1 in week2-drafts was a question ('did they actually say yes?'). It is now a statement: 'Before the sale message, check they actually said yes.' · Every store, phone number, chat and offer on the slides is labelled Example. Saanjh Home is an invented store name. Phone numbers are masked (98xxx xx210). '20% off till Sunday' on slide 4 is an example store offer, not a Celetel price. · Revised 19 Dec (Ayesha): +91 98xxx xx210 now said yes on 12 Dec on both slide 1 and slide 3 (slide 3 said 19 Dec). On slide 3 the second earlier entry moves from 14 Dec to 8 Dec, so both earlier entries really are earlier than 12 Dec. Slides 2 and 4 are now shown on a phone (checkout and WhatsApp chat), with the store named Saanjh Home instead of 'Example Store'. · Replaces IG-3 (plan prices, held until Ayesha clears pricing). IG-2 (COD flow) would repeat IG-1. · Instagram account is @celetel.official per the 12 Dec metrics pull; Ranjeet to confirm the bio and link-in-bio URL before posting (link: https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig9).","sheet_id":"IG-9 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"In slide 1 , the first phone number ending with 210 has the date 12 dec, but same number in slide 3 has the date 19 dec.","what_changed":"+91 98xxx xx210 now said yes on 12 Dec on both slide 1 and slide 3. On slide 3 the second earlier entry moves from 14 Dec to 8 Dec, so it is still earlier than 12 Dec. Slides 2 (checkout) and 4 (STOP chat) are now on a phone, with an invented store name, Saanjh Home, instead of ‘Example Store’."}},{"id":"LI-15","channel":"LinkedIn company page","format":"Text only","date":"2026-12-21","day":"Mon 21 Dec","time":"09:30 IST","copy":"Last Monday, 14 December, Meta extended its ban on general-purpose AI assistants on the WhatsApp Business API to most countries, India included. The best-known one, Instinct, now stays on WhatsApp only in Europe, Brazil and Turkey.\n\nMeta's explanation was one sentence: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\"\n\nMeta's rule is aimed at general-purpose assistants. A business answering its own customers about their orders, bookings or accounts is the job the API was built for.\n\nStill, it's a good week for one piece of advice we'd give any client, ourselves included:\n\nDon't build anything that only works if one platform never changes its rules.\n\nThree things worth keeping in your own hands:\n1. Your opt-in records: who said yes, when, and where.\n2. Your customer and order data, in your own systems. The chat should be a window onto that data, not the only copy.\n3. A written copy of your approved templates and their categories, so you could rebuild them quickly if you ever had to.\n\nThat isn't a case against WhatsApp. We're an official WhatsApp Business API provider, and it's the first channel we'd suggest to most Indian businesses. It's a case for knowing which parts of your setup are yours.\n\nReported by Engadget and TechCrunch, 10 December 2026.","why":"The biggest WhatsApp Business API story of the week, while it's still fresh. The reverse psychology is a WhatsApp provider saying 'don't depend on one platform', which builds trust with ops and product leaders without a pitch. Competitors are all launching AI agents, so they can't say this. The three things to keep are practical and stand alone.","hashtags":[],"assets":[],"note":"Posting window: Kriti posts on IG/LI between 11:00 AM and 1:00 PM IST, so this 09:30 IST slot stays outside her window. Ranjeet to confirm the slot with Kriti before scheduling. · Needs Ayesha's OK on a WhatsApp provider commenting on a Meta policy, especially the line 'Meta's rule is aimed at general-purpose assistants'. · Re-open both sources on Mon 21 Dec before posting. 'Last Monday, 14 December' is only right if it posts on Mon 21 Dec; if it moves, change that line. · Safe partner line used exactly: 'official WhatsApp Business API provider'. · NEW. Replaces LI-4 (coupon teardown): its core is the ₹ price gap, which is on hold until pricing is cleared. · Revised 19 Dec (Ayesha): the opening now says Meta 'extended its ban on general-purpose AI assistants' instead of 'removed', because the rule itself took effect in January 2026; 14 December extended it to most countries.","sheet_id":"LI-15 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"Instead of Meta removed can we use Meta extended its ban on general purpose AI... , as the rule already removed in january 2026.","what_changed":"The first line now reads: ‘Last Monday, 14 December, Meta extended its ban on general-purpose AI assistants on the WhatsApp Business API to most countries, India included.’ The rest of the post is unchanged."}},{"id":"X-11","channel":"X (@celetelhq)","format":"Text only","date":"2026-12-21","day":"Mon 21 Dec","time":"10:30 IST","copy":"Don't use WhatsApp for:\n– \"Good morning\" broadcasts\n– 10 promos a week\n– people who never opted in\n– anything you wouldn't want screenshotted\n\nThat's how WhatsApp Business numbers get reported.","why":"Year-end sale week starts today, and 'send more' is everyone's default. A WhatsApp provider telling people what not to send is the reverse-psychology line, and the timing makes it sharper. A short list that stands alone and gets screenshotted.","hashtags":[],"assets":[],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · From master Week 2 (moved from Thu 17 Dec). Revised 19 Dec (Ayesha: 'which number'): the last line now names WhatsApp Business numbers, the business sender numbers that customers can block and report. · Knock-on for Week 4: X-23 ('Every block and every report counts against it') makes a related point. Reword X-23 so it doesn't repeat this one.","sheet_id":"X-11 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"Numbers ? which number? Make it specific whether its business number or what","what_changed":"The last line now names the number: ‘That’s how WhatsApp Business numbers get reported.’"}},{"id":"IG-S5","channel":"Instagram Stories","format":"Story set, 2 frames (link sticker on frame 2), saved to a highlight","date":"2026-12-21","day":"Mon 21 Dec","time":"18:30 IST","copy":"Frame 1: \"Delivery failed\" is three different problems. Same word on the report. Three different fixes. (Example) A store owner's phone, lock screen, three courier notifications, each titled Delivery failed: Order #4471: Customer not available. Nobody home when the courier came. Order #4468: Address incomplete. No landmark or flat number. Order #4459: Refused at the door. Changed their mind, or cash not ready.\nFrame 2: Each one needs its own message, the same day. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider. (Example) The store's WhatsApp Business chats, one same-day message per reason: Rahul S., Not available: Sorry we missed you today. Reply with a time that suits you, and we'll send it then. Ananya, Address incomplete: Please share your landmark and flat number, so the courier finds you tomorrow. Imran K., Refused at the door: Your order is on hold with us. Tell us what changed before it ships back.  [Link sticker on the empty part of the chat list, below the three chats]","why":"Stories are seen mostly by followers, and we have almost none. So, like IG-S1 in Week 1, this set is built for the highlight shelf, where a store owner who visits the profile can read it any day. It splits 'delivery failed' into the three reasons a courier gives, each with its own same-day message. There's nothing to vote on or reply to; the only sticker is the link. It leads into IG-10 on Wednesday without teasing it.","hashtags":[],"assets":[{"src":"assets/IG-S5_frame-1_1080x1920.webp","thumb":"assets/thumbs/IG-S5_frame-1_1080x1920.webp","w":1080,"h":1920,"alt":"\"Delivery failed\" is three different problems. Same word on the report. Three different fixes. Example: A store owner's phone, lock screen, three courier notifications, each titled Delivery failed: Order #4471: Customer not available. Nobody home when the courier came. Order #4468: Address incomplete. No landmark or flat number. Order #4459: Refused at the door. Changed their mind, or cash not ready.","sticker":null},{"src":"assets/IG-S5_frame-2_1080x1920.webp","thumb":"assets/thumbs/IG-S5_frame-2_1080x1920.webp","w":1080,"h":1920,"alt":"Each one needs its own message, the same day. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider. Example: The store's WhatsApp Business chats, one same-day message per reason: Rahul S., Not available: Sorry we missed you today. Reply with a time that suits you, and we'll send it then. Ananya, Address incomplete: Please share your landmark and flat number, so the courier finds you tomorrow. Imran K., Refused at the door: Your order is on hold with us. Tell us what changed before it ships back.","sticker":{"type":"link","label":"celetel.com","y":77.8}}],"note":"Revised 21 Dec brief (Ayesha, 'half of the space looks empty'): both frames rebuilt around a phone that rises from the bottom edge, on a green field that bleeds off the bottom, so the whole 9:16 frame is used. Frame 1 is the store owner's lock screen with three 'Delivery failed' notifications; frame 2 is the store's WhatsApp Business chat list with one same-day message per reason. All text and the link-sticker zone sit between y 297 and 1558 px: clear of the top ~250 px story header and the bottom ~350 px caption and reply bar. Below 1570 px there is only the phone body and the field. · Zero-audience rule (as Week 1 round 2, IG-S1): the week2-drafts version was a poll sticker ('Had an order come back to you this month?' Yes / Not yet) plus a teaser for Wednesday. Both are removed. The new frames stand alone with no question or teaser. · Courier reasons are typical status wording, labelled Example, not quoted from any one courier. Customer names, order numbers and messages are invented examples. A business-started WhatsApp message here needs an approved utility template; an SMS needs a DLT-registered template. · Link sticker: frame 2, centred on the empty part of the chat list below the three chats (y about 1428–1558 px, 74–81%). Use a coloured sticker style (green or black), so it stands out on the white screen. Save both frames to a new 'Deliveries' highlight. · Replaces IG-S3 (poll: WhatsApp only or with SMS backup), which led with the same backup idea as IG-4 and LI-6.","link_sticker":"https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=igs5","frames":["\"Delivery failed\" is three different problems. Same word on the report. Three different fixes. (Example) A store owner's phone, lock screen, three courier notifications, each titled Delivery failed: Order #4471: Customer not available. Nobody home when the courier came. Order #4468: Address incomplete. No landmark or flat number. Order #4459: Refused at the door. Changed their mind, or cash not ready.","Each one needs its own message, the same day. WhatsApp, RCS and SMS on one platform. Official WhatsApp Business API provider. (Example) The store's WhatsApp Business chats, one same-day message per reason: Rahul S., Not available: Sorry we missed you today. Reply with a time that suits you, and we'll send it then. Ananya, Address incomplete: Please share your landmark and flat number, so the courier finds you tomorrow. Imran K., Refused at the door: Your order is on hold with us. Tell us what changed before it ships back."],"sheet_id":"IG-S5 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"Are you sure this layout works for instagram story ? Half of the space looks empty for the phone held.","what_changed":"Both frames are rebuilt so a phone rises from the bottom edge and fills the lower half, on a green field that runs off the bottom. Frame 1: the store owner’s lock screen with three ‘Delivery failed’ notifications. Frame 2: the store’s WhatsApp Business chats, one same-day message per reason, with the link sticker below. All text stays clear of the top story header and the bottom caption and reply bar."}},{"id":"X-29","channel":"X (@celetelhq)","format":"Text only + self-reply (source)","date":"2026-12-22","day":"Tue 22 Dec","time":"10:30 IST","copy":"Sale week on WhatsApp: Meta may hold back a marketing template from someone who's already received too many, from any business (error 131049).\n\nIt depends on how that person reads and how full their inbox is, not on your brand.\n\nSend to people who open. Wait 24h before retrying.","why":"Most marketers only meet this mechanism as an error code in the middle of a sale. Explaining it during sale week is teaching, not selling, and it's specific enough (error 131049, wait 24 hours) to be saved and passed to a developer.","hashtags":[],"assets":[],"note":"Runs only once the X handle is decided (create @celetelhq, or rename the connected @celetel1b4) and X-1, the pin, is live. x.com/celetel is not Celetel and is never used or tagged. · NEW. Replaces X-9 (price post, on hold). · Revised 19 Dec (Ayesha): 'someone who's had too many lately' is now 'someone who's already received too many'. · Source quotes (Meta): 'WhatsApp may limit the number of marketing template messages a WhatsApp user receives from any business…', based on 'recent marketing message read rate and how many messages they currently have in their inbox'; 'wait at least 24 hours before resending'. · Knock-on for Week 3: master X-15 ('Peak-season restraint') makes a similar 'send fewer' point. Retire X-15 or swap in a bench post.","self_reply":"Source, Meta's 'Per-user marketing template message limits': https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits","sheet_id":"X-29 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"Change the statement, from someone who's had too many lately, with someone who's already received too many","what_changed":"Changed as asked: ‘…from someone who’s already received too many, from any business (error 131049).’"}},{"id":"IG-10","channel":"Instagram","format":"Carousel, 5 slides (feed post 2 of 2)","date":"2026-12-23","day":"Wed 23 Dec","time":"18:30 IST","copy":"In gifting and sale weeks, couriers are busy and customers are out. A first delivery attempt gets missed, and the order quietly starts its way back to you.\n\nThe fix is one message, sent the same day, with three simple choices: tomorrow, another time, or a new address. Then the answer has to reach the courier before they try again.\n\nOn WhatsApp this needs an approved utility template. Keep it to the delivery, with no offer in it. The message on slide 3 is an example: the name and wording are made up.\n\n14-day trial, no card: link in bio.","why":"This week's COD and RTO talk on X is about the gap after the first failed attempt. IG-1 (Week 1) covered the messages at order time and out for delivery; this covers the moment after. It's practical and visual, and slide 2 makes the gap obvious. Competitors sell AI calling for this; we give away the one message.","hashtags":["#D2CIndia","#ecommerceIndia","#RTO","#WhatsAppAPI"],"assets":[{"src":"assets/IG-10_slide-1_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-1_1080x1350.webp","w":1080,"h":1350,"alt":"After attempt one: The parcel didn't come back on the last day. It started coming back after attempt one. Example: order #4471 from Saanjh Home, one COD parcel, tracked on a phone. Shipped, Friday 11:20 AM, done. Out for delivery, Monday 9:05 AM, done. Attempt 1: customer not available, Monday 2:14 PM, highlighted. Attempt 2, not yet. Back to you (RTO), not yet. Notes: start here, attempt 1, the courier knows today. Back to you (RTO), where the store usually finds out.","sticker":null},{"src":"assets/IG-10_slide-2_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-2_1080x1350.webp","w":1080,"h":1350,"alt":"The gap: The courier misses the customer. Often the store only hears about it when the parcel is already on its way back. Example: the courier logs 'Attempt 1: customer not available' on Monday at 2:14 PM. Then no message to the customer and no word to the store. The store sees 'Return started (RTO)' on Thursday at 11:30 AM. Three days in between. That's the window.","sticker":null},{"src":"assets/IG-10_slide-3_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-3_1080x1350.webp","w":1080,"h":1350,"alt":"The message: Message the customer the same day. On WhatsApp, this is an approved utility template. Example WhatsApp chat on a phone, from Saanjh Home: Hi Priya, the courier couldn't deliver your order today. Reply 1 to try tomorrow, 2 to pick a time, 3 to change the address. Priya replies 1. The store answers: Thanks, Priya. The courier will try again tomorrow. Notes: when, the same day. What, three simple choices. Keep out, any offer.","sticker":null},{"src":"assets/IG-10_slide-4_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-4_1080x1350.webp","w":1080,"h":1350,"alt":"Close the loop: Pass the answer to the courier before the next attempt. A reply nobody reads is the same as no reply. Example flow: customer replies, Priya: 1, try tomorrow. Your team reads it the same day, in one shared inbox. Courier: reattempt tomorrow, updated before the next run.","sticker":null},{"src":"assets/IG-10_slide-5_1080x1350.webp","thumb":"assets/thumbs/IG-10_slide-5_1080x1350.webp","w":1080,"h":1350,"alt":"Keep this: One message after attempt one. Before attempt two. 1, the courier misses a delivery: attempt one fails. 2, message the customer that day: tomorrow, another time, or a new address. 3, pass the answer to the courier, before attempt two. WhatsApp, RCS and SMS on one platform. 14-day trial, no card. Link in bio. Official WhatsApp Business API provider.","sticker":null}],"note":"Every store, name, chat and timing on the slides is labelled Example ('Three days in between' is the example's timing, not a statistic). Saanjh Home, Priya and order #4471 are invented. No third-party RTO figures are quoted. · Revised 19 Dec (Ayesha: slide 1 said 'customer not reached', slide 2 'customer not available'): every slide, the alt text and IG-S5 now use one status, 'Attempt 1: customer not available'. Slides 1 and 3 are now shown on a phone (order tracking and the WhatsApp chat). · Slide 4 names the shared inbox (a Celetel feature listed on celetel.com and used in Week 1 LI-1). The point stands with any inbox. · Link in bio: https://www.celetel.com/?utm_source=instagram&utm_medium=social&utm_campaign=launch_w2&utm_content=ig10 (homepage, not the pricing page). · NEW. Replaces IG-2 (COD confirmation flow), which would repeat IG-1.","sheet_id":"IG-10 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"slide 1 says customer not reached, but slide 2 says customer not available, check this .","what_changed":"Slides 1 and 2 (and the alt text) now both say ‘Attempt 1: customer not available’, the same wording as IG-S5. Slides 1 (order tracking) and 3 (the WhatsApp message) are now on a phone, with the invented store Saanjh Home."}},{"id":"FB-7","channel":"Facebook","format":"Text with link preview","date":"2026-12-24","day":"Thu 24 Dec","time":"18:30 IST","copy":"A parcel that comes back costs you twice: once to send it, and once to get it back. It often starts with one missed doorstep.\n\nIf you run a small online store, try one habit through the gifting and sale weeks. When the courier reports a failed attempt, message the customer the same day. Give three choices: tomorrow, another time, or a new address. Then pass the answer to the courier before they try again.\n\nIt's a small habit, and it doesn't need a chatbot.\n\nIf you'd like to send that message on WhatsApp, with SMS on the same platform, Celetel has a 14-day trial with no card:\nhttps://www.celetel.com/?utm_source=facebook&utm_medium=social&utm_campaign=launch_w2&utm_content=fb7","why":"Facebook's audience is owner-operators, and the cost of a return suits a plain-text Page post. It's the same moment as IG-10, but a different angle (the cost, and one habit) in different words. The master plan allows that for a second channel. With 1 view on FB-1, this is upkeep, not a growth bet.","hashtags":[],"assets":[],"note":"Revised 19 Dec (Ayesha: the preview said 'Celetel pricing' but the link opens the homepage): the link preview now matches the homepage. Facebook builds the card from the page's own og:title, which on celetel.com is 'Celetel', so the review mock shows celetel.com / Celetel. Re-check with Facebook's Sharing Debugger before posting. · Zero-audience rule: 'Ask one question: tomorrow, another time, or a new address?' is now 'Give three choices: tomorrow, another time, or a new address.' (no question mark in our copy). · Facebook's only post this week. NEW. Replaces FB-2 (a repeat of IG-1) and FB-3 (pricing, held).","link_preview":{"url":"https://www.celetel.com/","domain":"celetel.com","title":"Celetel"},"sheet_id":"FB-7 rev2","revision":{"round":"Week 2 changes","requested_by":"Ayesha","requested":"2026-12-19","comment":"The link preview says celetel pricing, but the link opens to homepage.","what_changed":"The preview now matches the homepage the link opens: celetel.com / Celetel. Facebook takes the title from the homepage’s own share title (og:title), which is ‘Celetel’, so that is what the mock shows. The post copy and link are unchanged."}}]}</script>
+<script>
+(() => {
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const P = D.posts, N = P.length;
+const BY = Object.fromEntries(P.map((p, i) => [p.id, i]));
+const SBY = Object.fromEntries(P.map(p => [p.sheet_id || p.id, p.id]));   // Review log row id ('X-8 rev2') -> post id
+const KEY = 'celetel-week2-changes-approvals-v1';   // separate from the W2 board: these are new decisions on revised posts
+const REVIEWERS = [
+  {name: 'Ranjeet', role: 'Reviews first'},
+  {name: 'Ayesha', role: 'Reviews second'}
+];
+const AV = 'assets/brand/celetel-profile-picture-512.png';
+const LOGO = 'assets/brand/celetel-logo-full-colour.svg';
+const MARK = 'assets/brand/celetel-orbit-mark-full-colour.svg';
+const BRAND_URL = '../brand/';
+const SHEET_URL = 'https://docs.google.com/spreadsheets/d/1BZPeZsX28RNQaa0AekrIgN8eKF3ZDaQ914KuiGPEj8I/edit';
+let WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwFbeD8yT_l76oGpNtHm42P1Po2P273cnlGOIXYwAlhB7fUr2dBhiuU-xl0AdNDZrVcxQ/exec";   // Apps Script web app (.../exec). Set with tools/set_webapp_url.py. Empty = shared reviews off.
+try { const q = new URLSearchParams(location.search).get('webapp'); if (q) WEB_APP_URL = q; } catch (e) {}
+const WEEK = D.week.replace(/, IST$/, '');
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const home = $('#home'), panel = $('#panel'), body = $('#pnBody'), foot = $('#pnFoot'), strip = $('#strip');
+
+/* ---------- icons ---------- */
+const I = {
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  pencil: '<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',
+  heart: '<path d="M12 20s-7.5-4.6-9.3-9.2C1.6 7.6 3.6 4.5 6.9 4.5c2.1 0 3.5 1.2 5.1 3 1.6-1.8 3-3 5.1-3 3.3 0 5.3 3.1 4.2 6.3C19.5 15.4 12 20 12 20z"/>',
+  bubble: '<path d="M20.5 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.4a8.5 8.5 0 1 1 15.6-4.6z"/>',
+  send: '<path d="M21 3L10.5 13.5"/><path d="M21 3l-6.5 18-4-7.5L3 9.5 21 3z"/>',
+  save: '<path d="M6 3.5h12v17l-6-4.5-6 4.5v-17z"/>',
+  dots: '<circle cx="5" cy="12" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><circle cx="19" cy="12" r="1.3" fill="currentColor"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>',
+  like: '<path d="M7 10.5v9.5H3.5v-9.5H7z"/><path d="M7 10.5L11 3c1.7 0 3 1.3 3 3v3h5.1a2 2 0 0 1 2 2.4l-1.3 6.9a2 2 0 0 1-2 1.7H7"/>',
+  repost: '<path d="M17 3l3 3-3 3"/><path d="M4 12v-2a4 4 0 0 1 4-4h12"/><path d="M7 21l-3-3 3-3"/><path d="M20 12v2a4 4 0 0 1-4 4H4"/>',
+  share: '<path d="M13.5 5l7 7-7 7v-4.2C7.6 14.8 4.6 16.6 3 20c.6-6 3.9-10.2 10.5-10.9V5z"/>',
+  views: '<path d="M5 20v-8M12 20V4M19 20v-11"/>',
+  reply: '<path d="M20.5 11.5a8.5 8.5 0 0 1-8.5 8.5H4l2.3-2.6A8.5 8.5 0 1 1 20.5 11.5z"/>',
+  link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+  copy: '<rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/>',
+  download: '<path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M4.5 20h15"/>',
+  wa: '<path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path d="M9.1 8.1c.3-.4.9-.4 1.1.1l.7 1.6c.1.3 0 .6-.2.8l-.5.5c.6 1.3 1.6 2.3 2.9 2.9l.5-.5c.2-.2.5-.3.8-.2l1.6.7c.5.2.5.8.1 1.1-.7.6-1.6.9-2.5.6-2.5-.8-4.4-2.7-5.2-5.2-.2-.9.1-1.8.7-2.4z" fill="currentColor" stroke="none"/>',
+  chevR: '<path d="M9 5l7 7-7 7"/>',
+  chevL: '<path d="M15 5l-7 7 7 7"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  ext: '<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'
+};
+const ic = (n, cls = 'i') => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
+const LOGOS = {
+  li: '<svg class="cl" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0A66C2"/><circle cx="7.3" cy="7.2" r="1.7" fill="#fff"/><rect x="5.8" y="9.8" width="3" height="8.6" fill="#fff"/><path d="M10.9 9.8h2.9v1.3c.5-.9 1.6-1.6 3.1-1.6 2.6 0 3.3 1.6 3.3 4v4.9h-3v-4.3c0-1.1-.2-2-1.4-2-1.2 0-1.9.8-1.9 2.1v4.2h-3z" fill="#fff"/></svg>',
+  x: '<svg class="cl" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#111"/><path d="M16.2 5h2.3l-5 5.8 5.9 8.2h-4.6l-3.6-5-4.2 5H4.7l5.4-6.2L4.5 5h4.7l3.3 4.6L16.2 5zm-.8 12.6h1.3L8.6 6.3H7.2l8.2 11.3z" fill="#fff"/></svg>',
+  ig: '<svg class="cl" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#D62976"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.1" cy="7.9" r=".95" fill="#fff"/></svg>',
+  fb: '<svg class="cl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0866FF"/><path d="M13.3 24v-8.6h2.6l.4-3.2h-3V10.4c0-.9.3-1.6 1.6-1.6h1.6V6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.3H7.5v3.2h2.6V24z" fill="#fff"/></svg>'
+};
+
+/* ---------- helpers ---------- */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function kind(p) {
+  const c = p.channel;
+  if (c.startsWith('LinkedIn')) return 'li';
+  if (c.startsWith('X')) return 'x';
+  if (c.startsWith('Instagram Stories')) return 'story';
+  if (c.startsWith('Instagram')) return /reel/i.test(p.format) ? 'reel' : 'ig';
+  if (c.startsWith('Facebook')) return 'fb';
+  return 'li';
+}
+const logoKey = k => ({li:'li', x:'x', ig:'ig', story:'ig', reel:'ig', fb:'fb'}[k]);
+const chName = p => ({li:'LinkedIn', x:'X', ig:'Instagram', story:'Instagram Stories', reel:'Instagram Reel', fb:'Facebook'}[kind(p)]);
+const chShort = p => ({li:'LinkedIn', x:'X', ig: p.assets.length > 1 ? 'Carousel' : 'Instagram', story:'Story', reel:'Reel', fb:'Facebook'}[kind(p)]);
+const timeShort = p => p.time.replace(/\s*IST$/, '');
+const hook = p => (p.frames ? p.frames[0] : p.copy.split('\n').find(l => l.trim()) || '').trim();
+function rich(s) {
+  // escape, then style links, hashtags and handles (not clickable: no stray visits from a review)
+  let h = esc(s);
+  h = h.replace(/(https?:\/\/[^\s<]+)/g, '<span class="lnk">$1</span>');
+  h = h.replace(/(^|[\s(])(#[\p{L}\p{N}_]+)/gu, '$1<span class="tag">$2</span>');
+  h = h.replace(/(^|[\s(])(@[A-Za-z0-9_]+)/g, '$1<span class="tag">$2</span>');
+  return h;
+}
+const fullCopy = p => p.copy + (p.hashtags && p.hashtags.length ? '\n\n' + p.hashtags.join(' ') : '');
+function fmtStamp(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  return d.toLocaleDateString('en-GB', {day:'numeric', month:'short'}) + ', ' + d.toLocaleTimeString('en-GB', {hour:'2-digit', minute:'2-digit'});
+}
+const DAYS = [...new Set(P.map(p => p.date))].map(dt => ({dt, day: P.find(p => p.date === dt).day, idx: P.map((p, i) => i).filter(i => P[i].date === dt)}));
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+
+/* ---------- state (per device, per reviewer) ---------- */
+function load() {
+  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.r) return s; } catch (e) {}
+  return {reviewer: null, pos: {}, r: {}};
+}
+let S = load();
+let storageOk = true;
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); storageOk = true; scheduleSync(); }
+  catch (e) { if (storageOk) { storageOk = false; toast('This browser is not saving answers. Use Copy before you close it.'); } }
+}
+const rv = (name = S.reviewer) => (S.r[name] ||= {});
+const ent = (id, name = S.reviewer) => name ? (rv(name)[id] ||= {}) : {};
+const peek = (id, name = S.reviewer) => (S.r[name] || {})[id] || {};
+const decision = (id, name = S.reviewer) => peek(id, name).d || null;
+function counts(name = S.reviewer) {
+  let ok = 0, ch = 0;
+  P.forEach(p => { const d = decision(p.id, name); if (d === 'ok') ok++; else if (d === 'ch') ch++; });
+  return {ok, ch, no: N - ok - ch};
+}
+const nextPending = (from = -1) => { for (let k = 1; k <= N; k++) { const i = (from + k + N) % N; if (!decision(P[i].id)) return i; } return -1; };
+const others = () => REVIEWERS.filter(r => r.name !== S.reviewer);
+
+let view = 'home', idx = 0, filter = 'all', reelTimer = null, lastOpen = null;
+
+/* ---------- small UI parts ---------- */
+function stateBadge(d, short) {
+  if (d === 'ok') return `<span class="state ok">${ic('check')}Approved</span>`;
+  if (d === 'ch') return `<span class="state ch">${ic('pencil')}${short ? 'Changes' : 'Changes requested'}</span>`;
+  return `<span class="state no">To review</span>`;
+}
+const stateWord = d => d === 'ok' ? 'approved' : d === 'ch' ? 'changes requested' : 'to review';
+function otherMarks(p) {
+  return others().map(r => { const d = decision(p.id, r.name); if (!d) return '';
+    return `<span class="oth ${d}" title="${esc(r.name)}: ${stateWord(d)}"><i>${esc(r.name[0])}</i>${d === 'ok' ? 'approved' : 'changes'}</span>`; }).join('');
+}
+function rBadges(p) {
+  return `<span class="rbs" aria-label="${REVIEWERS.map(r => r.name + ': ' + stateWord(decision(p.id, r.name))).join('; ')}">${REVIEWERS.map(r => { const d = decision(p.id, r.name);
+    return `<i class="rb ${d || ''}" title="${esc(r.name)}: ${stateWord(d)}">${esc(r.name[0])}</i>`; }).join('')}</span>`;
+}
+function thumb(p, small) {
+  const a = p.assets[0];
+  if (small) return a ? `<img class="p" src="${a.thumb}" alt="" loading="lazy" decoding="async">` : LOGOS[logoKey(kind(p))];
+  if (!a) return `<span class="tx">${esc(p.copy.slice(0, 190))}</span>${LOGOS[logoKey(kind(p))]}`;
+  const cls = a.w > a.h ? 'wide' : a.h / a.w > 1.5 ? 'tall' : '';
+  return `<img src="${a.thumb}" alt="" decoding="async" class="${cls}">`;
+}
+
+/* ---------- home: the week board ---------- */
+function renderHome() {
+  const c = counts(), who = S.reviewer;
+  const byCh = {};
+  P.forEach(p => { const k = chName(p).replace(/ (Stories|Reel)$/, ''); byCh[k] = (byCh[k] || 0) + 1; });
+  const chLine = Object.entries(byCh).map(([k, n]) => `${esc(k)} <b>${n}</b>`).join(' · ');
+  const extras = [];
+  const nStory = P.filter(p => kind(p) === 'story').length, nReel = P.filter(p => kind(p) === 'reel').length;
+  if (nStory) extras.push(plural(nStory, 'story set', 'story sets'));
+  if (nReel) extras.push(plural(nReel, 'reel', 'reels'));
+  const np = who ? nextPending(-1) : 0;
+  const reviewBtn = !who
+    ? `<button class="btn solid" type="button" data-act="who">Choose your name</button>`
+    : np >= 0 ? `<button class="btn solid" type="button" data-open="${P[np].id}">${c.ok + c.ch ? 'Next to review' : 'Start reviewing'}${ic('arrow')}</button>`
+    : `<button class="btn solid" type="button" data-act="send">${ic('check')}All reviewed</button>`;
+  const bar = P.map(p => `<i class="${decision(p.id) || ''}"></i>`).join('');
+  const f = (key, label, n, dot) => `<button class="fbtn" type="button" data-filter="${key}" aria-pressed="${filter === key}">${dot ? `<span class="dot ${dot}"></span>` : ''}${label} <b>${n}</b></button>`;
+
+  home.innerHTML = `<aside class="intro" aria-label="About this week">
+    <div class="lead-col">
+      <div class="eyebrow">Celetel social · Week 2 changes · ${esc(WEEK)}</div>
+      <h1>${N} revised posts for approval</h1>
+      <p class="lede" style="margin-top:10px">Only the posts Ayesha commented on (19 Dec). Each one shows her comment, what changed, and the updated post as it will look on its channel. Approve it or ask for more changes. The full week stays on the W2 board. Drafts only: nothing has been posted.</p>
+    </div>
+    <div class="act-col" style="display:grid;gap:12px">
+      <div class="pcard">
+        <div class="pc-hd">${who ? `<span class="av ${who === REVIEWERS[1].name ? 'second' : ''}">${esc(who[0])}</span><b>${esc(who)}'s review</b>` : `<span class="av none"></span><b>No reviewer chosen yet</b>`}<span class="sp"></span><button class="linkbtn" type="button" data-act="who">${who ? 'Switch' : 'Choose'}</button></div>
+        <div class="bar" aria-hidden="true">${bar}</div>
+        <div class="counts"><span class="ok"><b>${c.ok}</b> approved</span><span class="ch"><b>${c.ch}</b> changes</span><span><b>${c.no}</b> to review</span></div>
+        <div class="pc-btns">${reviewBtn}<button class="btn ghost" type="button" data-act="send">${ic('wa')}Send feedback</button></div>
+        ${resendHtml()}
+      </div>
+      <a class="bcard" href="${BRAND_URL}" target="_blank" rel="noopener"><img src="${MARK}" alt="" width="2000" height="2217"><span><b>Brand guidelines</b><small>Logo, colours, type and the post templates behind this week</small></span><span class="go">${ic('ext')}</span><span class="vh"> (opens in a new tab)</span></a>
+    </div>
+    <div class="lead-col" style="display:grid;gap:10px">
+      <div class="facts">${chLine} · ${esc(extras.join(', '))}<br><b>${DAYS.length}</b> days, times in IST</div>
+      <p class="note">Written for a brand-new account with no audience yet: every post stands on its own and gives something useful. No questions, polls or asks to comment.</p>
+    </div>
+  </aside>
+  <section class="weekcol" aria-label="The week">
+    <div class="filters" role="group" aria-label="Highlight posts"><span class="lbl">Show</span>${f('all', 'All', N)}${f('no', 'To review', c.no, '')}${f('ch', 'Changes', c.ch, 'ch')}${f('ok', 'Approved', c.ok, 'ok')}</div>
+    <div class="board" id="board" tabindex="-1">${DAYS.map(d => `<section class="day" aria-label="${esc(d.day)}">
+      <h2>${esc(d.day.split(' ')[0])} <b>${esc(d.day.split(' ').slice(1).join(' '))}</b><span>${plural(d.idx.length, 'post', 'posts')}</span></h2>
+      <div class="cards">${d.idx.map(i => card(P[i])).join('')}</div></section>`).join('')}</div>
+    <div class="board-end">${N} posts from ${esc(WEEK)} · <a class="linkbtn" href="${BRAND_URL}" target="_blank" rel="noopener">Brand guidelines</a></div>
+  </section>`;
+}
+function card(p) {
+  const d = decision(p.id);
+  const match = filter === 'all' || (filter === 'no' ? !d : d === filter);
+  return `<button class="pc ${d || ''} ${match ? '' : 'dim'}" type="button" data-open="${p.id}" aria-label="${esc(p.id)}, ${esc(chName(p))}, ${esc(p.day)} ${esc(timeShort(p))}, ${stateWord(d)}">
+    <span class="th">${thumb(p)}${d ? `<span class="bd ${d}">${ic(d === 'ok' ? 'check' : 'pencil')}</span>` : ''}${p.versions ? `<span class="nv">2 versions</span>` : ''}${p.revision ? `<span class="nv rv">Revised</span>` : ''}</span>
+    <span class="pc-b">
+      <span class="pc-ch">${LOGOS[logoKey(kind(p))]}<span class="cn">${esc(chShort(p))}</span><span class="t">${esc(timeShort(p))}</span></span>
+      <span class="pc-hook">${esc(hook(p))}</span>${p.revision ? `<span class="pc-rev"><b>Ayesha:</b> ${esc(p.revision.comment)}</span>` : ''}
+      <span class="pc-st">${stateBadge(d, true)}${rBadges(p)}<span class="id">${esc(p.id)}</span></span>
+    </span></button>`;
+}
+
+/* ---------- strip of all posts inside the panel ---------- */
+function renderStrip() {
+  strip.setAttribute('aria-label', `All ${N} posts`);
+  strip.innerHTML = `<div class="st-in">${DAYS.map(d => `<div class="sg"><span class="sd">${esc(d.day.replace(/ Dec$/, ''))}</span><div class="sr">${d.idx.map(i => {
+    const p = P[i], dd = decision(p.id), cur = view === 'post' && i === idx;
+    return `<button class="sb ${dd || ''} ${cur ? 'cur' : ''}" type="button" data-open="${p.id}" aria-label="${esc(p.id)}, ${esc(chName(p))}, ${esc(p.day)} ${esc(timeShort(p))}, ${stateWord(dd)}" ${cur ? 'aria-current="true"' : ''} title="${esc(p.id)} · ${esc(chName(p))} · ${esc(timeShort(p))}"><span class="in">${thumb(p, true)}</span>${dd ? `<span class="dt bd ${dd}">${ic(dd === 'ok' ? 'check' : 'pencil')}</span>` : ''}</button>`;
+  }).join('')}</div></div>`).join('')}</div>`;
+  const cur = $('.sb.cur', strip);
+  if (cur) {
+    const r = cur.getBoundingClientRect(), s = strip.getBoundingClientRect();
+    if (r.left < s.left + 8 || r.right > s.right - 8) strip.scrollLeft += (r.left + r.width / 2) - (s.left + s.width / 2);
+  }
+}
+
+/* ---------- media ---------- */
+function sticker(st) {
+  if (!st) return '';
+  if (st.type === 'link') return `<div class="stk" style="top:${st.y}%"><span class="lstk">${ic('link')}${esc(st.label)}</span></div>`;
+  return '';
+}
+function versionAssets(p) {
+  if (!p.versions) return p.assets;
+  return [p.assets[peek(p.id).v || 0]];
+}
+function gallery(p, mode) {
+  const a = versionAssets(p);
+  const multi = a.length > 1;
+  const slides = a.map((x, i) => `<figure class="sl"><img src="${x.src}" width="${x.w}" height="${x.h}" alt="${esc(x.alt)}" decoding="async" ${i > 0 ? 'loading="lazy"' : 'fetchpriority="high"'} draggable="false">${sticker(x.sticker)}</figure>`).join('');
+  let extra = '';
+  if (multi && mode === 'feed') extra = `<span class="cnt"><span data-cur>1</span>/${a.length}</span>`;
+  if (multi && mode !== 'story' && mode !== 'reel') extra += `<button class="gbtn p" type="button" data-g="-1" aria-label="Previous slide" hidden>${ic('chevL')}</button><button class="gbtn n" type="button" data-g="1" aria-label="Next slide">${ic('chevR')}</button>`;
+  return `<div class="gal" data-n="${a.length}" data-mode="${mode}"><div class="snap" tabindex="${multi ? 0 : -1}" ${multi ? `aria-label="${a.length} slides, swipe to see each"` : ''}>${slides}</div>${extra}</div>`;
+}
+const dots = n => n > 1 ? `<div class="dots" aria-hidden="true">${Array.from({length:n}, (_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>` : '';
+const avImg = (cls = 'mav') => `<img class="${cls}" src="${AV}" alt="" width="512" height="512">`;
+
+function mockLI(p) {
+  return `<div class="mock m-li">
+    <div class="mh">${avImg()}<div><div class="nm">Celetel</div><div class="sub">Company page</div><div class="sub">${esc(p.day)} · ${ic('globe')}</div></div><span class="follow">${ic('plus')} Follow</span></div>
+    <div class="txt">${rich(fullCopy(p))}</div>
+    ${p.assets.length ? gallery(p, 'feed') : ''}
+    <div class="react"><i></i>Reactions</div>
+    <div class="acts"><span>${ic('like')}Like</span><span>${ic('bubble')}Comment</span><span>${ic('repost')}Repost</span><span>${ic('send')}Send</span></div>
+  </div>`;
+}
+function mockX(p) {
+  const head = `<div class="xhd"><b>Celetel</b><span>@celetelhq · ${esc(p.day.replace(/^\w+\s/, ''))}</span></div>`;
+  const acts = `<div class="xacts"><span>${ic('reply')}</span><span>${ic('repost')}</span><span>${ic('heart')}</span><span>${ic('views')}</span><span>${ic('save')}</span></div>`;
+  const reply = p.self_reply ? `<div class="xreply"><div class="xrow">${avImg()}<div>${head}<div class="txt">${rich(p.self_reply)}</div>${acts}</div></div></div>` : '';
+  return `<div class="mock m-x"><div class="xrow ${reply ? 'thread' : ''}"><div class="av-col">${avImg()}</div><div>${head}<div class="txt">${rich(fullCopy(p))}</div>${p.assets.length ? gallery(p, 'x') : ''}${acts}</div></div>${reply}</div>`;
+}
+function mockFB(p) {
+  const m = p.copy.match(/https?:\/\/[^\s]+/);
+  const lp = !p.assets.length && m ? `<div class="lp"><div class="lp-img"><img src="${LOGO}" alt="" width="2260" height="820"></div><div class="lp-meta"><div class="d">${esc((p.link_preview && p.link_preview.domain) || new URL(m[0]).hostname.replace(/^www\./, ''))}</div><div class="t">${esc((p.link_preview && p.link_preview.title) || 'Celetel')}</div></div></div>` : '';
+  return `<div class="mock m-fb">
+    <div class="mh">${avImg()}<div><div class="nm">Celetel</div><div class="sub">${esc(p.day)} at ${esc(timeShort(p))} · ${ic('globe')}</div></div><span class="more">${ic('dots')}</span></div>
+    <div class="txt">${rich(fullCopy(p))}</div>
+    ${p.assets.length ? gallery(p, 'feed') : lp}
+    <div class="fb-react"><span>Reactions</span><span>Comments · Shares</span></div>
+    <div class="acts"><span>${ic('like')}Like</span><span>${ic('bubble')}Comment</span><span>${ic('share')}Share</span></div>
+  </div>`;
+}
+function mockIG(p) {
+  return `<div class="mock m-ig">
+    <div class="mh">${avImg()}<div class="nm">celetel</div><span class="more">${ic('dots')}</span></div>
+    ${gallery(p, 'feed')}
+    ${dots(p.assets.length)}
+    <div class="igacts">${ic('heart')}${ic('bubble')}${ic('send')}<span class="sv">${ic('save')}</span></div>
+    <div class="cap txt"><b>celetel</b>${rich(fullCopy(p))}<div class="dt">${esc(p.day)}</div></div>
+  </div>`;
+}
+function mockStory(p) {
+  const n = p.assets.length;
+  return `<div class="phone">
+    ${gallery(p, 'story')}
+    <div class="st-top"><div class="st-segs">${Array.from({length:n}, (_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
+      <div class="st-who">${avImg('')}celetel <span>${esc(timeShort(p))}</span></div></div>
+    ${n > 1 ? `<button class="tapz p" type="button" data-g="-1" aria-label="Previous frame"></button><button class="tapz n" type="button" data-g="1" aria-label="Next frame"></button>` : ''}
+    <div class="st-bot"><span class="reply">Send message</span>${ic('heart')}${ic('send')}</div>
+  </div>`;
+}
+const playIcon = on => on ? '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5l13 7.5-13 7.5z"/></svg>';
+function mockReel(p) {
+  const first = p.copy.split('\n')[0];
+  return `<div class="phone">
+    ${gallery(p, 'reel')}
+    <span class="rl-tag">Reel preview</span>
+    <button class="tapz p" type="button" data-g="-1" aria-label="Previous key frame"></button><button class="tapz n" type="button" data-g="1" aria-label="Next key frame"></button>
+    <button class="play" type="button" data-act="play" aria-label="Play the reel preview">${playIcon(false)}<span>Play</span></button>
+    <div class="rl-side">${ic('heart')}${ic('bubble')}${ic('send')}${ic('dots')}</div>
+    <div class="rl-cap"><div class="rw">${avImg('')}celetel</div><div class="one">${esc(first)}</div></div>
+    <div class="rl-prog"><i></i></div>
+  </div>`;
+}
+function mock(p) {
+  switch (kind(p)) {
+    case 'li': return mockLI(p);
+    case 'x': return mockX(p);
+    case 'fb': return mockFB(p);
+    case 'ig': return mockIG(p);
+    case 'story': return mockStory(p);
+    case 'reel': return mockReel(p);
+  }
+}
+
+/* ---------- post view (in the panel) ---------- */
+function otherReview(p) {
+  return others().map(r => {
+    const e = peek(p.id, r.name);
+    if (!e.d && !e.c) return '';
+    return `<div class="card other ${e.d === 'ch' ? 'ch' : ''}"><div class="who">${esc(r.name)}'s review ${e.d ? stateBadge(e.d) : ''}${e.t ? `<span class="when2"> ${esc(fmtStamp(e.t))}</span>` : ''}</div>${e.c ? `<p>${esc(e.c)}</p>` : ''}</div>`;
+  }).join('');
+}
+function renderPost(dir) {
+  stopReel();
+  const p = P[idx], k = kind(p), e = peek(p.id), d = e.d || null;
+  $('#pnTitle').innerHTML = `Post <b>${idx + 1}</b> of ${N}`;
+  const vers = p.versions ? `<div class="vers" role="group" aria-label="Version">${p.versions.map((v, i) => `<button type="button" data-ver="${i}" aria-pressed="${(e.v || 0) === i}">${esc(v)}</button>`).join('')}</div><div class="vers-lbl">Two versions of this post. Switch to compare.</div>` : '';
+  const fctl = (k === 'reel' || k === 'story') ? `<div class="fctl"><button class="nav" type="button" data-fs="-1" aria-label="Previous frame">${ic('chevL')}</button><span class="kf" id="kf">${k === 'reel' ? 'Key frame' : 'Frame'} 1 of ${p.assets.length}</span><button class="nav" type="button" data-fs="1" aria-label="Next frame">${ic('chevR')}</button></div>` : '';
+  const copyCard = k === 'story'
+    ? `<div class="card paper"><h3>Text on the frames</h3><ol class="frames">${(p.frames || []).map(f => `<li><span>${esc(f)}</span></li>`).join('')}</ol>${p.link_sticker ? `<div class="kv"><b>Link sticker goes to</b><br>${esc(p.link_sticker)}</div>` : ''}</div>`
+    : k === 'reel' ? `<div class="card paper"><h3>Caption</h3><div class="txt" style="font-size:14.5px">${rich(fullCopy(p))}</div></div>` : '';
+  const lpNote = k === 'fb' && !p.assets.length ? `<div class="cap-note">Facebook builds the link preview from the page itself, so its picture and title may differ.</div>` : '';
+  const xCount = p.x_weighted_chars ? `<div class="xcount">${p.x_weighted_chars} of 280 characters</div>` : '';
+  const alts = p.assets.length ? `<details class="alt"><summary>Image descriptions (alt text)</summary><ol>${p.assets.map(a => `<li>${esc(a.alt)}</li>`).join('')}</ol></details>` : '';
+
+  body.innerHTML = `<article class="post ${dir > 0 ? 'enter-r' : dir < 0 ? 'enter-l' : ''}" aria-label="${esc(p.id)}, post ${idx + 1} of ${N}">
+    <div class="meta-wrap">
+      <div class="meta"><span class="ch-badge">${LOGOS[logoKey(k)]}${esc(chName(p))}</span><span class="when"><b>${esc(p.day)}</b> · ${esc(p.time)}</span><span class="pid">${esc(p.id)}</span><span class="revtag">Revised</span>${stateBadge(d)}</div>
+      <div class="fmt">${esc(p.format)}</div>
+    </div>
+    <div class="stage">${vers}${mock(p)}${fctl}${xCount}${lpNote}</div>
+    <div class="info">
+      ${p.revision ? `<div class="card rev"><h3>Ayesha's comment · 19 Dec</h3><p>${esc(p.revision.comment)}</p></div><div class="card chg"><h3>What changed</h3><p>${esc(p.revision.what_changed)}</p></div>` : ''}
+      <div class="card why"><h3>Why this post</h3><p>${esc(p.why)}</p></div>
+      ${copyCard}
+      <div id="otherRev">${otherReview(p)}</div>
+      <div class="card cmt">
+        <label for="cmt"><h3 style="margin:0">Your comment</h3><span class="saved" id="saved">Saved</span></label>
+        <textarea id="cmt" placeholder="${d === 'ch' ? 'Say what should change.' : 'Optional for Approve. Needed for Request changes.'}">${esc(e.c || '')}</textarea>
+        <div class="hint" id="hint">Write what should change, then tap Request changes again.</div>
+        ${d ? `<div class="decided">${d === 'ok' ? 'Approved' : 'Changes requested'} ${esc(fmtStamp(e.t))} · <button class="linkbtn" type="button" data-act="clear">Clear decision</button></div>` : ''}
+      </div>
+      ${alts}
+    </div>
+  </article>`;
+  renderFoot();
+  bindGallery();
+  bindComment(p);
+  renderStrip();
+  body.scrollTop = 0;
+  $$('[data-act="prev"]', panel).forEach(b => b.disabled = idx === 0);
+  $$('[data-act="next"]', panel).forEach(b => { b.disabled = false; b.setAttribute('aria-label', idx === N - 1 ? 'Send feedback' : 'Next post'); });
+  const nx = P[idx + 1]; if (nx && nx.assets.length) { const im = new Image(); im.src = versionAssets(nx)[0].src; }
+  if (S.reviewer) { S.pos[S.reviewer] = idx; save(); }
+}
+function renderFoot() {
+  if (view !== 'post') { foot.hidden = true; $('#toast').classList.remove('up'); return; }
+  foot.hidden = false; $('#toast').classList.add('up');
+  const d = decision(P[idx].id);
+  foot.innerHTML = `<span class="kbd"><kbd>←</kbd> <kbd>→</kbd> move between posts · <kbd>Esc</kbd> all posts</span>
+    <button class="btn ghost" type="button" data-act="changes" aria-pressed="${d === 'ch'}">${ic('pencil')}Request changes</button>
+    <button class="btn solid" type="button" data-act="approve" aria-pressed="${d === 'ok'}">${ic('check')}${d === 'ok' ? 'Approved' : 'Approve'}</button>`;
+}
+
+function bindComment(p) {
+  const ta = $('#cmt'); if (!ta) return;
+  let t;
+  const store = () => { if (!S.reviewer) return; const e = ent(p.id); if (ta.value.trim()) e.c = ta.value; else delete e.c; save(); };
+  ta.addEventListener('input', () => {
+    $('#hint').classList.remove('on'); ta.classList.remove('need');
+    clearTimeout(t);
+    t = setTimeout(() => { store(); if (!S.reviewer) return; const s = $('#saved'); s.classList.add('on'); setTimeout(() => s.classList.remove('on'), 1200); }, 350);
+  });
+  ta.addEventListener('focus', () => { if (!S.reviewer) openPicker(); });
+  ta.addEventListener('blur', store);
+}
+
+function bindGallery() {
+  $$('.gal', body).forEach(g => {
+    const sn = $('.snap', g), n = +g.dataset.n, mode = g.dataset.mode;
+    const root = g.closest('.phone, .mock') || g.parentElement;
+    const update = () => {
+      const i = Math.round(sn.scrollLeft / Math.max(1, sn.clientWidth));
+      const cur = $('[data-cur]', g); if (cur) cur.textContent = i + 1;
+      $$('.dots i', root).forEach((d, j) => d.classList.toggle('on', j === i));
+      $$('.st-segs i', root).forEach((d, j) => { d.classList.toggle('on', j === i); d.classList.toggle('done', j < i); });
+      const pb = $('.gbtn.p', g), nb = $('.gbtn.n', g);
+      if (pb) pb.hidden = i <= 0; if (nb) nb.hidden = i >= n - 1;
+      const kf = $('#kf'); if (kf && (mode === 'reel' || mode === 'story')) kf.textContent = `${mode === 'reel' ? 'Key frame' : 'Frame'} ${i + 1} of ${n}`;
+      $$('[data-fs]', body).forEach(b => b.disabled = (+b.dataset.fs < 0 ? i <= 0 : i >= n - 1));
+      g.dataset.i = i;
+    };
+    sn.addEventListener('scroll', () => { cancelAnimationFrame(sn._r); sn._r = requestAnimationFrame(update); }, {passive: true});
+    sn.addEventListener('keydown', ev => {
+      if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') { ev.preventDefault(); ev.stopPropagation(); step(g, ev.key === 'ArrowRight' ? 1 : -1); }
+    });
+    $$('[data-g]', root).forEach(b => b.addEventListener('click', ev => { ev.stopPropagation(); if (mode === 'reel') stopReel(); step(g, +b.dataset.g); }));
+    if (mode === 'reel') sn.addEventListener('pointerdown', () => stopReel());
+    if (mode === 'reel' || mode === 'story') $$('[data-fs]', body).forEach(b => b.addEventListener('click', () => { stopReel(); step(g, +b.dataset.fs); }));
+    update();
+  });
+}
+function step(g, d) {
+  const sn = $('.snap', g), n = +g.dataset.n;
+  const i = Math.max(0, Math.min(n - 1, (+g.dataset.i || 0) + d));
+  sn.scrollTo({left: i * sn.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+}
+/* reel preview player: steps through the key frames at the edit's timings */
+function playReel() {
+  const p = P[idx]; const g = $('.gal[data-mode="reel"]', body); if (!g) return;
+  const btn = $('.play', body), bar = $('.rl-prog i', body);
+  if (reelTimer) { stopReel(); return; }
+  const times = p.reel_times || p.assets.map(() => 3.5);
+  const total = times.reduce((a, b) => a + b, 0);
+  const sn = $('.snap', g);
+  sn.scrollTo({left: 0});
+  const t0 = performance.now();
+  btn.innerHTML = playIcon(true) + '<span>Pause</span>'; btn.setAttribute('aria-label', 'Pause the reel preview');
+  const tick = () => {
+    const el = (performance.now() - t0) / 1000;
+    if (el >= total) { bar.style.width = '100%'; stopReel(true); return; }
+    let acc = 0, f = 0; for (; f < times.length; f++) { acc += times[f]; if (el < acc) break; }
+    if (+g.dataset.i !== f) sn.scrollTo({left: f * sn.clientWidth, behavior: 'smooth'});
+    bar.style.width = (el / total * 100) + '%';
+    reelTimer = requestAnimationFrame(tick);
+  };
+  reelTimer = requestAnimationFrame(tick);
+}
+function stopReel(done) {
+  if (reelTimer) cancelAnimationFrame(reelTimer);
+  reelTimer = null;
+  const btn = $('.play', body);
+  if (btn) { btn.innerHTML = playIcon(false) + `<span>${done ? 'Replay' : 'Play'}</span>`; btn.setAttribute('aria-label', 'Play the reel preview'); }
+}
+
+/* ---------- send view (in the panel) ---------- */
+function buildText() {
+  const name = S.reviewer, c = counts(name);
+  const line = p => `${p.id} · ${chName(p)} · ${p.day}, ${p.time}`;
+  const verOf = p => p.versions ? ` [version: ${p.versions[peek(p.id, name).v || 0]}]` : '';
+  const by = d => P.filter(p => decision(p.id, name) === d);
+  const out = [];
+  out.push(`Celetel social, Week 2 changes (${WEEK})`);
+  out.push(`Revised after Ayesha's comments of 19 Dec`);
+  out.push(`Review by ${name}, ${fmtStamp(new Date().toISOString())}`);
+  out.push(`Approved ${c.ok} · Changes requested ${c.ch} · Not reviewed ${c.no} (of ${N})`);
+  const ch = by('ch');
+  if (ch.length) {
+    out.push('', `CHANGES REQUESTED (${ch.length})`);
+    ch.forEach(p => { out.push(`- ${line(p)}${verOf(p)}`); const cm = peek(p.id, name).c; out.push(cm ? cm.trim().split('\n').map(l => '  ' + l).join('\n') : '  (no note)'); });
+  }
+  const ok = by('ok');
+  if (ok.length) {
+    out.push('', `APPROVED (${ok.length})`);
+    ok.forEach(p => { out.push(`- ${line(p)}${verOf(p)}`); const cm = peek(p.id, name).c; if (cm && cm.trim()) out.push(cm.trim().split('\n').map(l => '  Note: ' + l).join('\n')); });
+  }
+  const no = by(null);
+  if (no.length) {
+    out.push('', `NOT REVIEWED YET (${no.length})`);
+    no.forEach(p => { out.push(`- ${line(p)}`); const cm = peek(p.id, name).c; if (cm && cm.trim()) out.push('  Note: ' + cm.trim()); });
+  }
+  const oth = others().map(r => {
+    const rows = P.filter(p => { const e = peek(p.id, r.name); return e.d || (e.c && e.c.trim()); });
+    if (!rows.length) return null;
+    return [`${r.name.toUpperCase()}'S REVIEW (${rows.length})`].concat(rows.map(p => { const e = peek(p.id, r.name);
+      return `- ${p.id}: ${e.d === 'ok' ? 'approved' : e.d === 'ch' ? 'changes requested' : 'note'}${e.c && e.c.trim() ? ' - ' + e.c.trim().replace(/\n+/g, ' ') : ''}`; })).join('\n');
+  }).filter(Boolean);
+  if (oth.length) out.push('', ...oth);
+  return out.join('\n');
+}
+function renderSend() {
+  stopReel();
+  $('#pnTitle').innerHTML = `<b>Send feedback</b>`;
+  $$('[data-act="prev"]', panel).forEach(b => b.disabled = false);
+  $$('[data-act="next"]', panel).forEach(b => { b.disabled = true; b.setAttribute('aria-label', 'Next post'); });
+  renderFoot(); renderStrip();
+  if (!S.reviewer) {
+    body.innerHTML = `<section class="sendv"><div class="eyebrow">Week 2 changes review</div><h2>Choose your name first.</h2><p class="lede">The feedback is sent under the reviewer's name.</p><button class="btn solid" type="button" data-act="who">Choose your name</button></section>`;
+    return;
+  }
+  const name = S.reviewer, c = counts(name);
+  const np = nextPending(-1);
+  const head = c.no === 0 ? `All ${N} reviewed. <em>Send it over.</em>` : c.ok + c.ch ? `${c.ok + c.ch} of ${N} reviewed so far.` : `Nothing reviewed yet.`;
+  const rows = P.map(p => {
+    const e = peek(p.id, name);
+    return `<button class="li" type="button" data-open="${p.id}">${LOGOS[logoKey(kind(p))]}<span><span class="h">${esc(p.id)} <span>${esc(chName(p))}</span></span><span class="s">${esc(p.day)} · ${esc(p.time)}${p.versions ? ' · ' + esc(p.versions[e.v || 0]) : ''}</span></span>${stateBadge(e.d)}${e.c ? `<div class="c">${esc(e.c.trim())}</div>` : ''}</button>`;
+  }).join('');
+  body.innerHTML = `<section class="sendv">
+    <div><div class="eyebrow">Week 2 changes review · ${esc(name)}</div><h2>${head}</h2></div>
+    <div class="stats"><div class="stat ok"><div class="v">${c.ok}</div><div class="l">Approved</div></div><div class="stat ch"><div class="v">${c.ch}</div><div class="l">Changes requested</div></div><div class="stat"><div class="v">${c.no}</div><div class="l">To review</div></div></div>
+    ${c.no ? `<div class="notice"><span>${plural(c.no, 'post still needs', 'posts still need')} a decision. You can send now and finish later.</span><button class="btn ghost sm" type="button" data-open="${P[np].id}" style="padding:0 14px">Review ${c.no > 1 ? 'next' : 'it'}</button></div>` : ''}
+    <div class="send">
+      <a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener noreferrer">${ic('wa')}Send feedback on WhatsApp</a>
+      <div class="row"><button class="btn ghost sm" type="button" data-act="copy">${ic('copy')}Copy</button><button class="btn ghost sm" type="button" data-act="download">${ic('download')}Download .txt</button></div>
+      <div class="copied" id="copied" aria-live="polite"></div>
+      <details class="alt"><summary>See the message</summary><pre class="msg" id="msg"></pre></details>
+    </div>
+    <div class="list">${rows}</div>
+    ${resendHtml()}
+    <div class="foot">${WEB_APP_URL ? 'Answers are shared through the Review log sheet, so Ayesha and Ranjeet see each other\'s decisions and notes. A copy is also kept on this device.' : 'Each reviewer\'s answers are kept separately on this device until shared reviews are connected. Switch reviewer from the top bar.'}</div>
+  </section>`;
+  const txt = buildText();
+  $('#msg').textContent = txt;
+  $('#waBtn').href = 'https://wa.me/?text=' + encodeURIComponent(txt);
+  body.scrollTop = 0;
+}
+
+/* ---------- routing: #post/ID, #send, or home. Each has its own history entry, so Back works ---------- */
+const panelOpen = () => panel.classList.contains('on');
+function parse() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith('post/') && BY[h.slice(5)] !== undefined) return {v: 'post', i: BY[h.slice(5)]};
+  if (h === 'send') return {v: 'send'};
+  return {v: 'home'};
+}
+function route(dir = 0) {
+  const r = parse();
+  if (r.v === 'home') {
+    if (view !== 'home') closePanel();
+    view = 'home'; renderHome(); return;
+  }
+  const wasOpen = panelOpen();
+  if (r.v === 'post') { view = 'post'; idx = r.i; lastOpen = P[idx].id; renderPost(wasOpen ? dir : 0); }
+  else { view = 'send'; renderSend(); }
+  if (!wasOpen) openPanel();
+}
+function goTo(hash, dir = 0) {
+  // From the board: a new history entry (so Back returns to the board). Inside the panel: replace it.
+  if (panelOpen()) history.replaceState(history.state, '', hash);
+  else history.pushState({panel: 1}, '', hash);
+  route(dir);
+}
+function goHome() {
+  if (!panelOpen() && view === 'home') { window.scrollTo({top: 0, behavior: 'smooth'}); return; }
+  if (history.state && history.state.panel) history.back();
+  else { history.replaceState(null, '', location.pathname + location.search); route(); }
+}
+function openPanel() {
+  renderHome();
+  home.inert = true;
+  document.body.classList.add('locked');
+  $('#scrim').classList.add('on'); panel.classList.add('on');
+  setTimeout(() => panel.focus({preventScroll: true}), 30);
+}
+function closePanel() {
+  stopReel();
+  home.inert = false;
+  document.body.classList.remove('locked');
+  $('#scrim').classList.remove('on'); panel.classList.remove('on');
+  $('#toast').classList.remove('up');
+  renderHome();
+  const c = lastOpen && $(`.pc[data-open="${lastOpen}"]`);
+  if (c) { c.focus({preventScroll: true}); const r = c.getBoundingClientRect(); if (r.top < 120 || r.bottom > innerHeight) c.scrollIntoView({block: 'center'}); }
+}
+addEventListener('popstate', () => route());
+addEventListener('hashchange', () => route());
+
+function go(d) {
+  if (view === 'send') { if (d < 0) goTo('#post/' + P[N - 1].id, -1); return; }
+  if (view !== 'post') return;
+  const ni = idx + d;
+  if (ni < 0) return;
+  if (ni >= N) return goTo('#send', 1);
+  goTo('#post/' + P[ni].id, d);
+}
+
+/* ---------- reviewer picker ---------- */
+let afterPick = null;
+function openPicker(then) {
+  afterPick = then || null;
+  $('#pkGrid').innerHTML = REVIEWERS.map((r, i) => { const c = counts(r.name); const done = c.ok + c.ch;
+    return `<button class="pick" type="button" data-reviewer="${r.name}" ${S.reviewer === r.name ? 'aria-current="true"' : ''}><span class="av ${i ? 'second' : ''}">${r.name[0]}</span>
+      <span><span class="n">${r.name}</span><span class="r">${i + 1}. ${r.role}</span>${done ? `<span class="pg">${done} of ${N} reviewed</span>` : ''}</span><span class="go">${ic('arrow')}</span></button>`; }).join('');
+  $('#pkClose').textContent = S.reviewer ? 'Keep ' + S.reviewer : 'Just look around for now';
+  $('#picker').hidden = false;
+  setTimeout(() => $('.pick', $('#picker')).focus(), 30);
+}
+function closePicker() { $('#picker').hidden = true; afterPick = null; }
+function setReviewer(name) {
+  S.reviewer = name; save();
+  const then = afterPick;
+  closePicker(); chrome();
+  if (view === 'post') renderPost(0); else if (view === 'send') renderSend();
+  renderHome();
+  toast(`Reviewing as ${name}`);
+  if (then) then();
+}
+function chrome() {
+  const w = S.reviewer;
+  $('#whoAv').textContent = w ? w[0] : '';
+  $('#whoAv').className = 'av' + (!w ? ' none' : w === REVIEWERS[1].name ? ' second' : '');
+  $('#whoName').textContent = w || 'Choose reviewer';
+  $('#whoBtn').setAttribute('aria-label', w ? `Reviewer: ${w}. Switch reviewer` : 'Choose who is reviewing');
+}
+
+/* ---------- toast ---------- */
+let undoFn = null, toastT;
+function toast(msg, undo) {
+  $('#toastMsg').textContent = msg;
+  undoFn = undo || null;
+  $('#toastUndo').hidden = !undo;
+  $('#toast').classList.add('on');
+  clearTimeout(toastT); toastT = setTimeout(() => $('#toast').classList.remove('on'), undo ? 4200 : 2400);
+}
+$('#toastUndo').addEventListener('click', () => { if (undoFn) undoFn(); $('#toast').classList.remove('on'); });
+
+/* ---------- decisions ---------- */
+let advT;
+function decide(kindOf) {
+  if (!S.reviewer) return openPicker(() => decide(kindOf));
+  const p = P[idx], e = ent(p.id), ta = $('#cmt');
+  if (ta) { if (ta.value.trim()) e.c = ta.value; else delete e.c; }
+  if (kindOf === 'ch' && !(e.c && e.c.trim())) {
+    ta.classList.remove('need'); void ta.offsetWidth; ta.classList.add('need');
+    $('#hint').classList.add('on');
+    ta.scrollIntoView({block: 'center', behavior: 'smooth'});
+    ta.focus({preventScroll: true});
+    return;
+  }
+  const prev = {d: e.d, t: e.t}, at = idx;
+  e.d = kindOf; e.t = new Date().toISOString(); save();
+  renderFoot(); renderStrip(); renderHome();
+  toast(`${p.id} ${kindOf === 'ok' ? 'approved' : 'sent back for changes'}`, () => {
+    clearTimeout(advT);
+    const x = ent(p.id); if (prev.d) { x.d = prev.d; x.t = prev.t; } else { delete x.d; delete x.t; } save();
+    renderHome();
+    if (view === 'post' && idx === at) { renderPost(0); renderHome(); } else goTo('#post/' + p.id, -1);
+  });
+  clearTimeout(advT);
+  advT = setTimeout(() => { if (view === 'post' && idx === at) go(1); }, 650);
+}
+
+/* ---------- copy / download ---------- */
+async function copyText() {
+  const t = buildText();
+  let ok = false;
+  try { if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(t); ok = true; } } catch (e) {}
+  if (!ok) {
+    const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length);
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+  }
+  $('#copied').textContent = ok ? 'Copied. Paste it anywhere.' : 'Could not copy here. Open "See the message" and copy it by hand.';
+  if (!ok) $('.send details').open = true;
+}
+function download() {
+  const t = buildText();
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([t], {type: 'text/plain;charset=utf-8'}));
+  a.download = `celetel-week2-changes-feedback-${S.reviewer.toLowerCase()}.txt`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  $('#copied').textContent = 'Downloaded.';
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', ev => {
+  const t = ev.target.closest('[data-act],[data-open],[data-reviewer],[data-ver],[data-filter]');
+  if (!t) return;
+  if (t.dataset.reviewer) return setReviewer(t.dataset.reviewer);
+  if (t.dataset.open) { const i = BY[t.dataset.open]; return goTo('#post/' + t.dataset.open, view === 'post' ? (i > idx ? 1 : -1) : 0); }
+  if (t.dataset.filter) {
+    filter = t.dataset.filter; renderHome();
+    const b = $('#board'), f = $('.filters');
+    if (b.getBoundingClientRect().top < f.getBoundingClientRect().bottom) window.scrollTo({top: scrollY + b.getBoundingClientRect().top - f.getBoundingClientRect().bottom - 8});
+    return;
+  }
+  if (t.dataset.ver !== undefined) {
+    if (!S.reviewer) return openPicker();
+    const keep = $('#cmt') ? $('#cmt').value : null;
+    ent(P[idx].id).v = +t.dataset.ver; save();
+    renderPost(0); if (keep !== null) $('#cmt').value = keep;
+    return;
+  }
+  switch (t.dataset.act) {
+    case 'home': ev.preventDefault(); return goHome();
+    case 'prev': return go(-1);
+    case 'next': return go(1);
+    case 'approve': return decide('ok');
+    case 'changes': return decide('ch');
+    case 'clear': { const e = ent(P[idx].id); delete e.d; delete e.t; save(); renderPost(0); renderHome(); return; }
+    case 'play': return playReel();
+    case 'send': return goTo('#send');
+    case 'who': return openPicker();
+    case 'closePicker': return closePicker();
+    case 'resend': return resendAll();
+    case 'copy': return copyText();
+    case 'download': return download();
+  }
+});
+$('#picker').addEventListener('click', ev => { if (ev.target.id === 'picker') closePicker(); });
+
+document.addEventListener('keydown', ev => {
+  if (!$('#picker').hidden) {
+    if (ev.key === 'Escape') closePicker();
+    if (ev.key === 'Tab') { const f = $$('#picker button'); const first = f[0], last = f[f.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+      else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); } }
+    return;
+  }
+  if (ev.key === 'Escape') {
+    if (ev.target.matches('textarea')) { ev.target.blur(); return; }
+    if (panelOpen()) goHome();
+    return;
+  }
+  if (!panelOpen() || ev.target.matches('textarea,input,[contenteditable]') || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+  if (ev.key === 'ArrowRight') { ev.preventDefault(); go(1); }
+  else if (ev.key === 'ArrowLeft') { ev.preventDefault(); go(-1); }
+});
+
+/* swipe between posts on a phone (swipes inside a carousel move the carousel instead) */
+let sx = null, sy = 0, st = 0;
+body.addEventListener('touchstart', ev => {
+  if (ev.touches.length !== 1 || ev.target.closest('.gal:not([data-n="1"]) .snap,textarea,.vers,pre,.tapz')) { sx = null; return; }
+  sx = ev.touches[0].clientX; sy = ev.touches[0].clientY; st = Date.now();
+}, {passive: true});
+body.addEventListener('touchend', ev => {
+  if (sx === null || view === 'home') return;
+  const dx = ev.changedTouches[0].clientX - sx, dy = ev.changedTouches[0].clientY - sy;
+  sx = null;
+  if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.6 && Date.now() - st < 800) go(dx < 0 ? 1 : -1);
+}, {passive: true});
+
+addEventListener('storage', e => { if (e.key === KEY) { S = load(); chrome(); renderHome(); if (view === 'send') renderSend(); else if (view === 'post') { renderStrip(); renderFoot(); } } });
+
+/* ---------- shared review (Google Sheet through an Apps Script web app); localStorage stays as the offline backup ---------- */
+const SENT_KEY = 'celetel-week2-changes-sync-sent-v1';
+let sent = {}; try { sent = JSON.parse(localStorage.getItem(SENT_KEY)) || {}; } catch (e) {}
+let syncState = WEB_APP_URL ? 'idle' : 'off', syncT = null, syncBusy = false, lastSyncAt = null, lastErr = '';
+const sentSave = () => { try { localStorage.setItem(SENT_KEY, JSON.stringify(sent)); } catch (e) {} };
+const sigOf = e => [e.d || '', (e.c || '').trim(), e.v || 0].join('\u0001');
+const hasContent = e => !!(e && (e.d || (e.c && e.c.trim())));
+const istToIso = s => { const m = /^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d):(\d\d)$/.exec(String(s || '')); return m ? new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]) - 330 * 60000).toISOString() : null; };
+function syncText() {
+  if (!WEB_APP_URL) return 'Shared reviews not connected yet';
+  return {idle: 'Shared reviews: connecting…', busy: 'Saving…', ok: 'Synced' + (lastSyncAt ? ' ' + lastSyncAt.toLocaleTimeString('en-IN', {hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Kolkata'}) + ' IST' : ''), bad: 'Offline, will retry'}[syncState];
+}
+function updateSyncUI() {
+  const b = $('#syncBar'); if (!b) return;
+  b.className = 'syncbar ' + (WEB_APP_URL ? syncState : 'off');
+  b.innerHTML = `<span>${esc(syncText())}</span>`;
+  $$('.syncnote').forEach(n => n.textContent = WEB_APP_URL ? '' : 'Answers are saved on this device only for now. Ayesha will see them once shared reviews are connected.');
+}
+function entryFor(name, id, e) {
+  const p = P[BY[id]];
+  return {post: p.sheet_id || id, channel: chName(p), day: p.day, reviewer: name, status: e.d === 'ok' ? 'approved' : e.d === 'ch' ? 'changes' : 'none',
+    comment: (e.c || '').trim(), version: p.versions ? (p.versions[e.v || 0] || '') : '', ts: e.t || new Date().toISOString()};
+}
+function pendingEntries(all) {
+  const out = [];
+  (all ? REVIEWERS.map(r => r.name) : S.reviewer ? [S.reviewer] : []).forEach(name => {
+    const mine = S.r[name] || {};
+    const ids = new Set([...Object.keys(mine), ...Object.keys(sent).filter(k => k.startsWith(name + '|')).map(k => k.slice(name.length + 1))]);
+    ids.forEach(id => {
+      if (!(id in BY)) return;
+      const e = mine[id] || {};
+      const sg = hasContent(e) ? sigOf(e) : '', was = sent[name + '|' + id];
+      if (all ? hasContent(e) : sg !== (was || '')) out.push(entryFor(name, id, e));
+    });
+  });
+  return out;
+}
+function scheduleSync() { if (!WEB_APP_URL) return; clearTimeout(syncT); syncT = setTimeout(() => syncNow(), 900); }
+async function postEntries(entries) {
+  const body = JSON.stringify({entries});
+  try {
+    const r = await fetch(WEB_APP_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body, redirect: 'follow'});
+    const j = await r.json(); if (!j.ok) throw new Error(j.error || 'rejected'); return true;
+  } catch (e) {
+    await fetch(WEB_APP_URL, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});   // opaque: confirmed by the next read
+    return true;
+  }
+}
+function getRows() {
+  const u = WEB_APP_URL + (WEB_APP_URL.includes('?') ? '&' : '?') + 't=' + Date.now();
+  return fetch(u, {redirect: 'follow'}).then(r => r.json()).catch(() => new Promise((res, rej) => {
+    const cb = '__cw1_' + Math.random().toString(36).slice(2), sc = document.createElement('script');
+    const to = setTimeout(() => { sc.remove(); delete window[cb]; rej(new Error('timeout')); }, 12000);
+    window[cb] = d => { clearTimeout(to); sc.remove(); delete window[cb]; res(d); };
+    sc.onerror = () => { clearTimeout(to); rej(new Error('script')); };
+    sc.src = u + '&callback=' + cb; document.head.appendChild(sc);
+  }));
+}
+function applyRows(rows) {
+  const before = JSON.stringify(S.r); let adopted = 0;
+  rows.forEach(r => {
+    const id = SBY[r.post], name = r.reviewer;
+    if (!id) return;   // rows for the original W2 posts belong to the W2 board
+    if (!(id in BY) || !REVIEWERS.some(x => x.name === name)) return;
+    const re = {};
+    if (r.status === 'approved') re.d = 'ok'; else if (r.status === 'changes') re.d = 'ch';
+    if (r.comment && r.comment.trim()) re.c = r.comment;
+    const p = P[BY[id]];
+    if (p.versions && r.version) { const vi = p.versions.indexOf(r.version); if (vi > 0) re.v = vi; }
+    const t = istToIso(r.updated); if (t && (re.d || re.c)) re.t = t;
+    const mine = rv(name), loc = mine[id], key = name + '|' + id;
+    if (name === S.reviewer) {
+      const unsynced = hasContent(loc) && sigOf(loc) !== (sent[key] || '');
+      if (unsynced) return;                                   // local edits not sent yet win
+      if (!hasContent(re)) { if (hasContent(loc) && sent[key]) { delete mine[id]; delete sent[key]; adopted++; } return; }
+      if (!hasContent(loc) || sigOf(loc) !== sigOf(re)) { mine[id] = re; sent[key] = sigOf(re); adopted++; }
+      else sent[key] = sigOf(loc);
+    } else {
+      if (hasContent(re)) mine[id] = re; else delete mine[id];
+    }
+  });
+  sentSave();
+  if (JSON.stringify(S.r) !== before) {
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+    return true;
+  }
+  return false;
+}
+function refreshViews() {
+  chrome(); renderHome();
+  if (view === 'send') { if (!document.activeElement || !document.activeElement.matches('textarea')) renderSend(); }
+  else if (view === 'post') {
+    const ta = $('#cmt'), box = $('#otherRev');
+    if (box) box.innerHTML = otherReview(P[idx]);
+    if (ta && document.activeElement !== ta && !ta.value.trim() && peek(P[idx].id).c) renderPost(0);
+    renderStrip();
+  }
+}
+async function syncNow(opts = {}) {
+  if (!WEB_APP_URL || syncBusy) return;
+  syncBusy = true; syncState = 'busy'; updateSyncUI();
+  try {
+    const pend = opts.all ? pendingEntries(true) : pendingEntries(false);
+    if (pend.length) {
+      await postEntries(pend);
+      pend.forEach(en => { const e = (S.r[en.reviewer] || {})[en.post]; sent[en.reviewer + '|' + en.post] = hasContent(e) ? sigOf(e) : ''; });
+      sentSave();
+    }
+    const d = await getRows();
+    if (!d || !d.ok) throw new Error((d && d.error) || 'bad reply');
+    const changed = applyRows(d.rows || []);
+    syncState = 'ok'; lastSyncAt = new Date(); lastErr = '';
+    if (changed) refreshViews();
+    opts.sentCount = pend.length;
+  } catch (e) { syncState = 'bad'; lastErr = String(e && e.message || e); }
+  syncBusy = false; updateSyncUI();
+  return opts;
+}
+function localEverything() {
+  // everything this device has: current answers plus any older saved copies from earlier versions of this page
+  let n = 0;
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k || k === KEY || !/^celetel-week2-changes/i.test(k) || k === SENT_KEY) continue;   // never pull W2-board answers in here
+      let o; try { o = JSON.parse(localStorage.getItem(k)); } catch (e) { continue; }
+      if (!o || typeof o.r !== 'object') continue;
+      Object.entries(o.r).forEach(([name, m]) => Object.entries(m || {}).forEach(([id, e]) => {
+        if (!(id in BY) || !hasContent(e)) return;
+        const cur = rv(name)[id];
+        if (!hasContent(cur)) { rv(name)[id] = e; n++; }
+      }));
+    }
+  } catch (e) {}
+  return n;
+}
+function resendHtml() {
+  if (!WEB_APP_URL) return `<p class="syncnote"></p>`;
+  return `<div class="resend"><button class="btn ghost sm2" type="button" data-act="resend">Send my saved answers to the shared review</button><p class="resend-msg" id="resendMsg" aria-live="polite"></p></div>`;
+}
+async function resendAll() {
+  if (!WEB_APP_URL) { toast('Shared reviews are not connected yet'); return; }
+  localEverything(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  const n = pendingEntries(true).length;
+  const msg = $$('#resendMsg'); msg.forEach(m => m.textContent = n ? `Sending ${n}…` : 'Nothing saved on this device to send.');
+  if (!n) return;
+  while (syncBusy) await new Promise(r => setTimeout(r, 200));
+  const o = await syncNow({all: true});
+  $$('#resendMsg').forEach(m => m.textContent = syncState === 'ok' ? `Sent ${n} saved ${n === 1 ? 'answer' : 'answers'} to the shared review.` : 'Could not reach the shared review. Your answers are safe on this device; try again when online.');
+  toast(syncState === 'ok' ? `Sent ${n} to the shared review` : 'Offline, will retry');
+}
+addEventListener('online', () => syncNow());
+document.addEventListener('visibilitychange', () => { if (!document.hidden) syncNow(); });
+if (WEB_APP_URL) { setInterval(() => { if (!document.hidden) syncNow(); }, 20000); }
+
+/* ---------- boot ---------- */
+chrome();
+route();
+updateSyncUI();
+if (WEB_APP_URL) syncNow();
+if (!S.reviewer) openPicker();
+})();
+
+</script>
+</body>
+</html>
